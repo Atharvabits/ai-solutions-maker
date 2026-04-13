@@ -1,28 +1,17 @@
 % Question 3 — gemini-3-flash-preview (formatter LLM)
 % Stem images: 0
 
-The differential equation is  
-\[
-\frac{dy}{dx} - y = \cos x - \sin x .
-\]  
-The integrating factor is \(e^{-x}\). Multiplying both sides,
-\[
-\frac{d}{dx}\bigl(y e^{-x}\bigr) = e^{-x}(\cos x - \sin x).
-\]  
-Since \(\frac{d}{dx}\bigl(e^{-x}\sin x\bigr)=e^{-x}\cos x-e^{-x}\sin x\), integrating gives  
-\[
-y e^{-x} = e^{-x}\sin x + C \quad\Longrightarrow\quad y = \sin x + C e^{x}.
-\]  
-For \(y\) to remain bounded as \(x\to\infty\), we must have \(C=0\); hence \(f(x)=\sin x\).
+The differential equation $\frac{dy}{dx} - y = \cos x - \sin x$ has integrating factor $e^{-x}$. Multiplying and integrating:
+\begin{align*}
+\frac{d}{dx}(y e^{-x}) &= e^{-x}(\cos x - \sin x) \\
+y e^{-x} &= e^{-x} \sin x + C \\
+y &= \sin x + C e^x
+\end{align*}
+Since $y$ must be bounded as $x \to \infty$, $C=0$, so $f(x)=\sin x$.
 
-The area enclosed by \(y=\sin x\), \(y=\cos x\) and \(x=0\) in the first quadrant is found from their intersection \(\sin x=\cos x\) at \(x=\pi/4\):
-\[
-A = \int_{0}^{\pi/4} (\cos x - \sin x)\,dx
-    = \bigl[\sin x + \cos x\bigr]_{0}^{\pi/4}
-    = \left(\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{2}}\right)-(0+1)
-    = \sqrt{2}-1.
-\]
+The curves $y=\sin x$ and $y=\cos x$ intersect at $x=\pi/4$ in the first quadrant. The area enclosed by these curves and the $y$-axis is:
+\begin{align*}
+A &= \int_0^{\pi/4} (\cos x - \sin x) \, dx = \left[\sin x + \cos x\right]_0^{\pi/4} \\
+&= \left(\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{2}}\right) - (0+1) = \sqrt{2}-1
+\end{align*}
 
-\[
-\boxed{\text{Answer: (a)}}
-\]

@@ -1,0 +1,80 @@
+Decoding the Quadratic Pattern
+
+The first thing to notice is the sequence of numerators: $5, 9, 15, 23, \dots$. If we look at the differences between consecutive terms, we see $4, 6, 8, \dots$. Since the first differences are in an Arithmetic Progression, the general term of the numerator must be a \textbf{quadratic expression} in $n$. 
+
+The examiner is our friend—they've hidden a telescoping series inside these inverse cotangents. Our goal is to transform each term into a difference of two terms, $f(n) - f(n+1)$, so that the middle terms cancel out. The presence of $\sqrt{3}$ is a huge hint that we will eventually land on standard angles like $\frac{\pi}{6}$ or $\frac{\pi}{3}$.
+
+ The Rigorous Algebraic Route
+
+First, let's find the general term $T_n$ of the series. Let the numerator be $u_n = an^2 + bn + c$.
+Using the first three terms:
+\begin{align*}
+\text{For } n=1:&\quad a + b + c = 5 \\
+\text{For } n=2:&\quad 4a + 2b + c = 9 \\
+\text{For } n=3:&\quad 9a + 3b + c = 15
+\end{align*}
+Subtracting the first from the second gives $3a + b = 4$. Subtracting the second from the third gives $5a + b = 6$. Solving these, we get $a=1$, $b=1$, and $c=3$. Thus, the general term is:
+\[
+T_n = \cot^{-1} \left( \frac{n^2 + n + 3}{\sqrt{3}} \right)
+\]
+
+To use the telescoping property, we convert $\cot^{-1}$ to $\tan^{-1}$:
+\[
+T_n = \tan^{-1} \left( \frac{\sqrt{3}}{n^2 + n + 3} \right)
+\]
+
+We need the argument to look like $\frac{x-y}{1+xy}$. Let's manipulate the denominator to create a "$1+$" term:
+\[
+T_n = \tan^{-1} \left( \frac{\sqrt{3}}{3 + (n^2 + n)} \right)
+\]
+
+Divide the numerator and denominator by $3$:
+\[
+T_n = \tan^{-1} \left( \frac{\frac{1}{\sqrt{3}}}{1 + \frac{n(n+1)}{3}} \right)
+\]
+
+Now, notice that $\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}} = \frac{1}{\sqrt{3}}$. This fits the identity $\tan^{-1} x - \tan^{-1} y = \tan^{-1} \left( \frac{x-y}{1+xy} \right)$ perfectly:
+\[
+T_n = \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right)
+\]
+
+The sum of the infinite series $S_{\infty}$ is:
+\begin{align*}
+S_{\infty} &= \sum_{n=1}^{\infty} \left[ \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right) \right] \\
+&= \lim_{n \to \infty} \left[ \left( \tan^{-1} \frac{2}{\sqrt{3}} - \tan^{-1} \frac{1}{\sqrt{3}} \right) + \dots + \left( \tan^{-1} \frac{n+1}{\sqrt{3}} - \tan^{-1} \frac{n}{\sqrt{3}} \right) \right] \\
+&= \lim_{n \to \infty} \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right)
+\end{align*}
+
+As $n \to \infty$, $\frac{n+1}{\sqrt{3}} \to \infty$, so $\tan^{-1}(\infty) = \frac{\pi}{2}$.
+\[
+S_{\infty} = \frac{\pi}{2} - \frac{\pi}{6} = \frac{3\pi - \pi}{6} = \frac{\pi}{3}
+\]
+
+ The 30-Second Trick (Direct Cotangent Splitting)
+
+In the exam, you can skip the $\tan^{-1}$ conversion if you remember the $\cot^{-1}$ subtraction formula: $\cot^{-1} y - \cot^{-1} x = \cot^{-1} \left( \frac{xy+1}{x-y} \right)$.
+
+Looking at $T_n = \cot^{-1} \left( \frac{n^2+n+3}{\sqrt{3}} \right)$, we can rewrite the argument as:
+\[
+\frac{\frac{n(n+1)}{3} + 1}{\frac{1}{\sqrt{3}}} = \frac{\left( \frac{n}{\sqrt{3}} \right) \left( \frac{n+1}{\sqrt{3}} \right) + 1}{\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}}}
+\]
+
+This immediately gives:
+\[
+T_n = \cot^{-1} \left( \frac{n}{\sqrt{3}} \right) - \cot^{-1} \left( \frac{n+1}{\sqrt{3}} \right)
+\]
+
+Summing from $n=1$ to $\infty$:
+\[
+S_{\infty} = \cot^{-1} \left( \frac{1}{\sqrt{3}} \right) - \cot^{-1} (\infty) = \frac{\pi}{3} - 0 = \frac{\pi}{3}
+\]
+
+ Common Traps
+
+\textbf{1. The "Constant" Confusion:} Many students forget to divide the entire denominator by $3$ to get the "$1$" required for the $\tan^{-1}$ formula. If you don't see a $1$ in the denominator, you can't apply the identity.
+
+\textbf{2. The Limit at Infinity:} Be careful with $\cot^{-1}(\infty)$. While $\tan^{-1}(\infty) = \frac{\pi}{2}$, $\cot^{-1}(\infty) = 0$. Mixing these up is a classic way to lose $5$ marks (4 for the question + 1 for negative marking).
+
+\textbf{3. General Term Error:} Don't just assume the numerator is $n^2+4$. Always check the first three terms. If you misidentify the quadratic, the telescoping will never "click," and you'll waste minutes wondering why the math isn't working.
+
+$\boxed{\text{Answer: (b)}}$

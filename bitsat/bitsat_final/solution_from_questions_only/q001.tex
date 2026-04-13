@@ -1,28 +1,18 @@
 % Question 1 — gemini-3-flash-preview (formatter LLM)
 % Stem images: 0
 
-The plane contains the direction vector $\langle 1, 2, 3 \rangle$ of the first line and is parallel to the second line with direction $\langle 1, 1, 4 \rangle$.  
-A normal vector is their cross product:
+The plane contains the first line, so it passes through $(1,2,3)$ and has normal vector perpendicular to both lines' directions $\vec{v_1}=\langle1,2,3\rangle$ and $\vec{v_2}=\langle1,1,4\rangle$.  
 \[
-\vec{n} = \begin{vmatrix}
-\hat{i} & \hat{j} & \hat{k} \\
+\vec{n}=\vec{v_1}\times\vec{v_2}=
+\begin{vmatrix}
+\hat i & \hat j & \hat k \\
 1 & 2 & 3 \\
 1 & 1 & 4
-\end{vmatrix}
-= \hat{i}(8-3) - \hat{j}(4-3) + \hat{k}(1-2)
-= \langle 5, -1, -1 \rangle.
+\end{vmatrix}=5\hat i-\hat j-\hat k.
 \]
-Using point $(1, 2, 3)$ from the first line:
+Using point $(1,2,3)$,
 \[
-5(x-1) - (y-2) - (z-3) = 0 \;\Longrightarrow\; 5x - y - z = 0.
+5(x-1)-(y-2)-(z-3)=0 \;\Longrightarrow\; 5x-y-z=0.
 \]
-Check the options in $5x - y - z = 0$:
-\begin{align*}
-(a)&\ (1,0,5):\ 5(1)-0-5 = 0,\\
-(b)&\ (0,3,-5):\ 0-3+5 = 2,\\
-(c)&\ (-1,-3,0):\ -5+3-0 = -2,\\
-(d)&\ (1,-2,5):\ 5+2-5 = 2.
-\end{align*}
-Only (a) satisfies the equation.
+Check $(1,0,5)$: $5(1)-0-5=0$, so it lies on the plane.
 
-$\boxed{\text{Answer: (a)}}$

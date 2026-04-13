@@ -303,12 +303,17 @@ def solve_and_format_one(
             else:
                 print(f"  LaTeX validation still FAILED Q{n} on retry; using best attempt", file=sys.stderr)
 
+    mcq_letter: str | None = resolve_mcq_letter(body) if use_v2_format else None
+    if use_v2_format:
+        body = strip_v2_boxed_answer_footer(body)
+
     return {
         "question_num": n,
         "status": "ok",
         "body": body,
         "formatted": formatted,
         "subject": subject,
+        "mcq_letter": mcq_letter,
     }
 
 
@@ -485,6 +490,36 @@ def strip_answer_paragraph(tex: str) -> str:
     return tex.rstrip() + "\n"
 
 
+def strip_v2_boxed_answer_footer(tex: str) -> str:
+    """Remove trailing \\boxed{Answer: (x)} and similar duplicate answer lines (v2 math PDF shows Ans. in header)."""
+    s = tex.rstrip()
+    peel = [
+        re.compile(r"\s*\$\\boxed\{\\text\{Answer:\s*\([a-d]\)\}\}\s*\$", re.I),
+        re.compile(r"\s*\\boxed\{\\text\{Answer:\s*\([a-d]\)\}\}", re.I),
+        re.compile(r"\s*\$\\boxed\{\\text\{Answer:\s*[^}]+\}\}\s*\$"),
+        re.compile(r"\s*\\boxed\{\\text\{Answer:\s*[^}]+\}\}"),
+        re.compile(r"\s*\\medskip\s*\$\\boxed\{[^\n]+\}\s*\$", re.I),
+        re.compile(r"\s*\\medskip\s*\\boxed\{[^\n]+\}", re.I),
+        re.compile(r"\s*\\noindent\s*\$?\\boxed\{[^\n]+\}\$?", re.I),
+    ]
+    for _ in range(10):
+        orig = s
+        for p in peel:
+            s = p.sub("", s).rstrip()
+        s = re.sub(
+            r"\s*\\textbf\{Answer:\s*\([a-d]\)\}\s*$",
+            "",
+            s,
+            flags=re.I | re.MULTILINE,
+        )
+        s = re.sub(r"\s*Answer:\s*\([a-d]\)\s*$", "", s, flags=re.I | re.MULTILINE)
+        if s == orig:
+            break
+    s = re.sub(r"(?m)^\s*%\s*BITSAT_MCQ:\s*[a-d]\s*$\s*", "", s, flags=re.I)
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.rstrip() + ("\n" if s else "")
+
+
 def answer_from_tex(tex: str) -> str:
     m = re.search(r"\\paragraph\{Answer:\}\s*\\textbf\{\((\d+)\)\}", tex)
     if m:
@@ -501,6 +536,17 @@ def answer_from_tex(tex: str) -> str:
     if m4:
         return m4.group(1).lower()
     return "?"
+
+
+def resolve_mcq_letter(tex: str) -> str:
+    """Prefer v2 machine tag `% BITSAT_MCQ: a` (last line); else legacy patterns in answer_from_tex."""
+    m = re.search(r"(?m)^\s*%\s*BITSAT_MCQ:\s*([a-d])\s*$", tex, re.I)
+    if m:
+        return m.group(1).lower()
+    m2 = re.search(r"(?m)^\s*%\s*BITSAT_MCQ:\s*([a-d])\s*", tex, re.I)
+    if m2:
+        return m2.group(1).lower()
+    return answer_from_tex(tex)
 
 
 def latex_title_escape(s: str) -> str:
@@ -524,6 +570,7 @@ def build_pdf_tex(
     *,
     model_line: str | None = None,
     compact: bool = True,
+    mcq_letters: dict[int, str] | None = None,
 ) -> None:
     img_dir_rel = os.path.relpath(bitsat_dir / "images", out_tex.parent)
     if compact:
@@ -592,10 +639,12 @@ def build_pdf_tex(
         sol_body = solutions.get(n, "Solution could not be generated.")
         # Do not re-run md_to_latex here: it is already applied when saving q*.tex; a second
         # pass breaks \\begin{align*}...\\end{align*} (italic regex spans from align* to end*).
-        answer_letter = answer_from_tex(sol_body) if n in solutions else "?"
+        answer_letter = resolve_mcq_letter(sol_body) if n in solutions else "?"
         if q.get("answer_key"):
             answer_letter = q["answer_key"]
-        sol_clean = strip_answer_paragraph(sol_body)
+        elif mcq_letters is not None and n in mcq_letters:
+            answer_letter = mcq_letters[n]
+        sol_clean = strip_answer_paragraph(strip_v2_boxed_answer_footer(sol_body))
 
         lines.append(f"\\section*{{Question {n}}}\n")
         lines.append("\\questionbox{%\n")
@@ -611,22 +660,25 @@ def build_pdf_tex(
         lines.append("\\solutionbox{%\n")
         if compact:
             lines.append(
-                f"{{\\normalsize\\textbf{{Solution}}}} \\hfill "
-                f"{{\\footnotesize\\textbf{{Ans. ({answer_letter})}}}}\n"
+                f"{{\\normalsize\\textbf{{Solution}}\\quad\\textbf{{Ans.\\ ({answer_letter})}}}}\n"
             )
         else:
             lines.append(
-                f"{{\\Large\\textbf{{Solution}}}} \\hfill \\textbf{{Correct Answer: ({answer_letter})}}\n"
+                f"{{\\Large\\textbf{{Solution}}\\quad\\textbf{{Ans.\\ ({answer_letter})}}}}\n"
             )
         lines.append(sol_vspace)
         lines.append("\\begingroup\n")
         lines.append("\\sloppy\n")
         lines.append("\\RaggedRight\n")
+        lines.append("\\setlength{\\leftskip}{0pt}\n")
+        lines.append("\\setlength{\\rightskip}{0pt}\n")
         lines.append(parskip)
         lines.append("\\setlength{\\emergencystretch}{2.5em}\n")
         if compact:
             lines.append("\\footnotesize\n")
+        lines.append("\\begin{flushleft}\n")
         lines.append(sol_clean)
+        lines.append("\\end{flushleft}\n")
         lines.append("\\endgroup\n")
         lines.append("}\n\n")
         if qi + 1 < len(questions):
@@ -838,6 +890,7 @@ def main() -> int:
     regenerate_set = set(args.regenerate or ())
     to_generate: list[dict[str, Any]] = []
     solutions: dict[int, str] = {}
+    mcq_letters: dict[int, str] = {}
     reused_nums: list[int] = []
 
     for p in parsed_for_api:
@@ -847,11 +900,16 @@ def main() -> int:
             cached_body = load_cached_solution_body(qf)
             if cached_body is not None:
                 subj = detect_subject(block_map[n])
-                solutions[n] = normalize_solution_body(
+                v2m = bool(args.v2_math_workflow and subj == "math")
+                body = normalize_solution_body(
                     cached_body,
                     bitsat_dir,
-                    v2_math=bool(args.v2_math_workflow and subj == "math"),
+                    v2_math=v2m,
                 )
+                if v2m:
+                    mcq_letters[n] = resolve_mcq_letter(body)
+                    body = strip_v2_boxed_answer_footer(body)
+                solutions[n] = body
                 reused_nums.append(n)
                 continue
         to_generate.append(p)
@@ -902,6 +960,9 @@ def main() -> int:
                     print(f"  Format OK Q{n} ({prov})", flush=True)
 
                 solutions[n] = body
+                ml = rec.get("mcq_letter")
+                if ml is not None:
+                    mcq_letters[n] = ml
                 qf = out_dir / f"q{n:03d}.tex"
                 stem_imgs: list = []
                 for p in parsed_for_api:
@@ -945,6 +1006,7 @@ def main() -> int:
         out_tex,
         model_line=title_line,
         compact=not args.spacious_pdf,
+        mcq_letters=mcq_letters or None,
     )
     print(f"Wrote {out_tex}", file=sys.stderr)
 

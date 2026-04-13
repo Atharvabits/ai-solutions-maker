@@ -1,0 +1,81 @@
+Spotting the Coplanar-Parallel Constraint
+
+The examiner is testing your ability to visualize how a plane is "locked" into position in 3D space. To define a plane, we need two things: a \textbf{point} on the plane and a \textbf{normal vector} perpendicular to it. 
+
+Here, the plane contains the first line, which immediately gives us a point $(1, 2, 3)$ and a direction vector $\vec{d_1} = \hat{i} + 2\hat{j} + 3\hat{k}$ that lies within the plane. Since the plane is also parallel to the second line, the direction vector of that line, $\vec{d_2} = \hat{i} + \hat{j} + 4\hat{k}$, must also be parallel to the plane's surface. 
+
+The "Aha!" moment? The normal vector to our plane must be perpendicular to \textbf{both} $\vec{d_1}$ and $\vec{d_2}$. This is a classic setup for a cross product.
+
+ The Cross-Product Construction
+
+First, let's extract the direction vectors from the given symmetric forms of the lines:
+Line 1: $\vec{d_1} = \langle 1, 2, 3 \rangle$
+Line 2: $\vec{d_2} = \langle 1, 1, 4 \rangle$
+
+The normal vector $\vec{n}$ to the plane is:
+\[
+\vec{n} = \vec{d_1} \times \vec{d_2}
+\]
+\[
+\vec{n} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix}
+\]
+\[
+\vec{n} = \hat{i}(8 - 3) - \hat{j}(4 - 3) + \hat{k}(1 - 2)
+\]
+\[
+\vec{n} = 5\hat{i} - \hat{j} - \hat{k}
+\]
+
+Now, we use the point $(1, 2, 3)$ from the first line to write the equation of the plane:
+\[
+a(x - x_1) + b(y - y_1) + c(z - z_1) = 0
+\]
+\[
+5(x - 1) - 1(y - 2) - 1(z - 3) = 0
+\]
+\[
+5x - 5 - y + 2 - z + 3 = 0
+\]
+\[
+5x - y - z = 0
+\]
+
+Now we simply check which of the given points satisfies this equation:
+1. For $(1, 0, 5)$: $5(1) - 0 - 5 = 0$. (Matches!)
+2. For $(0, 3, -5)$: $5(0) - 3 - (-5) = 2 \neq 0$.
+3. For $(-1, -3, 0)$: $5(-1) - (-3) - 0 = -2 \neq 0$.
+4. For $(1, -2, 5)$: $5(1) - (-2) - 5 = 2 \neq 0$.
+
+ The Determinant Shortcut
+
+In the exam hall, you can skip the two-step process of finding the normal and then the equation by using the \textbf{one-shot determinant form}. For a plane passing through $(x_1, y_1, z_1)$ and parallel to vectors $\vec{a}$ and $\vec{b}$, the equation is:
+\[
+\begin{vmatrix} x - x_1 & y - y_1 & z - z_1 \\ a_x & a_y & a_z \\ b_x & b_y & b_z \end{vmatrix} = 0
+\]
+
+Plugging in our values:
+\[
+\begin{vmatrix} x - 1 & y - 2 & z - 3 \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} = 0
+\]
+\[
+(x - 1)(5) - (y - 2)(1) + (z - 3)(-1) = 0
+\]
+\[
+5x - 5 - y + 2 - z + 3 = 0
+\]
+\[
+5x - y - z = 0
+\]
+
+This method is less prone to calculation errors because it keeps all your variables in one place. Once you have $5x - y - z = 0$, a quick mental substitution of $(1, 0, 5)$ confirms the answer in seconds.
+
+ The "Point vs. Vector" Trap
+
+Where 90\% of students lose marks here:
+The examiner often gives the second line in a form like $\frac{x-a}{l} = \frac{y-b}{m} = \frac{z-c}{n}$. Many students mistakenly try to use the point $(a, b, c)$ in their plane equation. Remember: if a plane is \textbf{parallel} to a line, it does \textbf{not} necessarily contain the points of that line. It only shares the direction. 
+
+Also, watch your signs during the cross product. A single minus sign error in $\vec{n} = \langle 5, -1, -1 \rangle$ would lead you to a completely different plane and likely one of the "distractor" options. Always double-check that $\vec{n} \cdot \vec{d_1} = 0$ and $\vec{n} \cdot \vec{d_2} = 0$ before moving to the options.
+
+\[
+\boxed{\text{Answer: (1)}}
+\]

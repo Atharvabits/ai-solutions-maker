@@ -29,7 +29,13 @@ _load_dotenv()
 from google import genai
 from google.genai import types
 
-from bitsat_gemini_train import DEFAULT_MODEL, generate_with_retry, mime_for, project_root
+from bitsat_gemini_train import (
+    DEFAULT_MODEL,
+    generate_with_retry,
+    mime_for,
+    project_root,
+    text_from_gemini_response,
+)
 from gemini_pft_train import IMAGE_REF, resolve_image
 
 PROMPT_LATEX = """You are solving a BITSAT PFT multiple-choice question.
@@ -80,7 +86,7 @@ def run_latex_for_stem(
     parts.append(types.Part.from_text(text=PROMPT_LATEX))
     config = types.GenerateContentConfig(temperature=0.2)
     resp = generate_with_retry(client, model, parts, config)
-    return (resp.text or "").strip()
+    return text_from_gemini_response(resp)
 
 
 def main() -> int:

@@ -50,6 +50,7 @@ from bitsat_gemini_train import (
     ordered_image_paths,
     parse_blocks,
     project_root,
+    text_from_gemini_response,
 )
 
 PROMPT_LATEX = """You are solving a BITSAT-style multiple-choice question from the attached text and images.
@@ -330,7 +331,7 @@ def run_latex_solution(
     )
     config = types.GenerateContentConfig(temperature=0.2)
     resp = generate_with_retry(client, model, parts, config)
-    return (resp.text or "").strip()
+    return text_from_gemini_response(resp)
 
 
 # Thread-local client: one genai.Client per worker (avoids sharing one client across threads).

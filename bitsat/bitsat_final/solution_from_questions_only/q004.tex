@@ -1,31 +1,16 @@
 % Question 4 — gemini-3-flash-preview (formatter LLM)
 % Stem images: 0
 
-The general term of the sequence $5,9,15,23,\dots$ is $a_n = n^2+n+3$.  
-The $n$th term of the series is  
+The sequence of numerators is $5, 9, 15, 23, \dots$, with first differences $4, 6, 8, \dots$ and constant second difference $2$, so the general term is quadratic: $a_n = n^2 + n + 3$. Then
 \[
-T_n = \cot^{-1}\!\left(\frac{n^2+n+3}{\sqrt3}\right)
-      = \tan^{-1}\!\left(\frac{\sqrt3}{n^2+n+3}\right).
-\]  
-Write  
+T_n = \cot^{-1} \left( \frac{n^2 + n + 3}{\sqrt{3}} \right) = \tan^{-1} \left( \frac{\sqrt{3}}{n^2 + n + 3} \right).
+\]
+Dividing numerator and denominator by $3$,
 \[
-\frac{\sqrt3}{n^2+n+3}
-   = \frac{\sqrt3}{3+n(n+1)}
-   = \frac{1/\sqrt3}{1+\frac{n(n+1)}{3}}
-   = \frac{\frac{n+1}{\sqrt3}-\frac{n}{\sqrt3}}
-          {1+\frac{n+1}{\sqrt3}\cdot\frac{n}{\sqrt3}} .
-\]  
-Hence  
+T_n = \tan^{-1} \left( \frac{1/\sqrt{3}}{1 + \frac{n^2+n}{3}} \right) = \tan^{-1} \left( \frac{\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}}}{1 + \frac{n+1}{\sqrt{3}} \cdot \frac{n}{\sqrt{3}}} \right) = \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right).
+\]
+Hence
 \[
-T_n = \tan^{-1}\!\left(\frac{n+1}{\sqrt3}\right)-\tan^{-1}\!\left(\frac{n}{\sqrt3}\right).
-\]  
-The sum telescopes:  
-\[
-S = \sum_{n=1}^{\infty} T_n
-   = \lim_{N\to\infty}\left[\tan^{-1}\!\left(\frac{N+1}{\sqrt3}\right)
-                           -\tan^{-1}\!\left(\frac{1}{\sqrt3}\right)\right]
-   = \frac{\pi}{2} - \frac{\pi}{6}
-   = \frac{\pi}{3}.
+S = \sum_{n=1}^{\infty} T_n = \lim_{N \to \infty} \left[ \tan^{-1} \left( \frac{N+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right) \right] = \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}.
 \]
 
-$\boxed{\text{Answer: (b)}}$

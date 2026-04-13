@@ -1,0 +1,76 @@
+Visualizing the Feasible Boundary  
+
+When you see a Linear Programming Problem (LPP) like this, the first thing to realize is that the examiner is handing you a geometric puzzle. The constraints $2x + 3y \leq 18$ and $2x + y \leq 10$ define a "fenced‑in" area on the Cartesian plane called the feasible region. Because the objective function $z = 9x + 13y$ is linear, the \textbf{Fundamental Theorem of LPP} tells us that the maximum value must occur at one of the corner points (vertices) of this region. The "Aha!" moment here is recognizing that we don’t need to check every point inside the shape—only the sharp turns where the boundary lines meet.
+
+ The Corner Point Navigation  
+
+To find the maximum value, we first need to identify the coordinates of the vertices of our feasible region.
+
+\textbf{Step 1: Find the intercepts of the boundary lines.}  
+For the first line $2x + 3y = 18$:  
+If $x = 0$, $3y = 18 \implies y = 6$. Point: $(0, 6)$.  
+If $y = 0$, $2x = 18 \implies x = 9$. Point: $(9, 0)$.
+
+For the second line $2x + y = 10$:  
+If $x = 0$, $y = 10$. Point: $(0, 10)$.  
+If $y = 0$, $2x = 10 \implies x = 5$. Point: $(5, 0)$.
+
+\textbf{Step 2: Determine the intersection point of the two lines.}  
+We solve the system of equations:  
+\begin{align*}
+2x + 3y &= 18 \quad \text{(i)} \\
+2x + y  &= 10 \quad \text{(ii)}
+\end{align*}
+Subtracting (ii) from (i):  
+\[
+(2x + 3y) - (2x + y) = 18 - 10 \implies 2y = 8 \implies y = 4.
+\]
+Substitute $y = 4$ into (ii):  
+\[
+2x + 4 = 10 \implies 2x = 6 \implies x = 3.
+\]
+The intersection point is $(3, 4)$.
+
+\textbf{Step 3: Identify the feasible vertices.}  
+Since $x \geq 0$, $y \geq 0$ and the inequalities are $\leq$, the region is bounded by the origin and the "inner" intercepts.  
+The vertices are:  
+$O(0, 0)$  
+$A(5, 0)$ (the smaller $x$‑intercept)  
+$B(3, 4)$ (the intersection)  
+$C(0, 6)$ (the smaller $y$‑intercept)
+
+\textbf{Step 4: Evaluate the objective function $z = 9x + 13y$.}  
+\begin{align*}
+\text{At } O(0, 0):\quad & z = 9(0) + 13(0) = 0 \\
+\text{At } A(5, 0):\quad & z = 9(5) + 13(0) = 45 \\
+\text{At } B(3, 4):\quad & z = 9(3) + 13(4) = 27 + 52 = 79 \\
+\text{At } C(0, 6):\quad & z = 9(0) + 13(6) = 78
+\end{align*}
+Comparing these values, the maximum value is $79$.
+
+ The Slope‑Comparison Shortcut  
+
+In a competitive exam, you can often skip the full vertex check by comparing the \textbf{slopes} of the lines.  
+The slope of the objective function $z = 9x + 13y$ is $m_z = -\frac{9}{13} \approx -0.69$.  
+The slope of Constraint 1 ($2x + 3y = 18$) is $m_1 = -\frac{2}{3} \approx -0.66$.  
+The slope of Constraint 2 ($2x + y = 10$) is $m_2 = -\frac{2}{1} = -2$.
+
+Notice the relationship: $m_2 < m_z < m_1$ (i.e., $-2 < -0.69 < -0.66$).  
+When the slope of the objective function lies \textbf{between} the slopes of the two binding constraints, the maximum value is mathematically guaranteed to occur at the \textbf{intersection point} of those two lines.  
+
+By solving for the intersection $(3, 4)$ immediately and calculating $z = 9(3) + 13(4) = 79$, you save the time of checking the other intercepts.
+
+ The Level Curve Perspective  
+
+Think of $z = 9x + 13y$ as a family of parallel lines $y = -\frac{9}{13}x + \frac{z}{13}$. As $z$ increases, this line slides upward and to the right. The "maximum" is the last point in the feasible region that this sliding line touches before exiting into the "forbidden" zone. Because the slope of our $z$‑line is slightly steeper than the first constraint but flatter than the second, it will "exit" the region precisely at the corner where the two lines meet.
+
+ The "Intercept Illusion" Trap  
+
+\textbf{Where 90\% of students lose marks here:}  
+It is incredibly easy to pick the wrong intercepts for the vertices. For example, a student might see the $x$‑intercepts $(9, 0)$ and $(5, 0)$ and accidentally use $(9, 0)$ in their calculation. However, $(9, 0)$ violates the second constraint ($2(9) + 0 = 18$, which is not $\leq 10$).  
+
+Always remember: the feasible region for "less than" inequalities is defined by the \textbf{innermost} boundaries. If you are ever unsure, a quick rough sketch will show you that $(9, 0)$ and $(0, 10)$ are outside the allowed territory. Stay sharp—common sense is not so common these days!
+
+\[
+\boxed{\text{Answer: Option 3}}
+\]

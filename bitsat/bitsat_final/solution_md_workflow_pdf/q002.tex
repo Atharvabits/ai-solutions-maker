@@ -1,0 +1,39 @@
+% Question 2
+
+\textbf{🧠 Spotting the Feasible Region}
+
+The constraints $x \ge 0$, $y \ge 0$, $2x+3y \le 18$, $2x+y \le 10$ define a bounded feasible region. Since $z=9x+13y$ is linear, its maximum occurs at a vertex.
+
+\textbf{🗺️ The Systematic Corner Point Method}
+
+Boundary lines: $L_1: 2x+3y=18$ and $L_2: 2x+y=10$.
+
+Find intercepts:
+$L_1$: $(0,6)$ and $(9,0)$.
+$L_2$: $(0,10)$ and $(5,0)$.
+
+Intersection of $L_1$ and $L_2$:
+\[
+\begin{aligned}
+(2x+3y)-(2x+y) &= 18-10 \\
+2y &= 8 \;\Rightarrow\; y=4 \\
+2x+4 &= 10 \;\Rightarrow\; x=3
+\end{aligned}
+\]
+Point: $(3,4)$.
+
+Feasible vertices: $O(0,0)$, $A(5,0)$, $B(3,4)$, $C(0,6)$.
+
+Evaluate $z=9x+13y$:
+\[
+\begin{aligned}
+z(0,0) &= 0 \\
+z(5,0) &= 45 \\
+z(3,4) &= 27+52 = 79 \\
+z(0,6) &= 78
+\end{aligned}
+\]
+Maximum value is $79$.
+
+$\boxed{\text{Answer: (c)}}$
+

@@ -1,0 +1,75 @@
+The Angle Bisector Theorem Hint
+
+The examiner is our friend, and they have left a classic breadcrumb here: the \textbf{internal angle bisector}. In any triangle, the internal bisector of an angle divides the opposite side in the ratio of the sides containing that angle. This means we don't need to solve complex 3D locus equations. We just need to find the lengths of $AB$ and $AC$, determine the ratio, and apply the section formula to find the point $D$ on $BC$. Once we have $D$, the distance $AD$ is just a standard calculation away.
+
+ The Ratio and Section Formula Path
+
+First, let's find the lengths of the sides $AB$ and $AC$ using the distance formula.
+Given $A(4, 7, 8)$, $B(2, 3, 4)$, and $C(2, 5, 7)$:
+
+\begin{align*}
+AB &= \sqrt{(4-2)^2 + (7-3)^2 + (8-4)^2} \\
+   &= \sqrt{2^2 + 4^2 + 4^2} = \sqrt{4 + 16 + 16} = \sqrt{36} = 6 \\
+AC &= \sqrt{(4-2)^2 + (7-5)^2 + (8-7)^2} \\
+   &= \sqrt{2^2 + 2^2 + 1^2} = \sqrt{4 + 4 + 1} = \sqrt{9} = 3
+\end{align*}
+
+According to the Angle Bisector Theorem, if $D$ is the point where the bisector of $\angle A$ meets $BC$, then:
+\[
+\frac{BD}{DC} = \frac{AB}{AC} = \frac{6}{3} = \frac{2}{1}
+\]
+
+Now, we use the section formula to find the coordinates of $D$. Since $D$ divides $BC$ in the ratio $2:1$:
+\begin{align*}
+D &= \left( \frac{2(2) + 1(2)}{2+1}, \frac{2(5) + 1(3)}{2+1}, \frac{2(7) + 1(4)}{2+1} \right) \\
+  &= \left( \frac{6}{3}, \frac{13}{3}, \frac{18}{3} \right) = \left( 2, \frac{13}{3}, 6 \right)
+\end{align*}
+
+Finally, we calculate the length of the bisector $AD$:
+\begin{align*}
+AD &= \sqrt{(4-2)^2 + \left(7 - \frac{13}{3}\right)^2 + (8-6)^2} \\
+   &= \sqrt{2^2 + \left(\frac{21-13}{3}\right)^2 + 2^2} \\
+   &= \sqrt{4 + \left(\frac{8}{3}\right)^2 + 4} = \sqrt{8 + \frac{64}{9}} \\
+   &= \sqrt{\frac{72 + 64}{9}} = \sqrt{\frac{136}{9}} = \frac{\sqrt{4 \times 34}}{3} = \frac{2\sqrt{34}}{3}
+\end{align*}
+
+ The Weighted Average Shortcut
+
+In the exam hall, you can skip the formal section formula setup by treating $D$ as a weighted average of the position vectors of $B$ and $C$. If the side lengths are $c = AB$ and $b = AC$, the point $D$ is simply:
+\[
+D = \frac{b\vec{B} + c\vec{C}}{b+c}
+\]
+Since $b=3$ and $c=6$, we have:
+\[
+D = \frac{3\vec{B} + 6\vec{C}}{9} = \frac{\vec{B} + 2\vec{C}}{3}
+\]
+This confirms our $2:1$ ratio immediately. Mentally calculating the coordinates of $D$ as $(2, \frac{3+10}{3}, \frac{4+14}{3})$ saves precious seconds.
+
+ The Trigonometric Perspective
+
+If you want to verify your answer or prefer vectors, remember that the length of an internal angle bisector $AD$ is given by:
+\[
+AD = \frac{2bc \cos(A/2)}{b+c}
+\]
+We already know $b=3$ and $c=6$. We can find $\cos A$ using the dot product of $\vec{AB}$ and $\vec{AC}$:
+\begin{align*}
+\vec{AB} &= (-2, -4, -4), \quad \vec{AC} = (-2, -2, -1) \\
+\cos A &= \frac{(-2)(-2) + (-4)(-2) + (-4)(-1)}{6 \cdot 3} = \frac{4 + 8 + 4}{18} = \frac{16}{18} = \frac{8}{9}
+\end{align*}
+Using the half-angle formula:
+\[
+\cos\left(\frac{A}{2}\right) = \sqrt{\frac{1 + \cos A}{2}} = \sqrt{\frac{1 + 8/9}{2}} = \sqrt{\frac{17}{18}}
+\]
+\begin{align*}
+AD &= \frac{2(3)(6) \sqrt{\frac{17}{18}}}{9} = 4 \sqrt{\frac{17}{18}} = 4 \frac{\sqrt{17}}{3\sqrt{2}} = \frac{4\sqrt{34}}{6} = \frac{2\sqrt{34}}{3}
+\end{align*}
+
+ The "Ratio Reversal" Trap
+
+Where 90\% of students lose marks here is by swapping the ratio. They calculate $AB=6$ and $AC=3$ correctly but then apply the ratio $1:2$ to the segment $BC$ instead of $2:1$. Always remember: the side $AB$ is adjacent to the segment $BD$. So, the "weight" of $B$ in the section formula corresponds to the length of $AC$.
+
+Also, stay sharp during the square root simplification. $\sqrt{136}$ is a common place for silly errors—always look for perfect square factors like $4$. Common sense is not so common these days, so double-check that $7 - \frac{13}{3}$ is indeed $\frac{8}{3}$ and not $\frac{4}{3}$.
+
+\[
+\boxed{\text{Answer: (b)}}
+\]

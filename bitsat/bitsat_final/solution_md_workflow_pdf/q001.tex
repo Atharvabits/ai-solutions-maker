@@ -1,0 +1,33 @@
+% Question 1
+
+\textbf{🧠 Visualizing the Plane's Skeleton}
+
+The plane contains the line  
+\[
+L_1: \frac{x-1}{1} = \frac{y-2}{2} = \frac{z-3}{3}
+\]  
+so it passes through $A(1, 2, 3)$ and is parallel to $\vec{d_1} = \hat{i} + 2\hat{j} + 3\hat{k}$.  
+It is also parallel to the line  
+\[
+L_2: \frac{x}{1} = \frac{y}{1} = \frac{z}{4}
+\]  
+so it is parallel to $\vec{d_2} = \hat{i} + \hat{j} + 4\hat{k}$.
+
+The normal vector $\vec{n}$ is the cross product:
+\[
+\vec{n} = \vec{d_1} \times \vec{d_2} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} = 5\hat{i} - \hat{j} - \hat{k}.
+\]
+
+Using point–normal form:
+\[
+5(x-1) - (y-2) - (z-3) = 0 \quad\Rightarrow\quad 5x - y - z = 0.
+\]
+
+Check the points:  
+(a) $(1, 0, 5) \Rightarrow 5(1) - 0 - 5 = 0$ (satisfied).  
+(b) $(0, 3, -5) \Rightarrow 5(0) - 3 + 5 = 2 \neq 0$.  
+(c) $(-1, -3, 0) \Rightarrow 5(-1) + 3 - 0 = -2 \neq 0$.  
+(d) $(1, -2, 5) \Rightarrow 5(1) + 2 - 5 = 2 \neq 0$.
+
+$\boxed{\text{Answer: (a)}}$
+

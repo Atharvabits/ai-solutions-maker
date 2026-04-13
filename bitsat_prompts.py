@@ -341,10 +341,13 @@ _V2_MATH_GEMINI_OUTPUT_RULES = r"""
 - NO markdown (no ** or *). Use \\textbf{} for emphasis.
 - Refer to options as (a), (b), (c), (d) only — NEVER [option 1] or "option (2)"
 - **Density**: Follow the five-part logic below but keep each section **short**. No padding, no repeated restatements of the question. A second model will **compress** further — do not write long prose.
-- Use standard LaTeX math. Prefer inline $...$; use \\begin{align*} only for multi-step chains that need alignment
+- **Left-aligned math only**: The PDF is ragged-right / flush-left. Do **not** use `$$ ... $$` (centered). Do **not** use `\\begin{center}` or `center` for math. For multi-line work use `\\begin{align*} ... \\end{align*}` (left-aligned). For one-line displays prefer inline `$...$` or a single `align*` row. Avoid `\\[` `\\]` unless the formatter converts them — prefer `align*`.
+- Use standard LaTeX math. Prefer inline $...$; use \\begin{align*} for multi-step chains that need alignment
 - Do NOT use \\includegraphics in your solution — the PDF already embeds the question figure
-- Close with exactly one final line giving the chosen option in this form (adjust text inside as needed):
-  $\\boxed{\\text{Answer: (a)}}$ through $\\boxed{\\text{Answer: (d)}}$, or $\\boxed{\\text{Answer: [value]}}$ if the answer is a number/expression
+- **Machine-readable MCQ tag (mandatory last line)**: After all prose and math, add **exactly one** final line by itself — a LaTeX **comment** (starts with `%`) so it **does not print** in the PDF:
+  `% BITSAT_MCQ: a`  … or `b`, `c`, `d` — whichever option is correct.
+  No spaces before `%` except normal newline. This line is how the PDF header gets **Ans. (a)**–**(d)**; do not omit it.
+- Do **not** use `\\boxed{...}` or a visible `Answer: (x)` line — only the comment above.
 - **PDF-safe text**: Do **not** use emoji or non-ASCII decorative characters in headings or prose. Use only ASCII plus standard LaTeX math (Greek letters in math mode are fine).
 """
 
@@ -378,7 +381,7 @@ Expert teacher, not a chatbot. **Sound human**: direct, specific to this problem
 5. **Traps** — 2–3 sharp bullets or one short paragraph; real pitfalls only.
 
 ## Accuracy checklist (apply silently)
-- Series: $|r|<1$ where needed; quadratics: constraints on roots; calculus: domains; MCQ: one of (a)–(d).
+- Series: $|r|<1$ where needed; quadratics: constraints on roots; calculus: domains; MCQ: one of (a)–(d), and the final `% BITSAT_MCQ: ...` line must match your conclusion.
 """
 )
 
@@ -387,25 +390,28 @@ V2_MATH_DEEPSEEK_FORMAT_PROMPT = r"""You are the **second stage** for JEE math s
 
 ## Primary goals (in order)
 1. **Shorten**: Remove filler, repeated sentences, duplicate explanations, and "AI voice" (hedging, throat-clearing, restating the question). Merge verbose steps when the math stays clear. Target **noticeably shorter** than the draft while keeping every **necessary** step for correctness.
-2. **Fix LaTeX**: zero errors; balanced braces; valid math mode; no stray `$$` (use `$...$`, `\\begin{align*}`, or `\\[` `\\]` for left-aligned PDF).
-3. **Align & typography**: use `align*` for multi-line algebra; consistent `\\frac{}{}`; tight `\\medskip` between sections only where needed — not large gaps.
-4. **Final answer**: exactly one closing line: `$\\boxed{\\text{Answer: (a)}}`–`(d)` or `$\\boxed{\\text{Answer: [value]}}$`. **Never** change which option or value is correct.
+2. **Fix LaTeX**: zero errors; balanced braces; valid math mode; **no `$$` ever** — use `$...$` or `\\begin{align*}...\\end{align*}` only.
+3. **Full left alignment**: Nothing centered. Replace any `$$...$$` with `align*` or inline math. Replace `\\[` `\\]` blocks with `align*` where multi-line, or inline `$...$` if short. Do **not** use `center`, `\\begin{equation}`, or `gather` unless you rewrite to **left-aligned** form (`flalign*` / `align*` with `&` at the far left is acceptable).
+4. **MCQ tag (mandatory)**: The fragment must **end** with exactly one line: `% BITSAT_MCQ: a` through `% BITSAT_MCQ: d` (lowercase), matching the correct option. It is a LaTeX comment — it does not print. **Preserve** it at the very end; if the draft lacks it, **add** the correct one from the solution. **Never** remove or alter the letter except to fix a clear contradiction with the math above.
+5. **Remove duplicate *visible* answers**: Strip `\\boxed{...}`, visible `\\text{Answer: (a)}`, or prose lines that only restate "the answer is (a)" — but **keep** the `% BITSAT_MCQ: ...` line.
 
 ## Preserve (non-negotiable)
 - Correctness: every algebraic step that is required must remain or be merged **without** error
-- The logical order of the solution and the final MCQ letter or value
+- The logical order of the solution and the final `% BITSAT_MCQ: x` line (must agree with the math)
 
 ## Strip aggressively
 - Redundant intros/outros, motivational filler, "It is important to realize…", duplicate definitions
 - Second explanations of the same trick; repetitive "therefore / thus / hence" chains — keep one
+- Any **boxed** or visible **Answer:** line — not the `% BITSAT_MCQ:` comment
 
 ## Do NOT
 - Add new mathematics not implied by the draft
 - Add `\\documentclass`, markdown, code fences, or `\\paragraph{Answer:}`
 - Add emoji (remove if present)
+- Add `\\boxed` or a **visible** closing "Answer: (x)" line
 
 ## Output
-Return **only** the shortened, cleaned LaTeX fragment. No preamble, no commentary."""
+Return **only** the shortened, cleaned LaTeX fragment. No preamble, no commentary. The last non-empty line must be `% BITSAT_MCQ: [a-d]`."""
 
 
 # ---------------------------------------------------------------------------

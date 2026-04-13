@@ -158,6 +158,28 @@ def parse_question_block(block: str, bitsat_dir: Path) -> dict[str, Any] | None:
     }
 
 
+def text_from_gemini_response(resp: Any) -> str:
+    """Concatenate only text parts from generate_content; avoids UserWarning when parts include thought_signature."""
+    try:
+        cands = getattr(resp, "candidates", None) or []
+        if not cands:
+            return (getattr(resp, "text", None) or "").strip()
+        content = getattr(cands[0], "content", None)
+        parts = getattr(content, "parts", None) if content else None
+        if not parts:
+            return (getattr(resp, "text", None) or "").strip()
+        chunks: list[str] = []
+        for p in parts:
+            t = getattr(p, "text", None)
+            if t:
+                chunks.append(t)
+        if chunks:
+            return "".join(chunks).strip()
+    except (AttributeError, IndexError, TypeError):
+        pass
+    return (getattr(resp, "text", None) or "").strip()
+
+
 def _missing_refs(segment: str, bitsat_dir: Path) -> list[str]:
     bad: list[str] = []
     for m in IMG_TAG.finditer(segment):
@@ -167,7 +189,7 @@ def _missing_refs(segment: str, bitsat_dir: Path) -> list[str]:
 
 
 def _parse_choice_from_response(resp: Any) -> tuple[int | None, str]:
-    raw = (resp.text or "").strip()
+    raw = text_from_gemini_response(resp)
     if resp.parsed is not None:
         if isinstance(resp.parsed, dict) and "choice" in resp.parsed:
             c = resp.parsed["choice"]
@@ -280,7 +302,7 @@ def run_digest(
         },
     )
     resp = generate_with_retry(client, model, parts, config)
-    raw = (resp.text or "").strip()
+    raw = text_from_gemini_response(resp)
     if resp.parsed is not None and isinstance(resp.parsed, dict):
         return resp.parsed, raw
     try:

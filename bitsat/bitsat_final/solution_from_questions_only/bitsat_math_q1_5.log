@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.2.13)  13 APR 2026 09:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2026.2.13)  13 APR 2026 09:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -352,42 +352,40 @@ L3 programming layer <2025-01-18>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 4903 strings out of 474662
- 76253 string characters out of 5751109
- 491780 words of memory out of 5000000
- 27870 multiletter control sequences out of 15000+600000
- 580282 words of font info for 91 fonts, out of 8000000 for 9000
+ 4901 strings out of 474662
+ 76236 string characters out of 5751109
+ 490780 words of memory out of 5000000
+ 27869 multiletter control sequences out of 15000+600000
+ 579506 words of font info for 90 fonts, out of 8000000 for 9000
  319 hyphenation exceptions out of 8191
- 57i,12n,65p,319b,405s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,12n,65p,319b,464s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </Users/shadab/Library/texlive/2025basic/texmf-var/fonts/pk/ljfour/jknappen/
 ec/ecrm1000.600pk> </Users/shadab/Library/texlive/2025basic/texmf-var/fonts/pk/
 ljfour/jknappen/ec/ecrm0800.600pk> </Users/shadab/Library/texlive/2025basic/tex
-mf-var/fonts/pk/ljfour/jknappen/ec/ecbx0800.600pk> </Users/shadab/Library/texli
-ve/2025basic/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk> </Users/shad
-ab/Library/texlive/2025basic/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1440.600
+mf-var/fonts/pk/ljfour/jknappen/ec/ecbx0900.600pk> </Users/shadab/Library/texli
+ve/2025basic/texmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1440.600pk> </Users/shad
+ab/Library/texlive/2025basic/texmf-var/fonts/pk/ljfour/jknappen/ec/ecrm0900.600
 pk> </Users/shadab/Library/texlive/2025basic/texmf-var/fonts/pk/ljfour/jknappen
-/ec/ecrm0900.600pk> </Users/shadab/Library/texlive/2025basic/texmf-var/fonts/pk
-/ljfour/jknappen/ec/ecbx1728.600pk> </Users/shadab/Library/texlive/2025basic/te
-xmf-var/fonts/pk/ljfour/jknappen/ec/ecbx1000.600pk></usr/local/texlive/2025basi
-c/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb></usr/local/texlive/
-2025basic/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/local/
-texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/loc
-al/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/
-local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></u
-sr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><
-/usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb
-></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.p
-fb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy
-6.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/c
-msy8.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/c
-m/cmsy9.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfont
-s/symbols/msam10.pfb>
+/ec/ecbx1728.600pk> </Users/shadab/Library/texlive/2025basic/texmf-var/fonts/pk
+/ljfour/jknappen/ec/ecbx1000.600pk></usr/local/texlive/2025basic/texmf-dist/fon
+ts/type1/public/amsfonts/cmextra/cmex8.pfb></usr/local/texlive/2025basic/texmf-
+dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/local/texlive/2025basi
+c/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2025b
+asic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/20
+25basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive
+/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texli
+ve/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/tex
+live/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/t
+exlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local
+/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/lo
+cal/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr
+/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb>
 Output written on "/Users/shadab/Desktop/projects timepass/python_project/bitsa
-t/bitsat_final/solution_from_questions_only/bitsat_math_q1_5.pdf" (2 pages, 171
-311 bytes).
+t/bitsat_final/solution_from_questions_only/bitsat_math_q1_5.pdf" (2 pages, 168
+147 bytes).
 PDF statistics:
- 253 PDF objects out of 1000 (max. 8388607)
- 74 compressed objects within 1 object stream
+ 242 PDF objects out of 1000 (max. 8388607)
+ 70 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  1 words of extra memory for PDF output out of 10000 (max. 10000000)
 

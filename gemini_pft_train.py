@@ -42,6 +42,8 @@ from google.genai import errors as genai_errors
 from google import genai
 from google.genai import types
 
+from bitsat_gemini_train import text_from_gemini_response
+
 IMAGE_REF = re.compile(r"!\[image\]\(([^)]+)\)")
 CORRECT_OPTION = re.compile(
     r"^\s*(\d+)\.\s[^\n]*\*\*\(correct\)\*\*",
@@ -142,7 +144,7 @@ def mime_for(path: Path) -> str:
 
 
 def _parse_choice_from_response(resp: Any) -> tuple[int | None, str]:
-    raw = (resp.text or "").strip()
+    raw = text_from_gemini_response(resp)
     if resp.parsed is not None:
         if isinstance(resp.parsed, dict) and "choice" in resp.parsed:
             c = resp.parsed["choice"]
@@ -260,7 +262,7 @@ def ask_gemini_digest(
                 contents=parts,
                 config=config,
             )
-            raw = (resp.text or "").strip()
+            raw = text_from_gemini_response(resp)
             if resp.parsed is not None and isinstance(resp.parsed, dict):
                 return resp.parsed, raw
             data = json.loads(raw)

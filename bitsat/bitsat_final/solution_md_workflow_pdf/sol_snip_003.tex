@@ -1,0 +1,88 @@
+The Boundedness Clue
+
+The examiner has hidden the most critical piece of information in a single word: \textbf{bounded}. When you see a linear differential equation where the solution involves an exponential term like $e^x$, and the problem states the function remains bounded as $x \to \infty$, it is a direct hint that the coefficient of that growing exponential must be zero. This "kills" the part of the function that would otherwise blow up to infinity. The equation itself, $\frac{dy}{dx} - y = \cos x - \sin x$, is a classic first-order linear form, but the boundedness condition is what simplifies it from a family of curves to a specific function.
+
+ The Rigorous Algebraic Route
+
+We start by identifying the differential equation as a first-order linear equation of the form $\frac{dy}{dx} + P(x)y = Q(x)$. Here, $P(x) = -1$ and $Q(x) = \cos x - \sin x$.
+
+\textbf{Step 1: Find the Integrating Factor (IF)}
+The integrating factor is given by:
+\[
+IF = e^{\int P(x) dx} = e^{\int -1 dx} = e^{-x}
+\]
+
+\textbf{Step 2: Solve the General Equation}
+Multiplying the entire DE by the IF, we get:
+\[
+e^{-x} \frac{dy}{dx} - e^{-x}y = e^{-x}(\cos x - \sin x)
+\]
+\[
+\frac{d}{dx}(y \cdot e^{-x}) = e^{-x} \cos x - e^{-x} \sin x
+\]
+
+Now, we integrate both sides with respect to $x$:
+\[
+y \cdot e^{-x} = \int e^{-x}(\cos x - \sin x) dx + C
+\]
+
+To solve the integral $\int e^{-x}(\cos x - \sin x) dx$, notice that:
+\[
+\frac{d}{dx}(e^{-x} \sin x) = -e^{-x} \sin x + e^{-x} \cos x
+\]
+This matches our integrand perfectly. Thus:
+\[
+y \cdot e^{-x} = e^{-x} \sin x + C
+\]
+\[
+y = \sin x + C e^x
+\]
+
+\textbf{Step 3: Apply the Boundedness Condition}
+We are told $y$ is bounded as $x \to \infty$. 
+As $x \to \infty$, $\sin x$ oscillates between $-1$ and $1$ (bounded).
+However, $C e^x$ will approach $\infty$ or $-\infty$ unless $C = 0$.
+Therefore, $C = 0$, and our function is $f(x) = \sin x$.
+
+\textbf{Step 4: Calculate the Enclosed Area}
+We need the area bounded by $y = \sin x$, $y = \cos x$, and the $y$-axis ($x=0$) in the first quadrant.
+The curves $y = \sin x$ and $y = \cos x$ intersect when $\sin x = \cos x$, which gives $x = \frac{\pi}{4}$.
+In the interval $[0, \frac{\pi}{4}]$, $\cos x \ge \sin x$.
+\[
+\text{Area} = \int_{0}^{\pi/4} (\cos x - \sin x) dx
+\]
+\[
+\text{Area} = [\sin x + \cos x]_{0}^{\pi/4}
+\]
+\[
+\text{Area} = (\sin \frac{\pi}{4} + \cos \frac{\pi}{4}) - (\sin 0 + \cos 0)
+\]
+\[
+\text{Area} = \left(\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}}\right) - (0 + 1) = \sqrt{2} - 1
+\]
+
+ The "Inspection" Shortcut
+
+In a competitive exam, you can often "guess" the particular solution for simple trigonometric DEs. Look at the equation:
+\[
+\frac{dy}{dx} - y = \cos x - \sin x
+\]
+If we test $y = \sin x$, then $\frac{dy}{dx} = \cos x$.
+Substituting these into the left-hand side: $\cos x - \sin x$.
+It matches the right-hand side perfectly! 
+Since the general solution is $y = y_p + C e^x$, and the "bounded" condition immediately tells us $C=0$, we find $f(x) = \sin x$ in under 10 seconds. From there, the area between $\sin x$ and $\cos x$ from $0$ to their intersection is a standard result that many students memorize as $\sqrt{2}-1$.
+
+ Geometric Visualization
+
+Think of the unit square in the first quadrant. The area under $\cos x$ from $0$ to $\pi/4$ is the "top-left" chunk, and the area under $\sin x$ is the "bottom-right" chunk. By subtracting the area of $\sin x$ from $\cos x$ over this interval, we are finding the leaf-shaped region that starts at the $y$-axis and tapers off at the intersection point $( \frac{\pi}{4}, \frac{1}{\sqrt{2}} )$. Visually, since $\cos 0 = 1$ and $\sin 0 = 0$, the gap is largest at the $y$-axis and closes at $\pi/4$.
+
+ The "Infinity" and "Intersection" Traps
+
+\textbf{Where 90\% of students lose marks here:}
+1. \textbf{The $C$ Trap}: Many students forget the constant of integration or don't know how to handle the "bounded" condition. They might try to use $y(0)$ or some other non-existent point. Remember: $e^x$ is the enemy of boundedness.
+2. \textbf{The Limit Trap}: The question mentions $x \in [0, \frac{\pi}{2}]$. A common mistake is to integrate from $0$ to $\frac{\pi}{2}$. However, the area "enclosed" by the two curves and the $y$-axis only exists up to their intersection point at $x = \frac{\pi}{4}$. Beyond that, the curves swap positions, and the region is no longer bounded by the $y$-axis.
+3. \textbf{The Sign Error}: When integrating $(\cos x - \sin x)$, the result is $(\sin x + \cos x)$. It is very easy to accidentally write $(\sin x - \cos x)$ and end up with a negative area or a value like $1 - \sqrt{2}$. Always check if your final area is positive; area cannot be negative!
+
+\[
+\boxed{\sqrt{2} - 1}
+\]

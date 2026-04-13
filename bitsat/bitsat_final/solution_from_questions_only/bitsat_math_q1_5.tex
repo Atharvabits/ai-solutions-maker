@@ -43,39 +43,32 @@ The plane containing the line \(\frac{x-1}{1}=\frac{y-2}{2}=\frac{z-3}{3}\) and 
 
 \vspace{0.85em}
 \solutionbox{%
-{\normalsize\textbf{Solution}} \hfill {\footnotesize\textbf{Ans. (a)}}
+{\normalsize\textbf{Solution}\quad\textbf{Ans.\ (a)}}
 \vspace{0.35em}
 \begingroup
 \sloppy
 \RaggedRight
+\setlength{\leftskip}{0pt}
+\setlength{\rightskip}{0pt}
 \setlength{\parskip}{0.22em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-The plane contains the direction vector $\langle 1, 2, 3 \rangle$ of the first line and is parallel to the second line with direction $\langle 1, 1, 4 \rangle$.  
-A normal vector is their cross product:
+\begin{flushleft}
+The plane contains the first line, so it passes through $(1,2,3)$ and has normal vector perpendicular to both lines' directions $\vec{v_1}=\langle1,2,3\rangle$ and $\vec{v_2}=\langle1,1,4\rangle$.  
 \[
-\vec{n} = \begin{vmatrix}
-\hat{i} & \hat{j} & \hat{k} \\
+\vec{n}=\vec{v_1}\times\vec{v_2}=
+\begin{vmatrix}
+\hat i & \hat j & \hat k \\
 1 & 2 & 3 \\
 1 & 1 & 4
-\end{vmatrix}
-= \hat{i}(8-3) - \hat{j}(4-3) + \hat{k}(1-2)
-= \langle 5, -1, -1 \rangle.
+\end{vmatrix}=5\hat i-\hat j-\hat k.
 \]
-Using point $(1, 2, 3)$ from the first line:
+Using point $(1,2,3)$,
 \[
-5(x-1) - (y-2) - (z-3) = 0 \;\Longrightarrow\; 5x - y - z = 0.
+5(x-1)-(y-2)-(z-3)=0 \;\Longrightarrow\; 5x-y-z=0.
 \]
-Check the options in $5x - y - z = 0$:
-\begin{align*}
-(a)&\ (1,0,5):\ 5(1)-0-5 = 0,\\
-(b)&\ (0,3,-5):\ 0-3+5 = 2,\\
-(c)&\ (-1,-3,0):\ -5+3-0 = -2,\\
-(d)&\ (1,-2,5):\ 5+2-5 = 2.
-\end{align*}
-Only (a) satisfies the equation.
-
-$\boxed{\text{Answer: (a)}}$
+Check $(1,0,5)$: $5(1)-0-5=0$, so it lies on the plane.
+\end{flushleft}
 \endgroup
 }
 
@@ -93,32 +86,33 @@ The maximum value of \(z=9 x+13 y\) subject to \(2 x+3 y \leq 18,2 x+y \leq 10, 
 
 \vspace{0.85em}
 \solutionbox{%
-{\normalsize\textbf{Solution}} \hfill {\footnotesize\textbf{Ans. (c)}}
+{\normalsize\textbf{Solution}\quad\textbf{Ans.\ (c)}}
 \vspace{0.35em}
 \begingroup
 \sloppy
 \RaggedRight
+\setlength{\leftskip}{0pt}
+\setlength{\rightskip}{0pt}
 \setlength{\parskip}{0.22em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
+\begin{flushleft}
 The feasible region is bounded by $x \ge 0$, $y \ge 0$, $2x+3y \le 18$, and $2x+y \le 10$.  
-Find the vertices:  
-
-- Intersection of $2x+3y=18$ and $2x+y=10$: subtract to get $2y=8 \Rightarrow y=4$, then $2x+4=10 \Rightarrow x=3$, so $B(3,4)$.  
-- Intercepts: $2x+3y=18$ gives $C(0,6)$; $2x+y=10$ gives $A(5,0)$; also $O(0,0)$.  
-
-Evaluate $z=9x+13y$:  
-\[
-\begin{aligned}
-&O(0,0):\; z=0,\\
-&A(5,0):\; z=45,\\
-&B(3,4):\; z=27+52=79,\\
-&C(0,6):\; z=78.
-\end{aligned}
-\]  
-Maximum is $79$.
-
-$\boxed{\text{Answer: (c)}}$
+Its vertices are $(0,0)$, $(5,0)$, $(0,6)$, and the intersection of $2x+3y=18$ and $2x+y=10$:
+\begin{align*}
+2x+3y&=18 \\
+2x+y&=10 \\
+\text{Subtracting gives }2y&=8 \;\Rightarrow\; y=4,\; x=3.
+\end{align*}
+Evaluate $z=9x+13y$:
+\begin{align*}
+z(0,0)&=0,\\
+z(5,0)&=45,\\
+z(0,6)&=78,\\
+z(3,4)&=27+52=79.
+\end{align*}
+The maximum is $79$.
+\end{flushleft}
 \endgroup
 }
 
@@ -136,39 +130,31 @@ A function \(y=f(x)\) satisfies the differential equation \(\frac{d y}{d x}-y=\c
 
 \vspace{0.85em}
 \solutionbox{%
-{\normalsize\textbf{Solution}} \hfill {\footnotesize\textbf{Ans. (a)}}
+{\normalsize\textbf{Solution}\quad\textbf{Ans.\ (a)}}
 \vspace{0.35em}
 \begingroup
 \sloppy
 \RaggedRight
+\setlength{\leftskip}{0pt}
+\setlength{\rightskip}{0pt}
 \setlength{\parskip}{0.22em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-The differential equation is  
-\[
-\frac{dy}{dx} - y = \cos x - \sin x .
-\]  
-The integrating factor is \(e^{-x}\). Multiplying both sides,
-\[
-\frac{d}{dx}\bigl(y e^{-x}\bigr) = e^{-x}(\cos x - \sin x).
-\]  
-Since \(\frac{d}{dx}\bigl(e^{-x}\sin x\bigr)=e^{-x}\cos x-e^{-x}\sin x\), integrating gives  
-\[
-y e^{-x} = e^{-x}\sin x + C \quad\Longrightarrow\quad y = \sin x + C e^{x}.
-\]  
-For \(y\) to remain bounded as \(x\to\infty\), we must have \(C=0\); hence \(f(x)=\sin x\).
+\begin{flushleft}
+The differential equation $\frac{dy}{dx} - y = \cos x - \sin x$ has integrating factor $e^{-x}$. Multiplying and integrating:
+\begin{align*}
+\frac{d}{dx}(y e^{-x}) &= e^{-x}(\cos x - \sin x) \\
+y e^{-x} &= e^{-x} \sin x + C \\
+y &= \sin x + C e^x
+\end{align*}
+Since $y$ must be bounded as $x \to \infty$, $C=0$, so $f(x)=\sin x$.
 
-The area enclosed by \(y=\sin x\), \(y=\cos x\) and \(x=0\) in the first quadrant is found from their intersection \(\sin x=\cos x\) at \(x=\pi/4\):
-\[
-A = \int_{0}^{\pi/4} (\cos x - \sin x)\,dx
-    = \bigl[\sin x + \cos x\bigr]_{0}^{\pi/4}
-    = \left(\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{2}}\right)-(0+1)
-    = \sqrt{2}-1.
-\]
-
-\[
-\boxed{\text{Answer: (a)}}
-\]
+The curves $y=\sin x$ and $y=\cos x$ intersect at $x=\pi/4$ in the first quadrant. The area enclosed by these curves and the $y$-axis is:
+\begin{align*}
+A &= \int_0^{\pi/4} (\cos x - \sin x) \, dx = \left[\sin x + \cos x\right]_0^{\pi/4} \\
+&= \left(\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{2}}\right) - (0+1) = \sqrt{2}-1
+\end{align*}
+\end{flushleft}
 \endgroup
 }
 
@@ -186,42 +172,30 @@ Sum of series of \(\cot ^{-1} \frac{5}{\sqrt{3}}+\cot ^{-1} \frac{9}{\sqrt{3}}+\
 
 \vspace{0.85em}
 \solutionbox{%
-{\normalsize\textbf{Solution}} \hfill {\footnotesize\textbf{Ans. (b)}}
+{\normalsize\textbf{Solution}\quad\textbf{Ans.\ (b)}}
 \vspace{0.35em}
 \begingroup
 \sloppy
 \RaggedRight
+\setlength{\leftskip}{0pt}
+\setlength{\rightskip}{0pt}
 \setlength{\parskip}{0.22em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-The general term of the sequence $5,9,15,23,\dots$ is $a_n = n^2+n+3$.  
-The $n$th term of the series is  
+\begin{flushleft}
+The sequence of numerators is $5, 9, 15, 23, \dots$, with first differences $4, 6, 8, \dots$ and constant second difference $2$, so the general term is quadratic: $a_n = n^2 + n + 3$. Then
 \[
-T_n = \cot^{-1}\!\left(\frac{n^2+n+3}{\sqrt3}\right)
-      = \tan^{-1}\!\left(\frac{\sqrt3}{n^2+n+3}\right).
-\]  
-Write  
-\[
-\frac{\sqrt3}{n^2+n+3}
-   = \frac{\sqrt3}{3+n(n+1)}
-   = \frac{1/\sqrt3}{1+\frac{n(n+1)}{3}}
-   = \frac{\frac{n+1}{\sqrt3}-\frac{n}{\sqrt3}}
-          {1+\frac{n+1}{\sqrt3}\cdot\frac{n}{\sqrt3}} .
-\]  
-Hence  
-\[
-T_n = \tan^{-1}\!\left(\frac{n+1}{\sqrt3}\right)-\tan^{-1}\!\left(\frac{n}{\sqrt3}\right).
-\]  
-The sum telescopes:  
-\[
-S = \sum_{n=1}^{\infty} T_n
-   = \lim_{N\to\infty}\left[\tan^{-1}\!\left(\frac{N+1}{\sqrt3}\right)
-                           -\tan^{-1}\!\left(\frac{1}{\sqrt3}\right)\right]
-   = \frac{\pi}{2} - \frac{\pi}{6}
-   = \frac{\pi}{3}.
+T_n = \cot^{-1} \left( \frac{n^2 + n + 3}{\sqrt{3}} \right) = \tan^{-1} \left( \frac{\sqrt{3}}{n^2 + n + 3} \right).
 \]
-
-$\boxed{\text{Answer: (b)}}$
+Dividing numerator and denominator by $3$,
+\[
+T_n = \tan^{-1} \left( \frac{1/\sqrt{3}}{1 + \frac{n^2+n}{3}} \right) = \tan^{-1} \left( \frac{\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}}}{1 + \frac{n+1}{\sqrt{3}} \cdot \frac{n}{\sqrt{3}}} \right) = \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right).
+\]
+Hence
+\[
+S = \sum_{n=1}^{\infty} T_n = \lim_{N \to \infty} \left[ \tan^{-1} \left( \frac{N+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right) \right] = \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}.
+\]
+\end{flushleft}
 \endgroup
 }
 
@@ -239,31 +213,31 @@ Let \(A(4,7,8), B(2,3,4)\) and \(C(2,5,7)\) be the position vectors of the verti
 
 \vspace{0.85em}
 \solutionbox{%
-{\normalsize\textbf{Solution}} \hfill {\footnotesize\textbf{Ans. (b)}}
+{\normalsize\textbf{Solution}\quad\textbf{Ans.\ (b)}}
 \vspace{0.35em}
 \begingroup
 \sloppy
 \RaggedRight
+\setlength{\leftskip}{0pt}
+\setlength{\rightskip}{0pt}
 \setlength{\parskip}{0.22em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
+\begin{flushleft}
 \begin{align*}
-AB &= \sqrt{(4-2)^2 + (7-3)^2 + (8-4)^2} = \sqrt{4 + 16 + 16} = 6, \\
-AC &= \sqrt{(4-2)^2 + (7-5)^2 + (8-7)^2} = \sqrt{4 + 4 + 1} = 3.
+AB &= \sqrt{(4-2)^2 + (7-3)^2 + (8-4)^2} = \sqrt{4+16+16} = 6 \\
+AC &= \sqrt{(4-2)^2 + (7-5)^2 + (8-7)^2} = \sqrt{4+4+1} = 3
 \end{align*}
-Since $AD$ bisects $\angle A$, $BD:DC = AB:AC = 2:1$.  
-Using the section formula for $D$ on $BC$,
+Ratio $AB:AC = 2:1$. Point $D$ divides $BC$ in the ratio $2:1$:
 \[
-D = \left( \frac{2(2) + 1(2)}{3},\; \frac{2(5) + 1(3)}{3},\; \frac{2(7) + 1(4)}{3} \right) = \left( 2,\; \frac{13}{3},\; 6 \right).
+D = \left( \frac{2(2)+1(2)}{3}, \frac{2(5)+1(3)}{3}, \frac{2(7)+1(4)}{3} \right) = \left( 2, \frac{13}{3}, 6 \right)
 \]
 Then
 \begin{align*}
-AD &= \sqrt{(4-2)^2 + \left(7 - \frac{13}{3}\right)^2 + (8-6)^2} \\
-    &= \sqrt{4 + \left(\frac{8}{3}\right)^2 + 4} = \sqrt{8 + \frac{64}{9}} = \sqrt{\frac{136}{9}} = \frac{2\sqrt{34}}{3}.
+AD &= \sqrt{(4-2)^2 + \left(7-\frac{13}{3}\right)^2 + (8-6)^2} = \sqrt{4 + \frac{64}{9} + 4} \\
+&= \sqrt{\frac{136}{9}} = \frac{2\sqrt{34}}{3}
 \end{align*}
-
-\medskip
-$\boxed{\text{Answer: (b)}}$
+\end{flushleft}
 \endgroup
 }
 
