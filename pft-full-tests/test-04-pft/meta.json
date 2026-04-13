@@ -1,0 +1,16 @@
+{
+  "quizId": "1fa39992-bbed-4c23-bb27-c036cd400474",
+  "title": "Test 4 (PFT)",
+  "listPosition": {
+    "sectionOrder": 1,
+    "itemOrder": 4
+  },
+  "quiz": {
+    "quizId": "1fa39992-bbed-4c23-bb27-c036cd400474",
+    "examPattern": "BITSAT",
+    "durationMinutes": 180,
+    "name": "Test 4 (PFT)",
+    "publishedStatus": true
+  },
+  "questionCount": 142
+}

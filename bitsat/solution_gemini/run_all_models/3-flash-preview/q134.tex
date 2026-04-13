@@ -1,0 +1,43 @@
+% Question 134 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\textbf{1. Focal length of each plano-convex glass lens ($f_g$):}
+
+Given refractive index $n_g = 1.5$ and radius of curvature $R = 20$ cm. For a plano-convex lens:
+\[
+\frac{1}{f_g} = (n_g - 1) \left( \frac{1}{R_1} - \frac{1}{R_2} \right)
+\]
+Assuming the flat side is the first surface ($R_1 = \infty$) and the convex side is the second ($R_2 = -20$ cm):
+\[
+\frac{1}{f_g} = (1.5 - 1) \left( \frac{1}{\infty} - \frac{1}{-20} \right) = 0.5 \times \frac{1}{20} = \frac{1}{40} \text{ cm}^{-1}
+\]
+
+\medskip
+
+\textbf{2. Focal length of the oil lens ($f_o$):}
+
+The oil fills the space between the two convex surfaces. This forms a biconcave lens with refractive index $n_o = 1.7$. The radii of curvature for the oil lens are $R_1 = -20$ cm (matching the first glass lens) and $R_2 = +20$ cm (matching the second glass lens):
+\[
+\frac{1}{f_o} = (n_o - 1) \left( \frac{1}{R_1} - \frac{1}{R_2} \right) = (1.7 - 1) \left( \frac{1}{-20} - \frac{1}{20} \right)
+\]
+\[
+\frac{1}{f_o} = 0.7 \times \left( -\frac{2}{20} \right) = 0.7 \times (-0.1) = -0.07 = -\frac{7}{100} \text{ cm}^{-1}
+\]
+
+\medskip
+
+\textbf{3. Equivalent focal length of the combination ($F$):}
+
+Since the lenses are thin and in contact, the total power is the sum of individual powers:
+\[
+\frac{1}{F} = \frac{1}{f_{g1}} + \frac{1}{f_o} + \frac{1}{f_{g2}}
+\]
+\[
+\frac{1}{F} = \frac{1}{40} - \frac{7}{100} + \frac{1}{40} = \frac{2}{40} - \frac{7}{100}
+\]
+\[
+\frac{1}{F} = \frac{1}{20} - \frac{7}{100} = \frac{5 - 7}{100} = -\frac{2}{100} = -\frac{1}{50} \text{ cm}^{-1}
+\]
+\[
+F = -50 \text{ cm}
+\]

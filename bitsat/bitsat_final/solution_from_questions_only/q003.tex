@@ -1,0 +1,28 @@
+% Question 3 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+The differential equation is  
+\[
+\frac{dy}{dx} - y = \cos x - \sin x .
+\]  
+The integrating factor is \(e^{-x}\). Multiplying both sides,
+\[
+\frac{d}{dx}\bigl(y e^{-x}\bigr) = e^{-x}(\cos x - \sin x).
+\]  
+Since \(\frac{d}{dx}\bigl(e^{-x}\sin x\bigr)=e^{-x}\cos x-e^{-x}\sin x\), integrating gives  
+\[
+y e^{-x} = e^{-x}\sin x + C \quad\Longrightarrow\quad y = \sin x + C e^{x}.
+\]  
+For \(y\) to remain bounded as \(x\to\infty\), we must have \(C=0\); hence \(f(x)=\sin x\).
+
+The area enclosed by \(y=\sin x\), \(y=\cos x\) and \(x=0\) in the first quadrant is found from their intersection \(\sin x=\cos x\) at \(x=\pi/4\):
+\[
+A = \int_{0}^{\pi/4} (\cos x - \sin x)\,dx
+    = \bigl[\sin x + \cos x\bigr]_{0}^{\pi/4}
+    = \left(\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{2}}\right)-(0+1)
+    = \sqrt{2}-1.
+\]
+
+\[
+\boxed{\text{Answer: (a)}}
+\]

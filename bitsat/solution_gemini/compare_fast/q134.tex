@@ -1,0 +1,45 @@
+% Question 134 — gemini-2.5-flash (formatter LLM)
+% Stem images: 0
+
+Given: \( n_g = 1.5 \), \( n_o = 1.7 \), \( R = 20 \) cm. The combination consists of two plano-convex glass lenses and one biconcave oil lens in between.
+
+\medskip
+
+\textbf{For each plano-convex glass lens:}
+\[
+\frac{1}{f_g} = (n_g - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+For the first lens: \( R_1 = \infty \), \( R_2 = -20 \) cm.  
+For the second lens: \( R_1 = 20 \) cm, \( R_2 = \infty \).  
+In both cases:
+\[
+\frac{1}{f_g} = (1.5 - 1)\left(\frac{1}{20}\right) = 0.5 \times \frac{1}{20} = \frac{1}{40}
+\]
+
+\medskip
+
+\textbf{For the biconcave oil lens:}
+\[
+\frac{1}{f_o} = (n_o - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+The radii of curvature are \( R_1 = -20 \) cm and \( R_2 = 20 \) cm.  
+\[
+\frac{1}{f_o} = (1.7 - 1)\left(\frac{1}{-20} - \frac{1}{20}\right) = 0.7 \times \left(\frac{-2}{20}\right) = -\frac{7}{100}
+\]
+
+\medskip
+
+\textbf{Focal length of the combination \( F \):}
+\[
+\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_o} + \frac{1}{f_g}
+\]
+\[
+\frac{1}{F} = \frac{1}{40} - \frac{7}{100} + \frac{1}{40}
+\]
+\[
+\frac{1}{F} = \frac{2}{40} - \frac{7}{100} = \frac{1}{20} - \frac{7}{100}
+\]
+\[
+\frac{1}{F} = \frac{5}{100} - \frac{7}{100} = -\frac{2}{100} = -\frac{1}{50}
+\]
+Thus, \( F = -50 \) cm.

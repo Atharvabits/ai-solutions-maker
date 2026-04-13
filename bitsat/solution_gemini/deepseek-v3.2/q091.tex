@@ -1,0 +1,41 @@
+% Question 91 — deepseek/deepseek-v3.2 (formatter LLM)
+% Stem images: 1
+
+For an ideal gas, entropy change \(\Delta S\) is a state function, while work \(W\) is path-dependent.
+
+From the \(P\!-\!V\) diagram:  
+\(X \to Y\) is isochoric (\(V\) constant), \(Y \to Z\) is isobaric (\(P\) constant), and \(X \to Z\) is a straight line.
+
+\medskip
+
+\textbf{I.} \(W_{X\to Y\to Z} = W_{X\to Y} + W_{Y\to Z}\)  
+\(X\to Y\) is isochoric \(\Rightarrow W_{X\to Y}=0\).  
+Thus \(W_{X\to Y\to Z} = W_{Y\to Z} = P_Y (V_Z - V_Y) \neq W_{X\to Y}\) unless \(W_{X\to Y}=W_{X\to Y\to Z}\), which is false.  
+Hence statement (1) is false.
+
+\medskip
+
+\textbf{II.} \(\Delta S_{X\to Y\to Z} = \Delta S_{X\to Y}\)  
+Since entropy is a state function, \(\Delta S_{X\to Y\to Z} = \Delta S_{X\to Z}\).  
+This equals \(\Delta S_{X\to Y} + \Delta S_{Y\to Z}\), not merely \(\Delta S_{X\to Y}\) (unless \(\Delta S_{Y\to Z}=0\), which is not true here).  
+Thus statement (2) is false.
+
+\medskip
+
+\textbf{III.} \(\Delta S_{X\to Z} = \Delta S_{X\to Y} + \Delta S_{Y\to Z}\)  
+Entropy is additive over path segments for a reversible process, and as a state function, the total change equals the sum of changes along any path connecting the same endpoints.  
+Hence statement (3) is true.
+
+\medskip
+
+\textbf{IV.} \(W_{X\to Z} = W_{X\to Y} + W_{Y\to Z}\)  
+Work is path-dependent: \(W_{X\to Z}\) is the area under the straight line \(X\to Z\), while \(W_{X\to Y}+W_{Y\to Z}\) is the area under the step path (isochoric + isobaric). These areas are unequal.  
+Thus statement (4) is false.
+
+\medskip
+
+Only statement (3) is correct. However, given the options, if (2) is interpreted as \(\Delta S_{X\to Y\to Z} = \Delta S_{X\to Z}\) (a true statement often confused with the written form), then both (2) and (3) are true, corresponding to option (c).  
+
+\[
+\fbox{2,3}
+\]

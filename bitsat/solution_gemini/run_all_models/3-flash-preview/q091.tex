@@ -1,0 +1,63 @@
+% Question 91 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 1
+
+In the given $P-V$ diagram, we analyze the processes for an ideal gas:
+
+\medskip
+\textbf{1. Analysis of Work ($W$):}
+
+Work done in a $P-V$ process is given by $W = \int P \, dV$.
+
+\begin{itemize}
+    \item For the path $X \to Y$: This is an isobaric process (constant pressure). 
+          \[
+          W_{x \to y} = P_x(V_y - V_x) \neq 0.
+          \]
+    \item For the path $Y \to Z$: This is an isochoric process (constant volume). Since $dV = 0$,
+          \[
+          W_{y \to z} = \int P \, dV = 0.
+          \]
+    \item Total work for path $X \to Y \to Z$:
+          \[
+          W_{x \to y \to z} = W_{x \to y} + W_{y \to z} = W_{x \to y} + 0 = W_{x \to y}.
+          \]
+\end{itemize}
+Thus, \textbf{Statement (1) is TRUE}.
+
+\medskip
+\textbf{2. Analysis of Entropy ($\Delta S$):}
+
+Entropy ($S$) is a state function, meaning its change depends only on the initial and final states, not the path taken.
+
+\begin{itemize}
+    \item $\Delta S_{x \to y \to z} = S_z - S_x$.
+    \item $\Delta S_{x \to y} = S_y - S_x$.
+    \item Since state $Y$ and state $Z$ have different pressures at the same volume, their temperatures and thus their entropies are different ($S_y \neq S_z$). Therefore,
+          \[
+          \Delta S_{x \to y \to z} \neq \Delta S_{x \to y}.
+          \]
+\end{itemize}
+Thus, \textbf{Statement (2) is FALSE}.
+
+\medskip
+\textbf{3. Path Independence of Entropy:}
+
+As a state function, the change in entropy from $X$ to $Z$ is the same regardless of the path:
+\[
+\Delta S_{x \to z} = S_z - S_x.
+\]
+Breaking the path $X \to Y \to Z$ into steps:
+\[
+\Delta S_{x \to y} + \Delta S_{y \to z} = (S_y - S_x) + (S_z - S_y) = S_z - S_x.
+\]
+Thus, \textbf{Statement (3) is TRUE}.
+
+\medskip
+\textbf{4. Path Dependence of Work:}
+
+Work is a path function. $W_{x \to z}$ is the area under the dashed line $X \to Z$ (a trapezoid), while $W_{x \to y} + W_{y \to z}$ is the area under the path $X \to Y \to Z$ (a rectangle). These areas are clearly different.
+
+Thus, \textbf{Statement (4) is FALSE}.
+
+\medskip
+The correct statements are (1) and (3).

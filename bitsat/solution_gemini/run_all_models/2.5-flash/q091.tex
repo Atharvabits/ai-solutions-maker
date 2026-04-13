@@ -1,0 +1,83 @@
+% Question 91 — gemini-2.5-flash (formatter LLM)
+% Stem images: 1
+
+\textbf{Analysis of the statements}:
+
+\medskip
+
+\textbf{Statement (1):} $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}$
+
+Work done ($W$) in a $P$–$V$ diagram is the area under the process curve.
+
+For the path $\mathrm{X} \rightarrow \mathrm{Y} \rightarrow \mathrm{Z}$:
+\begin{align*}
+\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} &\text{ is the area of the rectangle under the line segment X–Y (isobaric expansion).} \\
+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}} &\text{ is the work for an isochoric process, so } \Delta V = 0 \text{ and } \mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}} = P\Delta V = 0.
+\end{align*}
+The total work done is
+\[
+\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} = \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} + \mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}} = \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} + 0 = \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}.
+\]
+Thus, statement (1) is \textbf{correct}.
+
+\medskip
+
+\textbf{Statement (2):} $\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}$
+
+Entropy change ($\Delta S$) is a state function, so
+\[
+\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} = \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} + \Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}.
+\]
+For statement (2) to be correct, $\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}$ must be zero.
+
+The process $\mathrm{Y} \rightarrow \mathrm{Z}$ is isochoric with decreasing pressure. For an ideal gas, $P \propto T$ at constant volume, so $T_Z < T_Y$.
+
+For an isochoric process,
+\[
+\Delta S = nC_v \ln\!\left(\frac{T_Z}{T_Y}\right).
+\]
+Since $T_Z < T_Y$, $\ln(T_Z/T_Y) < 0$, hence $\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}} \neq 0$.
+
+Therefore,
+\[
+\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} \neq \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}.
+\]
+Thus, statement (2) is \textbf{incorrect}.
+
+\medskip
+
+\textbf{Statement (3):} $\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}+\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}$
+
+Since entropy is a state function, the change from X to Z is independent of the path:
+\[
+\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}} = \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} = \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} + \Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}.
+\]
+Thus, statement (3) is \textbf{correct}.
+
+\medskip
+
+\textbf{Statement (4):} $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}}$
+
+Work is a path function. The right side is the work along $\mathrm{X} \rightarrow \mathrm{Y} \rightarrow \mathrm{Z}$, which equals $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}$ (as shown in statement (1)).
+
+The left side, $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}$, is the work along the direct dashed path from X to Z. The area under $\mathrm{X} \rightarrow \mathrm{Y} \rightarrow \mathrm{Z}$ (a rectangle) differs from the area under $\mathrm{X} \rightarrow \mathrm{Z}$ (a trapezoid).
+
+Hence,
+\[
+\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}} \neq \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}},
+\]
+so statement (4) is \textbf{incorrect}.
+
+\medskip
+
+\textbf{Conclusion}:
+Statements (1) and (3) are correct.
+
+Comparing with the given options:
+\begin{itemize}
+\item (a) 1,2 (Incorrect)
+\item (b) 1,3 (Correct)
+\item (c) 2,3 (Incorrect)
+\item (d) 1,2,3 (Incorrect)
+\end{itemize}
+

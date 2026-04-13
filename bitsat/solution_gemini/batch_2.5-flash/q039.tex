@@ -1,0 +1,88 @@
+% Question 39 — gemini-2.5-flash (formatter LLM)
+% Stem images: 0
+
+The given series is 
+\[
+S = 1 + 4x + 7x^{2} + 10x^{3} + \dots
+\]
+This is an Arithmetico‑Geometric Progression (AGP).  
+The arithmetic progression (AP) part is \(1, 4, 7, 10, \dots\), with first term \(a = 1\) and common difference \(d = 3\).  
+The geometric progression (GP) part is \(1, x, x^{2}, x^{3}, \dots\), with common ratio \(x\).
+
+\medskip
+
+The sum to infinity of an AGP, where \(|x| < 1\), can be found using the formula:
+\[
+S = \frac{a}{1-x} + \frac{dx}{(1-x)^{2}}
+\]
+
+Substituting \(a = 1\) and \(d = 3\):
+\[
+S = \frac{1}{1-x} + \frac{3x}{(1-x)^{2}}
+\]
+
+Combine the terms over a common denominator:
+\begin{align*}
+S &= \frac{1(1-x)}{(1-x)^{2}} + \frac{3x}{(1-x)^{2}} \\
+  &= \frac{1 - x + 3x}{(1-x)^{2}} \\
+  &= \frac{1 + 2x}{(1-x)^{2}}
+\end{align*}
+
+We are given that the sum to infinity \(S = \dfrac{35}{16}\). Thus,
+\[
+\frac{35}{16} = \frac{1+2x}{(1-x)^{2}}
+\]
+
+\medskip
+
+Now solve for \(x\):
+\[
+35(1-x)^{2} = 16(1+2x)
+\]
+Expand both sides:
+\[
+35(1 - 2x + x^{2}) = 16 + 32x
+\]
+\[
+35 - 70x + 35x^{2} = 16 + 32x
+\]
+
+Rearrange to form a quadratic equation:
+\[
+35x^{2} - 70x - 32x + 35 - 16 = 0
+\]
+\[
+35x^{2} - 102x + 19 = 0
+\]
+
+Use the quadratic formula \(x = \dfrac{-b \pm \sqrt{b^{2} - 4ac}}{2a}\) with \(a = 35\), \(b = -102\), \(c = 19\):
+\[
+x = \frac{-(-102) \pm \sqrt{(-102)^{2} - 4 \cdot 35 \cdot 19}}{2 \cdot 35}
+\]
+\[
+x = \frac{102 \pm \sqrt{10404 - 2660}}{70}
+\]
+\[
+x = \frac{102 \pm \sqrt{7744}}{70}
+\]
+
+Since \(\sqrt{7744} = 88\),
+\[
+x = \frac{102 \pm 88}{70}
+\]
+
+This gives two possibilities:
+\[
+x_{1} = \frac{102 + 88}{70} = \frac{190}{70} = \frac{19}{7},
+\qquad
+x_{2} = \frac{102 - 88}{70} = \frac{14}{70} = \frac{1}{5}
+\]
+
+The condition \(|x| < 1\) must hold.  
+For \(x_{1} = \dfrac{19}{7}\), \(|\frac{19}{7}| \approx 2.71 > 1\).  
+For \(x_{2} = \dfrac{1}{5}\), \(|\frac{1}{5}| = 0.2 < 1\).
+
+Hence the correct value is 
+\[
+x = \frac{1}{5}
+\]

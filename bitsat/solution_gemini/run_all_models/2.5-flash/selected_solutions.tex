@@ -1,0 +1,631 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{mathtools}
+\usepackage{ragged2e}
+\usepackage[shortlabels]{enumitem}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\graphicspath{{../../../images/}}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.35em, parsep=0.25em, topsep=0.35em}
+\allowdisplaybreaks
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\textbf{BITSAT --- Selected Solutions}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\questionbox}[1]{#1}
+\newcommand{\solutionbox}[1]{#1}
+
+\title{\textbf{BITSAT --- Selected Solutions}\\[0.3em]\large gemini-2.5-flash — all 6 from cache (no API)}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\section*{Question 39}
+\questionbox{%
+If the sum to infinity of the series \(1+4 x+7 x^2+10 x^3+\) \(\_\_\_\_\) is \(\frac{35}{16}\), where \(|x|<1\), then \(x\) is equal to
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(\frac{19}{7}\) & \textbf{(b)} \(\frac{1}{5}\) \\
+\textbf{(c)} \(\frac{1}{4}\) & \textbf{(d)} \(\frac{4}{7}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+The given series is \(S = 1+4x+7x^2+10x^3+\dots\).  
+This is an Arithmetico-Geometric Progression (AGP).
+
+Let the series be \(S\).
+\[
+S = 1+4x+7x^2+10x^3+\dots \quad (1)
+\]
+
+Multiply equation (1) by \(x\):
+\[
+xS = x+4x^2+7x^3+10x^4+\dots \quad (2)
+\]
+
+Subtract equation (2) from equation (1):
+\[
+S - xS = 1 + (4x-x) + (7x^2-4x^2) + (10x^3-7x^3) + \dots
+\]
+\[
+S(1-x) = 1 + 3x + 3x^2 + 3x^3 + \dots
+\]
+\[
+S(1-x) = 1 + 3x(1+x+x^2+\dots)
+\]
+
+The term \(1+x+x^2+\dots\) is an infinite geometric series with first term \(a=1\) and common ratio \(r=x\).  
+Since \(|x|<1\), its sum to infinity is \(\frac{1}{1-x}\).
+
+Substituting this into the equation:
+\[
+S(1-x) = 1 + 3x\left(\frac{1}{1-x}\right)
+\]
+\[
+S(1-x) = \frac{1(1-x) + 3x}{1-x}
+\]
+\[
+S(1-x) = \frac{1-x+3x}{1-x}
+\]
+\[
+S(1-x) = \frac{1+2x}{1-x}
+\]
+
+Now, solve for \(S\):
+\[
+S = \frac{1+2x}{(1-x)^2}
+\]
+
+We are given that the sum to infinity \(S = \frac{35}{16}\).  
+So, we set up the equation:
+\[
+\frac{1+2x}{(1-x)^2} = \frac{35}{16}
+\]
+
+Cross-multiply:
+\[
+16(1+2x) = 35(1-x)^2
+\]
+\[
+16+32x = 35(1-2x+x^2)
+\]
+\[
+16+32x = 35-70x+35x^2
+\]
+
+Rearrange the terms to form a quadratic equation:
+\[
+35x^2 - 70x - 32x + 35 - 16 = 0
+\]
+\[
+35x^2 - 102x + 19 = 0
+\]
+
+We solve this quadratic equation using the quadratic formula \(x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}\).  
+Here, \(a=35\), \(b=-102\), \(c=19\).
+\[
+x = \frac{-(-102) \pm \sqrt{(-102)^2 - 4(35)(19)}}{2(35)}
+\]
+\[
+x = \frac{102 \pm \sqrt{10404 - 2660}}{70}
+\]
+\[
+x = \frac{102 \pm \sqrt{7744}}{70}
+\]
+
+To find \(\sqrt{7744}\): \(80^2 = 6400\) and \(90^2 = 8100\). The number ends in 4, so the square root must end in 2 or 8.  
+Let's try \(88^2 = 7744\).
+\[
+x = \frac{102 \pm 88}{70}
+\]
+
+We have two possible values for \(x\):
+\begin{align*}
+x_1 &= \frac{102 + 88}{70} = \frac{190}{70} = \frac{19}{7} \\[2mm]
+x_2 &= \frac{102 - 88}{70} = \frac{14}{70} = \frac{1}{5}
+\end{align*}
+
+The problem states that \(|x|<1\).  
+For \(x_1 = \frac{19}{7}\), \(\left|\frac{19}{7}\right| \approx 2.71\), which is greater than 1. So, \(x_1\) is not a valid solution.  
+For \(x_2 = \frac{1}{5}\), \(\left|\frac{1}{5}\right| = 0.2\), which is less than 1. So, \(x_2\) is the valid solution.
+
+Thus, \(x = \frac{1}{5}\).
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 47}
+\questionbox{%
+A piece of blue glass heated to a high temperature and a piece of red glass at room temperature are taken inside a dimly-lit room. Then,
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} The blue piece will look blue and the red piece will look red as usual & \textbf{(b)} The red piece will look brighter red and the blue piece will look ordinary blue \\
+\textbf{(c)} The blue will look brighter as compared to the red piece & \textbf{(d)} Both the pieces will look equal red \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (c)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+When a piece of blue glass is heated to a high temperature, it starts to emit thermal radiation. According to Kirchhoff's law of thermal radiation, a good absorber of a particular wavelength of light is also a good emitter of that same wavelength when heated.
+
+Blue glass appears blue because it transmits blue light and absorbs other colors, particularly red light. Therefore, blue glass is a strong absorber of red light.
+
+\medskip
+When this blue glass is heated to a high temperature, it will become a strong emitter of red light. Consequently, the heated blue glass will glow red. Since it is glowing due to its high temperature, it will appear significantly brighter than an object that is merely reflecting ambient light.
+
+\medskip
+On the other hand, the red glass is at room temperature. It does not emit significant thermal radiation in the visible spectrum. In a dimly-lit room, it will reflect and transmit the red component of the dim ambient light. It will appear red, but it will not be particularly bright because the room itself is dimly lit and it's not emitting light.
+
+\medskip
+Comparing the two:
+\begin{enumerate}
+    \item The heated blue glass will glow red and be bright due to its own emission of light.
+    \item The red glass at room temperature will appear red but will be dim, as it only reflects/transmits the limited ambient light.
+\end{enumerate}
+Therefore, the blue piece (which is glowing red) will look brighter compared to the red piece.
+
+\medskip
+\textbf{Let's evaluate the given options:}
+\begin{enumerate}[(a)]
+    \item The blue piece will look blue and the red piece will look red as usual. This is incorrect because the heated blue glass will emit red light, not blue.
+    \item The red piece will look brighter red and the blue piece will look ordinary blue. This is incorrect. The red piece is at room temperature in a dim room, so it won't look brighter. The blue piece is heated and will glow red, not ordinary blue.
+    \item The blue will look brighter as compared to the red piece. This is correct. The heated blue glass emits light and glows brightly (red), while the red glass only reflects dim ambient light.
+    \item Both the pieces will look equal red. This is incorrect. While both might appear red (the blue glass glowing red, and the red glass reflecting red), the heated blue glass will be significantly brighter due to its emission.
+\end{enumerate}
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 86}
+\questionbox{%
+Terpinen-4-ol is an active ingredient in tea tree oil has the following structure
+
+\begin{center}
+\includegraphics[width=0.18\linewidth]{42.png}
+\end{center}
+>
+The correct observations for terpinen-4-ol is/are
+I. It rotates the plane of plane polarized light.
+II. It reacts with Baeyer's reagent to form form a triol
+III. On reaction with NaBr and \(\mathrm{H}_2 \mathrm{SO}_4\), it gives a di bromo compound
+IV. On ozonolysis it gives a compound with molecular formula \(\mathrm{C}_{10} \mathrm{H}_{18} \mathrm{O}_3\)
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} I, II, III and IV & \textbf{(b)} I, III and IV \\
+\textbf{(c)} II and III & \textbf{(d)} III and IV \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (a)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+The structure of Terpinen-4-ol is given as:
+A cyclohexene ring with an isopropyl group and a hydroxyl group on the same carbon (let's call this C1), and a methyl group on the double bond (let's call the double bond C4=C5, with the methyl on C4). The hydroxyl group is a tertiary alcohol.
+
+\medskip
+\textbf{I. It rotates the plane of plane polarized light.}
+
+This statement implies that the molecule is chiral. A molecule is chiral if it possesses at least one chiral center and lacks a plane of symmetry or center of inversion.
+
+Let's examine the carbon atom (C1) bearing the \(-\mathrm{OH}\) group and the isopropyl group.
+C1 is bonded to four different groups:
+\begin{enumerate}
+    \item Hydroxyl group (\(-\mathrm{OH}\))
+    \item Isopropyl group (\(-\mathrm{CH}(\mathrm{CH}_3)_2\))
+    \item A path along the ring: \(-\mathrm{CH}_2-\mathrm{CH}_2-\mathrm{C}(\mathrm{CH}_3)=\mathrm{CH}-\)
+    \item The other path along the ring: \(-\mathrm{CH}_2-\mathrm{CH}=\mathrm{C}(\mathrm{CH}_3)-\mathrm{CH}_2-\)
+\end{enumerate}
+These two paths along the ring are different. Therefore, C1 is a chiral center.
+Since the molecule has a chiral center and no obvious plane of symmetry, it is chiral and will rotate the plane of plane polarized light.
+Thus, statement I is \textbf{TRUE}.
+
+\medskip
+\textbf{II. It reacts with Baeyer's reagent to form a triol.}
+
+Baeyer's reagent (cold, dilute, alkaline \(\mathrm{KMnO}_4\)) is used for the syn-dihydroxylation of alkenes. It adds two hydroxyl groups across a C=C double bond.
+
+Terpinen-4-ol has one C=C double bond and one existing \(-\mathrm{OH}\) group.
+Upon reaction with Baeyer's reagent, the C=C double bond will be converted into two new \(-\mathrm{OH}\) groups.
+Therefore, the product will have
+\[
+1\ (\text{original }-\mathrm{OH}) + 2\ (\text{new }-\mathrm{OH}\ \text{from C=C}) = 3\ \text{hydroxyl groups}.
+\]
+A compound with three hydroxyl groups is a triol.
+Thus, statement II is \textbf{TRUE}.
+
+\medskip
+\textbf{III. On reaction with NaBr and \(\mathrm{H}_2\mathrm{SO}_4\), it gives a dibromo compound.}
+
+\(\mathrm{NaBr}\) and \(\mathrm{H}_2\mathrm{SO}_4\) react to generate \(\mathrm{HBr}\). \(\mathrm{HBr}\) is a strong acid and a source of bromide ions.
+
+Terpinen-4-ol contains both a tertiary alcohol and a C=C double bond, both of which react with \(\mathrm{HBr}\).
+
+\begin{enumerate}
+    \item \textbf{Reaction with the alcohol group}: Tertiary alcohols react readily with \(\mathrm{HBr}\) via an \(\mathrm{S_N1}\) mechanism to replace the \(-\mathrm{OH}\) group with a \(-\mathrm{Br}\) atom.
+    \[
+    \mathrm{R-OH} + \mathrm{HBr} \rightarrow \mathrm{R-Br} + \mathrm{H_2O}
+    \]
+    \item \textbf{Reaction with the C=C double bond}: The C=C double bond undergoes electrophilic addition of \(\mathrm{HBr}\), following Markovnikov's rule, to form an alkyl bromide.
+    \[
+    \mathrm{C=C} + \mathrm{HBr} \rightarrow -\mathrm{CH}-\mathrm{CBr}-
+    \]
+\end{enumerate}
+Since both functional groups react with \(\mathrm{HBr}\), the molecule will incorporate two bromine atoms. One from the substitution of the \(-\mathrm{OH}\) group and one from the addition across the C=C double bond. The product will therefore be a dibromo compound.
+Thus, statement III is \textbf{TRUE}.
+
+\medskip
+\textbf{IV. On ozonolysis it gives a compound with molecular formula \(\mathrm{C}_{10}\mathrm{H}_{18}\mathrm{O}_3\).}
+
+First, let's determine the molecular formula of Terpinen-4-ol.
+The structure has 6 carbons in the ring, 1 methyl group, and 3 carbons in the isopropyl group. Total carbons = \(6 + 1 + 3 = 10\). (\(\mathrm{C}_{10}\))
+
+Counting hydrogens:
+\begin{align*}
+    &\text{C1 (with }-\mathrm{OH},\ \text{isopropyl)}: 0\ \mathrm{H} \\
+    &\text{C2 }(-\mathrm{CH}_2-): 2\ \mathrm{H} \\
+    &\text{C3 }(-\mathrm{CH}_2-): 2\ \mathrm{H} \\
+    &\text{C4 }(=\mathrm{C}(\mathrm{CH}_3)-): 0\ \mathrm{H}\ \text{on ring carbon} \\
+    &\text{C5 }(=\mathrm{CH}-): 1\ \mathrm{H} \\
+    &\text{C6 }(-\mathrm{CH}_2-): 2\ \mathrm{H} \\
+    &\text{Isopropyl }(-\mathrm{CH}(\mathrm{CH}_3)_2): 1\ \mathrm{H}\ \text{on CH, 6 H on two CH}_3\ \text{groups} = 7\ \mathrm{H} \\
+    &\text{Methyl on C4}: 3\ \mathrm{H} \\
+    &\text{Hydroxyl }(-\mathrm{OH}): 1\ \mathrm{H}
+\end{align*}
+Total hydrogens = \(0+2+2+0+1+2+7+3+1 = 18\ \mathrm{H}\).
+The molecular formula of Terpinen-4-ol is \(\mathrm{C}_{10}\mathrm{H}_{18}\mathrm{O}\).
+
+Ozonolysis (followed by reductive workup, e.g., \(\mathrm{Zn}/\mathrm{H}_2\mathrm{O}\)) cleaves C=C double bonds, forming carbonyl compounds (aldehydes and ketones).
+The double bond in Terpinen-4-ol is between C4 and C5. C4 is bonded to a methyl group and C3 of the ring. C5 is bonded to C6 of the ring and a hydrogen.
+Upon ozonolysis, the ring will open, and the C=C bond will be replaced by two C=O groups.
+\begin{itemize}
+    \item The carbon C4 (which is part of the ring and has a methyl group) will become a ketone (\(\mathrm{C=O}\)).
+    \item The carbon C5 (which is part of the ring and has a hydrogen) will become an aldehyde (\(\mathrm{C=O}\)).
+\end{itemize}
+The number of carbon atoms (10) and hydrogen atoms (18) remains unchanged during ozonolysis.
+The number of oxygen atoms will change: the original molecule has one oxygen (from the \(-\mathrm{OH}\) group). Ozonolysis adds two oxygen atoms (one for each new carbonyl group).
+So, the product will have
+\[
+1\ (\text{original }-\mathrm{OH}) + 2\ (\text{new C=O groups}) = 3\ \text{oxygen atoms}.
+\]
+The molecular formula of the ozonolysis product will be \(\mathrm{C}_{10}\mathrm{H}_{18}\mathrm{O}_3\).
+Thus, statement IV is \textbf{TRUE}.
+
+Since all four statements (I, II, III, and IV) are correct, the correct option is the one that includes all of them.
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 91}
+\questionbox{%
+For an ideal gas, consider only \(\mathrm{P}-\mathrm{V}\) work in going from an initial state X to the final state Z. The final state Z can be reached by either of the two paths shown in the figure. Which of the following set choice is correct? (take \(\Delta \mathrm{S}\) as change in entropy and W as work done)
+
+\begin{center}
+\includegraphics[width=0.18\linewidth]{41.png}
+\end{center}
+>
+\(\begin{aligned}
+& (1) \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} M A R \\
+& (2) \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} \\
+& \text { (3) } \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}+\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}} \\
+& \text { (4) } \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}}
+\end{aligned}\)
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} 1,2 & \textbf{(b)} 1,3 \\
+\textbf{(c)} 2,3 & \textbf{(d)} \(1,2,3\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\textbf{Analysis of the statements}:
+
+\medskip
+
+\textbf{Statement (1):} $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}$
+
+Work done ($W$) in a $P$–$V$ diagram is the area under the process curve.
+
+For the path $\mathrm{X} \rightarrow \mathrm{Y} \rightarrow \mathrm{Z}$:
+\begin{align*}
+\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} &\text{ is the area of the rectangle under the line segment X–Y (isobaric expansion).} \\
+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}} &\text{ is the work for an isochoric process, so } \Delta V = 0 \text{ and } \mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}} = P\Delta V = 0.
+\end{align*}
+The total work done is
+\[
+\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} = \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} + \mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}} = \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} + 0 = \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}.
+\]
+Thus, statement (1) is \textbf{correct}.
+
+\medskip
+
+\textbf{Statement (2):} $\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}$
+
+Entropy change ($\Delta S$) is a state function, so
+\[
+\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} = \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} + \Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}.
+\]
+For statement (2) to be correct, $\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}$ must be zero.
+
+The process $\mathrm{Y} \rightarrow \mathrm{Z}$ is isochoric with decreasing pressure. For an ideal gas, $P \propto T$ at constant volume, so $T_Z < T_Y$.
+
+For an isochoric process,
+\[
+\Delta S = nC_v \ln\!\left(\frac{T_Z}{T_Y}\right).
+\]
+Since $T_Z < T_Y$, $\ln(T_Z/T_Y) < 0$, hence $\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}} \neq 0$.
+
+Therefore,
+\[
+\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} \neq \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}.
+\]
+Thus, statement (2) is \textbf{incorrect}.
+
+\medskip
+
+\textbf{Statement (3):} $\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}+\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}$
+
+Since entropy is a state function, the change from X to Z is independent of the path:
+\[
+\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}} = \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}} = \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} + \Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}}.
+\]
+Thus, statement (3) is \textbf{correct}.
+
+\medskip
+
+\textbf{Statement (4):} $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}}$
+
+Work is a path function. The right side is the work along $\mathrm{X} \rightarrow \mathrm{Y} \rightarrow \mathrm{Z}$, which equals $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}$ (as shown in statement (1)).
+
+The left side, $\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}$, is the work along the direct dashed path from X to Z. The area under $\mathrm{X} \rightarrow \mathrm{Y} \rightarrow \mathrm{Z}$ (a rectangle) differs from the area under $\mathrm{X} \rightarrow \mathrm{Z}$ (a trapezoid).
+
+Hence,
+\[
+\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}} \neq \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}},
+\]
+so statement (4) is \textbf{incorrect}.
+
+\medskip
+
+\textbf{Conclusion}:
+Statements (1) and (3) are correct.
+
+Comparing with the given options:
+\begin{itemize}
+\item (a) 1,2 (Incorrect)
+\item (b) 1,3 (Correct)
+\item (c) 2,3 (Incorrect)
+\item (d) 1,2,3 (Incorrect)
+\end{itemize}
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 134}
+\questionbox{%
+Two identical thin plano-convex glass lenses (refractive index 1.5) each having radius of curvature of 20 cm are placed with their convex surfaces in contact at the centre. The intervening space is filled with the oil of refractive index 1.7. The focal length of the combination is:
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} -20 cm & \textbf{(b)} -25 cm \\
+\textbf{(c)} -50 cm & \textbf{(d)} 50 cm \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (c)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+The combination consists of three lenses in contact:
+\begin{enumerate}
+    \item A plano-convex glass lens (Lens 1).
+    \item A biconcave oil lens (Lens 2), formed by the space between the two glass lenses.
+    \item A plano-convex glass lens (Lens 3).
+\end{enumerate}
+
+Given:
+\[
+\text{Refractive index of glass, } n_g = 1.5
+\]
+\[
+\text{Refractive index of oil, } n_o = 1.7
+\]
+\[
+\text{Radius of curvature of the convex surfaces, } R = 20 \text{ cm}
+\]
+
+\medskip
+
+\textbf{Focal length of each plano-convex glass lens (Lens 1 and Lens 3):}
+
+For a plano-convex lens, one surface is flat (\(R_1 = \infty\)) and the other is curved (\(R_2 = -R\), using the Cartesian sign convention where the convex surface faces the incident light and its center of curvature is to the left).
+
+Using the lens maker's formula:
+\[
+\frac{1}{f_g} = (n_g - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+
+For Lens 1 (and Lens 3, as they are identical):
+\[
+\frac{1}{f_g} = (1.5 - 1)\left(\frac{1}{\infty} - \frac{1}{-20}\right)
+\]
+\[
+\frac{1}{f_g} = (0.5)\left(0 + \frac{1}{20}\right) = \frac{0.5}{20} = \frac{1}{40}
+\]
+So, \(f_g = 40\) cm.
+
+\medskip
+
+\textbf{Focal length of the biconcave oil lens (Lens 2):}
+
+The two plano-convex lenses are placed with their convex surfaces in contact. This means the oil fills the space between these two convex surfaces, forming a biconcave lens.
+
+For the first surface of the oil lens, it is concave to the incident light, and its radius of curvature is \(R_1 = -20\) cm (center of curvature to the left).
+
+For the second surface of the oil lens, it is also concave to the incident light, and its radius of curvature is \(R_2 = +20\) cm (center of curvature to the right).
+
+Using the lens maker's formula for the oil lens:
+\[
+\frac{1}{f_o} = (n_o - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+\[
+\frac{1}{f_o} = (1.7 - 1)\left(\frac{1}{-20} - \frac{1}{20}\right)
+\]
+\[
+\frac{1}{f_o} = (0.7)\left(\frac{-1 - 1}{20}\right) = (0.7)\left(\frac{-2}{20}\right) = (0.7)\left(-\frac{1}{10}\right) = -\frac{7}{100}
+\]
+So, \(f_o = -\dfrac{100}{7}\) cm.
+
+\medskip
+
+\textbf{Focal length of the combination:}
+
+For lenses in contact, the equivalent focal length \(F\) is given by:
+\[
+\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2} + \frac{1}{f_3}
+\]
+\[
+\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_o} + \frac{1}{f_g}
+\]
+\[
+\frac{1}{F} = \frac{1}{40} + \left(-\frac{7}{100}\right) + \frac{1}{40}
+\]
+\[
+\frac{1}{F} = \frac{2}{40} - \frac{7}{100}
+\]
+\[
+\frac{1}{F} = \frac{1}{20} - \frac{7}{100}
+\]
+
+To combine the fractions, find a common denominator, which is 100:
+\[
+\frac{1}{F} = \frac{5}{100} - \frac{7}{100}
+\]
+\[
+\frac{1}{F} = \frac{5 - 7}{100} = \frac{-2}{100} = -\frac{1}{50}
+\]
+
+Therefore, the focal length of the combination is \(F = -50\) cm.
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 135}
+\questionbox{%
+A sphere of mass \(m\) moves with a velocity \(2 v\) and collides inelastically with another identical sphere of mass. After collision the first mass moves with velocity \(v\) in a direction perpendicular to the initial direction of motion. Find the speed of the second sphere after collision.
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(v\) & \textbf{(b)} \(v \sqrt{5}\) \\
+\textbf{(c)} \(\frac{2}{\sqrt{3}} \mathrm{v}\) & \textbf{(d)} \(\frac{v}{\sqrt{3}}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+Let \(m_1\) and \(m_2\) be the masses of the two spheres, and \(\vec{u_1}\), \(\vec{u_2}\) their initial velocities, and \(\vec{v_1}\), \(\vec{v_2}\) their final velocities after collision.
+
+\textbf{Given:}
+\begin{enumerate}
+    \item The spheres are identical, so \(m_1 = m_2 = m\).
+    \item Initial velocity of the first sphere: \(\vec{u_1} = 2v\). Let's assume this is along the \(x\)-axis, so \(\vec{u_1} = 2v \hat{i}\).
+    \item The second sphere is implicitly at rest before the collision, as no initial velocity is given for it. So, \(\vec{u_2} = 0\).
+    \item After collision, the first mass moves with velocity \(v\) in a direction perpendicular to the initial direction of motion. So, \(\vec{v_1} = v \hat{j}\) (along the \(y\)-axis).
+    \item We need to find the speed of the second sphere after collision, \(|\vec{v_2}|\).
+\end{enumerate}
+
+\medskip
+
+According to the principle of conservation of momentum, the total momentum before the collision equals the total momentum after the collision:
+\[
+m_1 \vec{u_1} + m_2 \vec{u_2} = m_1 \vec{v_1} + m_2 \vec{v_2}.
+\]
+
+Substitute the given values:
+\[
+m (2v \hat{i}) + m (0) = m (v \hat{j}) + m \vec{v_2}.
+\]
+
+Divide by \(m\) (since \(m \neq 0\)):
+\[
+2v \hat{i} = v \hat{j} + \vec{v_2}.
+\]
+
+Solve for \(\vec{v_2}\):
+\[
+\vec{v_2} = 2v \hat{i} - v \hat{j}.
+\]
+
+The speed of the second sphere is the magnitude of its velocity vector \(\vec{v_2}\):
+\[
+|\vec{v_2}| = \sqrt{(2v)^2 + (-v)^2}
+           = \sqrt{4v^2 + v^2}
+           = \sqrt{5v^2}
+           = v\sqrt{5}.
+\]
+
+The speed of the second sphere after collision is \(v\sqrt{5}\).
+\endgroup
+}
+
+\end{document}

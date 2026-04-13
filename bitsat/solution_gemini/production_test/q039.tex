@@ -1,0 +1,42 @@
+% Question 39 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+The given series $S = 1 + 4x + 7x^2 + 10x^3 + \dots$ is an \textbf{Arithmetico-Geometric Progression (AGP)} where the arithmetic part has the first term $a = 1$ and common difference $d = 3$, and the geometric part has the common ratio $r = x$.
+
+\medskip
+The sum to infinity of an AGP is given by the formula:
+\[
+S = \frac{a}{1-r} + \frac{dr}{(1-r)^2} \quad \text{for } |r| < 1
+\]
+
+Substituting the values $a = 1$, $d = 3$, and $r = x$ into the formula:
+\[
+S = \frac{1}{1-x} + \frac{3x}{(1-x)^2} = \frac{(1-x) + 3x}{(1-x)^2} = \frac{1+2x}{(1-x)^2}
+\]
+
+We are given that the sum $S = \frac{35}{16}$. Thus:
+\[
+\frac{1+2x}{(1-x)^2} = \frac{35}{16}
+\]
+
+Cross-multiplying and expanding the terms:
+\begin{align*}
+16(1+2x) &= 35(1-x)^2 \\
+16 + 32x &= 35(1 - 2x + x^2) \\
+16 + 32x &= 35 - 70x + 35x^2 \\
+35x^2 - 102x + 19 &= 0
+\end{align*}
+
+To solve this quadratic equation, we factorize it:
+\begin{align*}
+35x^2 - 95x - 7x + 19 &= 0 \\
+5x(7x - 19) - 1(7x - 19) &= 0 \\
+(5x - 1)(7x - 19) &= 0
+\end{align*}
+
+This gives two possible values for $x$: $x = \frac{1}{5}$ or $x = \frac{19}{7}$.
+
+\medskip
+The problem states the condition \textbf{$|x| < 1$}. Since $\frac{19}{7} \approx 2.71 > 1$, we reject this root.
+
+Therefore, $x = \frac{1}{5}$, which corresponds to option (b).

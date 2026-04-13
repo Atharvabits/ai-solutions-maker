@@ -1,0 +1,71 @@
+% Question 2 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\textbf{Insight --- Geometry of Linear Constraints}
+
+The problem asks for the maximum value of a linear objective function $z = 9x + 13y$ subject to a set of linear inequalities. In the language of Linear Programming (LP), the feasible region is a convex polygon formed by the intersection of the half-planes defined by the constraints. The Fundamental Theorem of Linear Programming guarantees that the optimal value (maximum or minimum) of the objective function will occur at one of the vertices (corner points) of this feasible region. Our task is to identify these vertices and evaluate $z$ at each.
+
+\medskip\noindent\textbf{Standard --- Evaluating the Vertices}
+
+First, we identify the boundary lines for the given inequalities:
+\begin{enumerate}
+    \item $L_1: 2x + 3y = 18$
+    \item $L_2: 2x + y = 10$
+    \item $x = 0$ (y-axis) and $y = 0$ (x-axis)
+\end{enumerate}
+
+Next, we find the intercepts of these lines to determine the boundaries of the feasible region in the first quadrant:
+For $L_1$: If $x=0$, $y=6$; if $y=0$, $x=9$. Intercepts are $(0, 6)$ and $(9, 0)$.
+For $L_2$: If $x=0$, $y=10$; if $y=0$, $x=5$. Intercepts are $(0, 10)$ and $(5, 0)$.
+
+The feasible region is the intersection of $2x + 3y \leq 18$ and $2x + y \leq 10$ for $x, y \geq 0$. 
+On the x-axis, the constraint is limited by the smaller intercept: $x = \min(9, 5) = 5$. So, $(5, 0)$ is a vertex.
+On the y-axis, the constraint is limited by the smaller intercept: $y = \min(6, 10) = 6$. So, $(0, 6)$ is a vertex.
+The origin $(0, 0)$ is also a vertex.
+
+Now, we find the intersection point of $L_1$ and $L_2$:
+\begin{align*}
+2x + 3y &= 18 \quad \dots (1) \\
+2x + y &= 10 \quad \dots (2)
+\end{align*}
+Subtracting equation (2) from equation (1):
+\begin{align*}
+(2x + 3y) - (2x + y) &= 18 - 10 \\
+2y &= 8 \\
+y &= 4
+\end{align*}
+Substituting $y = 4$ into equation (2):
+\begin{align*}
+2x + 4 &= 10 \\
+2x &= 6 \\
+x &= 3
+\end{align*}
+The intersection point is $(3, 4)$. We verify it satisfies all constraints: $2(3) + 3(4) = 18 \leq 18$ and $2(3) + 4 = 10 \leq 10$. It is a valid vertex.
+
+Finally, we evaluate $z = 9x + 13y$ at each vertex:
+\begin{itemize}
+    \item At $(0, 0)$: $z = 9(0) + 13(0) = 0$
+    \item At $(5, 0)$: $z = 9(5) + 13(0) = 45$
+    \item At $(0, 6)$: $z = 9(0) + 13(6) = 78$
+    \item At $(3, 4)$: $z = 9(3) + 13(4) = 27 + 52 = 79$
+\end{itemize}
+Comparing these values, the maximum value is 79.
+
+\medskip\noindent\textbf{Quick --- Analyzing Objective Steepness}
+
+We can predict which vertex is the winner by comparing the slope of the objective function with the slopes of the constraint lines. 
+The objective function $z = 9x + 13y$ can be written as $y = -\frac{9}{13}x + \frac{z}{13}$, giving it a slope of $m_z = -\frac{9}{13} \approx -0.692$.
+The slope of $L_1$ is $m_1 = -\frac{2}{3} \approx -0.667$.
+The slope of $L_2$ is $m_2 = -\frac{2}{1} = -2.0$.
+
+Arranging these: $-2.0 < -0.692 < -0.667$, or $m_2 < m_z < m_1$.
+Since the slope of the objective function lies strictly between the slopes of the two intersecting constraint lines, the maximum value in a standard maximization problem (with $\leq$ constraints) must occur at the intersection of those two lines. This immediately points us to the calculation of the intersection $(3, 4)$ and $z(3, 4) = 79$, saving time during the exam.
+
+\medskip\noindent\textbf{Traps --- Boundary Violations}
+
+A common mistake is to evaluate $z$ at all intercepts without checking if they lie within the feasible region. 
+For instance, using the y-intercept of $L_2$, which is $(0, 10)$, gives $z = 130$ (Option (a)). However, $(0, 10)$ is not feasible because $2(0) + 3(10) = 30$, which is not $\leq 18$. 
+Similarly, using the x-intercept of $L_1$, which is $(9, 0)$, gives $z = 81$ (Option (b)). This is not feasible because $2(9) + 0 = 18$, which is not $\leq 10$. 
+Always ensure your chosen vertex satisfies \textbf{all} given inequalities before concluding it is the maximum.
+
+$\boxed{\text{Answer: (c)}}$

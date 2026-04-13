@@ -1,0 +1,106 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{mathtools}
+\usepackage{ragged2e}
+\usepackage[shortlabels]{enumitem}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\graphicspath{{../images/}}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.35em, parsep=0.25em, topsep=0.35em}
+\allowdisplaybreaks
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\textbf{BITSAT --- Selected Solutions}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\questionbox}[1]{#1}
+\newcommand{\solutionbox}[1]{#1}
+
+\title{\textbf{BITSAT --- Selected Solutions}\\[0.3em]\large gemini-3-flash-preview + OpenRouter layout}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\section*{Question 1}
+\questionbox{%
+The plane containing the line \(\frac{x-1}{1}=\frac{y-2}{2}=\frac{z-3}{3}\) and parallel to the line \(\frac{x}{1}=\frac{y}{1}=\frac{z}{4}\) passes through the point
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \((1,0,5)\) & \textbf{(b)} \((0,3,-5)\) \\
+\textbf{(c)} \((-1,-3,0)\) & \textbf{(d)} \((1,-2,5)\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (a)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\medskip\noindent\textbf{Insight --- Geometric Constraints on the Normal Vector}
+
+The examiner is testing your ability to construct a plane from directional constraints. A plane is uniquely determined by a point and its normal vector. Here, the plane contains the line $L_1$, which means two things: it must pass through any point on $L_1$ (such as $(1, 2, 3)$), and its normal vector $\vec{n}$ must be perpendicular to the direction of $L_1$, $\vec{d_1} = \langle 1, 2, 3 \rangle$. Furthermore, because the plane is parallel to line $L_2$, the normal vector $\vec{n}$ must also be perpendicular to the direction of $L_2$, $\vec{d_2} = \langle 1, 1, 4 \rangle$. Thus, the normal vector is simply the cross product of these two direction vectors.
+
+\medskip\noindent\textbf{Standard --- Vector Cross Product and Plane Equation}
+
+First, we identify the point and the direction vectors from the given symmetric forms of the lines:
+Line $L_1$: Passes through $A(1, 2, 3)$ with direction $\vec{d_1} = \hat{i} + 2\hat{j} + 3\hat{k}$.
+Line $L_2$: Has direction $\vec{d_2} = \hat{i} + \hat{j} + 4\hat{k}$.
+
+Since the plane contains $L_1$ and is parallel to $L_2$, the normal vector $\vec{n}$ is:
+\begin{align*}
+\vec{n} &= \vec{d_1} \times \vec{d_2} \\
+&= \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} \\
+&= \hat{i}(8 - 3) - \hat{j}(4 - 3) + \hat{k}(1 - 2) \\
+&= 5\hat{i} - \hat{j} - \hat{k}
+\end{align*}
+
+Now, we use the point-normal form of the plane equation, $a(x - x_1) + b(y - y_1) + c(z - z_1) = 0$, using the point $A(1, 2, 3)$:
+\begin{align*}
+5(x - 1) - 1(y - 2) - 1(z - 3) &= 0 \\
+5x - 5 - y + 2 - z + 3 &= 0 \\
+5x - y - z &= 0
+\end{align*}
+
+Finally, we test the given points in the equation $5x - y - z = 0$:
+(a) $(1, 0, 5) \implies 5(1) - 0 - 5 = 0$. (Correct)
+(b) $(0, 3, -5) \implies 5(0) - 3 - (-5) = 2 \neq 0$.
+(c) $(-1, -3, 0) \implies 5(-1) - (-3) - 0 = -2 \neq 0$.
+(d) $(1, -2, 5) \implies 5(1) - (-2) - 5 = 2 \neq 0$.
+
+\medskip\noindent\textbf{Quick --- Coplanarity Condition}
+
+Instead of finding the plane equation, we can check if the vector formed by the point on the line $A(1, 2, 3)$ and a candidate point $P$ is coplanar with the two direction vectors $\vec{d_1}$ and $\vec{d_2}$. For point (a) $(1, 0, 5)$, the vector $\vec{AP}$ is $\langle 1-1, 0-2, 5-3 \rangle = \langle 0, -2, 2 \rangle$. We check the scalar triple product:
+\begin{align*}
+[\vec{AP}, \vec{d_1}, \vec{d_2}] &= \begin{vmatrix} 0 & -2 & 2 \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} \\
+&= 0 - (-2)(4 - 3) + 2(1 - 2) \\
+&= 2(1) + 2(-1) = 0
+\end{align*}
+Since the volume of the parallelepiped is zero, the point $(1, 0, 5)$ lies in the plane.
+
+\medskip\noindent\textbf{Traps --- Common Pitfalls}
+
+\textbf{1. Point Confusion}: A common error is using a point from the second line (like $(0, 0, 0)$) to define the plane. The plane is parallel to the second line, not necessarily containing it. Only points from the first line are guaranteed to be on the plane.
+
+\textbf{2. Direction vs. Position}: In this specific problem, the direction vector of the first line $\langle 1, 2, 3 \rangle$ and the point it passes through $(1, 2, 3)$ have the same components. This is a coincidence that can lead to confusion if you mix up which vector represents a direction and which represents a position.
+
+\textbf{3. Determinant Signs}: When calculating the cross product or the scalar triple product, sign errors in the $j$-component expansion are the most frequent source of incorrect plane equations. Always double-check the middle term.
+
+$\boxed{\text{Answer: (a)}}$
+\endgroup
+}
+
+\end{document}

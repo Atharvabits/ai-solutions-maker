@@ -1,0 +1,59 @@
+% Question 3 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\textbf{Insight --- The Boundedness Constraint}
+
+The core of this problem lies in the differential equation $\frac{dy}{dx} - y = \cos x - \sin x$. While solving a first-order linear differential equation is standard, the examiner has provided a specific "initial condition": the function $y = f(x)$ must remain bounded as $x \to \infty$. In the general solution of such equations, we typically encounter an exponential term $C e^x$. Since $e^x \to \infty$ as $x \to \infty$, the only way for the function to stay bounded is if the coefficient $C$ is exactly zero. This "kills" the divergent part of the solution, leaving us with a purely trigonometric function.
+
+\textbf{Standard --- Solving the Differential Equation}
+
+The given equation is a linear differential equation of the form $\frac{dy}{dx} + P(x)y = Q(x)$, where $P(x) = -1$ and $Q(x) = \cos x - \sin x$.
+
+\textbf{Step 1: Find the Integrating Factor (IF)}
+\begin{align*}
+IF &= e^{\int P(x) dx} = e^{\int -1 dx} = e^{-x}
+\end{align*}
+
+\textbf{Step 2: Write the General Solution}
+The solution is given by $y \cdot (IF) = \int Q(x) \cdot (IF) dx + C$:
+\begin{align*}
+y e^{-x} &= \int e^{-x}(\cos x - \sin x) dx + C
+\end{align*}
+To evaluate the integral, notice that $\frac{d}{dx}(e^{-x} \sin x) = e^{-x} \cos x - e^{-x} \sin x = e^{-x}(\cos x - \sin x)$. Thus:
+\begin{align*}
+y e^{-x} &= e^{-x} \sin x + C \\
+y &= \sin x + C e^x
+\end{align*}
+
+\textbf{Step 3: Apply the Boundedness Condition}
+As $x \to \infty$, $\sin x$ oscillates between $-1$ and $1$ (bounded), but $e^x \to \infty$. For $y$ to be bounded, we must have $C = 0$. Therefore, the function is:
+\begin{align*}
+f(x) = \sin x
+\end{align*}
+
+\textbf{Step 4: Calculate the Enclosed Area}
+We need the area enclosed by $y = \sin x$, $y = \cos x$, and the $Y$-axis ($x=0$) in the first quadrant. First, find the intersection point:
+\begin{align*}
+\sin x = \cos x \implies \tan x = 1 \implies x = \frac{\pi}{4}
+\end{align*}
+In the interval $[0, \frac{\pi}{4}]$, $\cos x \geq \sin x$. The area $A$ is:
+\begin{align*}
+A &= \int_{0}^{\pi/4} (\cos x - \sin x) dx \\
+A &= [\sin x + \cos x]_{0}^{\pi/4} \\
+A &= \left( \sin \frac{\pi}{4} + \cos \frac{\pi}{4} \right) - (\sin 0 + \cos 0) \\
+A &= \left( \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} \right) - (0 + 1) = \sqrt{2} - 1
+\end{align*}
+
+\textbf{Quick --- Inspection Method}
+
+In a competitive exam, you can often "guess" the particular solution. Looking at $\frac{dy}{dx} - y = \cos x - \sin x$, if we try $y = \sin x$, then $\frac{dy}{dx} = \cos x$. Substituting these into the DE gives $\cos x - \sin x$, which matches the RHS perfectly. Since $y = \sin x$ is bounded and the general solution $y = \sin x + Ce^x$ would be unbounded for $C \neq 0$, we immediately conclude $f(x) = \sin x$. The area between $\sin x$ and $\cos x$ from the $y$-axis to their first intersection is a standard result: $(\text{sum of trig values at intersection}) - (\text{sum of trig values at } 0) = \sqrt{2} - 1$.
+
+\textbf{Traps --- Common Pitfalls}
+
+\begin{enumerate}
+    \item \textbf{The Constant of Integration}: One might forget the $C e^x$ term or fail to realize that "boundedness" forces $C=0$. Without this, the area would be undefined.
+    \item \textbf{Integration Limits}: A common mistake is integrating from $0$ to $\frac{\pi}{2}$. However, the region is "enclosed" by the two curves and the $y$-axis, which naturally terminates at the intersection point $x = \frac{\pi}{4}$.
+    \item \textbf{Order of Subtraction}: Integrating $(\sin x - \cos x)$ would yield $1 - \sqrt{2}$, a negative value. Area must always be positive; always subtract the lower curve from the upper curve.
+\end{enumerate}
+
+$\boxed{\text{Answer: (a)}}$

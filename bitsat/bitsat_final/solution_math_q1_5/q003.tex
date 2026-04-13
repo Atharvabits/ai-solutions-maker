@@ -1,0 +1,43 @@
+% Question 3 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\medskip\noindent\textbf{Insight --- The Boundedness Constraint}
+The given equation is a first-order linear differential equation. The general solution will typically involve an exponential term $e^x$ (since the coefficient of $y$ is $-1$). However, the problem provides a crucial physical constraint: the function $y = f(x)$ must remain \textbf{bounded} as $x \to \infty$. Since $e^x$ grows without bound, the coefficient of this term in our general solution must be zero. This "kills" the divergent part of the solution, leaving us with a simple trigonometric function.
+
+\medskip\noindent\textbf{Standard --- Solving the Differential Equation}
+The differential equation is given by:
+\[ \frac{dy}{dx} - y = \cos x - \sin x \]
+This is in the standard form $\frac{dy}{dx} + P(x)y = Q(x)$, where $P(x) = -1$ and $Q(x) = \cos x - \sin x$.
+The integrating factor (IF) is:
+\[ \text{IF} = e^{\int P(x) dx} = e^{\int -1 dx} = e^{-x} \]
+Multiplying the entire differential equation by the IF, we get:
+\[ e^{-x} \frac{dy}{dx} - e^{-x} y = e^{-x}(\cos x - \sin x) \]
+The left side is the derivative of the product $y \cdot e^{-x}$:
+\[ \frac{d}{dx}(y e^{-x}) = e^{-x} \cos x - e^{-x} \sin x \]
+Integrating both sides with respect to $x$:
+\[ y e^{-x} = \int e^{-x} (\cos x - \sin x) \, dx + C \]
+To evaluate the integral, notice that $\frac{d}{dx}(e^{-x} \sin x) = -e^{-x} \sin x + e^{-x} \cos x$, which matches our integrand exactly. Thus:
+\[ y e^{-x} = e^{-x} \sin x + C \implies y = \sin x + C e^x \]
+Applying the boundary condition: as $x \to \infty$, $\sin x$ is bounded (oscillates between $-1$ and $1$), but $e^x \to \infty$. For $y$ to be bounded, we must have $C = 0$.
+Therefore, the function is $f(x) = \sin x$.
+
+Now, we find the area enclosed by $y = \sin x$, $y = \cos x$, and the $Y$-axis ($x=0$) in the first quadrant.
+The curves $y = \sin x$ and $y = \cos x$ intersect when $\sin x = \cos x \implies \tan x = 1 \implies x = \pi/4$.
+In the interval $[0, \pi/4]$, $\cos x \ge \sin x$. The area $A$ is:
+\[ A = \int_{0}^{\pi/4} (\cos x - \sin x) \, dx \]
+\[ A = [\sin x + \cos x]_{0}^{\pi/4} \]
+\[ A = \left( \sin \frac{\pi}{4} + \cos \frac{\pi}{4} \right) - (\sin 0 + \cos 0) \]
+\[ A = \left( \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} \right) - (0 + 1) = \frac{2}{\sqrt{2}} - 1 = \sqrt{2} - 1 \]
+
+\medskip\noindent\textbf{Quick --- Inspection and Symmetry}
+By inspection, $y = \sin x$ is a particular solution because $y' = \cos x$, and substituting into the DE gives $\cos x - \sin x = \cos x - \sin x$. Since the homogeneous solution is $C e^x$ and the function must be bounded, we immediately conclude $f(x) = \sin x$.
+The area between $\sin x$ and $\cos x$ from $0$ to $\pi/4$ is a standard JEE result. The sum of the coordinates at the intersection is $\sqrt{2}$, and the sum at the start is $1$. The integral of $(\cos x - \sin x)$ is simply the difference: $\sqrt{2} - 1$.
+
+\medskip\noindent\textbf{Traps --- Common Errors}
+\begin{enumerate}
+    \item \textbf{Ignoring Boundedness}: If you don't set $C=0$, the area would depend on an unknown constant, which is a hint that $C$ must be determined.
+    \item \textbf{Integration Limits}: One might mistakenly integrate from $0$ to $\pi/2$. However, the region "enclosed" by the two curves and the $Y$-axis naturally terminates at their first intersection point, $x = \pi/4$. Integrating to $\pi/2$ would include a second region where the upper/lower functions swap.
+    \item \textbf{Sign Errors}: A common mistake is integrating $\cos x - \sin x$ as $\sin x - \cos x$. Always double-check by differentiating your result: $\frac{d}{dx}(\sin x + \cos x) = \cos x - \sin x$.
+\end{enumerate}
+
+$\boxed{\text{Answer: (a)}}$

@@ -1,0 +1,2965 @@
+[START]
+Question [1] [singlecorrect]
+The plane containing the line \(\frac{x-1}{1}=\frac{y-2}{2}=\frac{z-3}{3}\) and parallel to the line \(\frac{x}{1}=\frac{y}{1}=\frac{z}{4}\) passes through the point
+[option 1]
+\((1,0,5)\)
+[option 2]
+\((0,3,-5)\)
+[option 3]
+\((-1,-3,0)\)
+[option 4]
+\((1,-2,5)\)
+[solution] answerkey - (a)
+Plane \(P\) contains line \(\mathrm{L}_1: \frac{\mathrm{x}-1}{1}=\frac{\mathrm{y}-2}{2}=\frac{\mathrm{z}-3}{3}\)
+and is parallel to line \(\mathrm{L}_2: \frac{\mathrm{x}}{1}=\frac{\mathrm{y}}{1}=\frac{\mathrm{z}}{4}\)
+⇒ d.r. of normal to \(\mathrm{P} \equiv\left|\begin{array}{lll}\mathrm{i} & \mathrm{j} & \mathrm{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4\end{array}\right|=5 \mathrm{i}-\mathrm{j}-\mathrm{k}\)
+Equation of \(P\) is \(5 x-y-z+d=0\)
+But \(P\) passes through \((1,2,3)\)
+\(\Rightarrow d=0\)
+Eq. of \(P\) is \(5 x-y-z=0\)
+Clearly,Point \((1,0,5)\) satisfies it
+[END]
+
+[START]
+Question [2] [singlecorrect]
+The maximum value of \(z=9 x+13 y\) subject to \(2 x+3 y \leq 18,2 x+y \leq 10, x \geq 0, y \geq 0\) is
+[option 1]
+130
+[option 2]
+81
+[option 3]
+79
+[option 4]
+99
+[solution] answerkey - (c)
+The feasible region is \(O A B C\).
+<img src="images/1.png">
+At \(A(5,0), z=45\)
+At \(\quad B(3,4), z=27+52=79\)
+At \(\quad C(0,6), z=78\)
+∴ Maximum value of \(z\) is 79.
+[END]
+
+[START]
+Question [3] [singlecorrect]
+A function \(y=f(x)\) satisfies the differential equation \(\frac{d y}{d x}-y=\cos x-\sin x\), with initial condition that \(y\) is bounded when \(x \rightarrow \infty\). The area enclosed by \(y=f(x), y=\cos x\) and the \(Y\)-axis in the 1st quadrant i.e. \(x \in\left[0, \frac{\pi}{2}\right]\).
+[option 1]
+\(\sqrt{2}-1\)
+[option 2]
+\(\sqrt{2}\)
+[option 3]
+1
+[option 4]
+\(\frac{1}{\sqrt{2}}\)
+[solution] answerkey - (a)
+The given differential equation is \(\frac{d y}{d x}-y=\cos x-\sin x\)
+Integrating factor
+\(\begin{aligned}
+& I F=e^{-x} \\
+& \therefore y e^{-x}=\int e^{-x}(\cos x-\sin x) d x
+\end{aligned}\)
+Put \(-x=t\)
+\(\Rightarrow y e^{-x}=-\int e^t(\cos t+\sin t) d t\)
+Integrating by parts-
+\(y e^{-x}=e^{-x} \sin x+C\)
+<img src="images/2.png">
+Since, \(y\) is bounded when
+\(\begin{gathered}
+x \rightarrow \infty \\
+\Rightarrow C=0
+\end{gathered}\)
+\(\therefore y=\sin x\)
+So, Area \(=\int_0^{\pi / 4}(\cos x-\sin x) d x=\sqrt{2}-1\)
+[END]
+
+[START]
+Question [4] [singlecorrect]
+Sum of series of \(\cot ^{-1} \frac{5}{\sqrt{3}}+\cot ^{-1} \frac{9}{\sqrt{3}}+\cot ^{-1} \frac{15}{\sqrt{3}}+\cot ^{-1} \frac{23}{\sqrt{3}}+\ldots \ldots \infty\) is equal to
+[option 1]
+\(\frac{\pi}{4}\)
+[option 2]
+\(\frac{\pi}{3}\)
+[option 3]
+\(\frac{\pi}{6}\)
+[option 4]
+\(\frac{\pi}{12}\)
+[solution] answerkey - (b)
+\(\begin{aligned}
+& \cot ^{-1} \frac{5}{\sqrt{3}}+\cot ^{-1} \frac{9}{\sqrt{3}}+\cot ^{-1} \frac{15}{\sqrt{3}}+\cot ^{-1} \frac{23}{\sqrt{3}}+\ldots. \infty \\
+& =\tan ^{-1}\left(\frac{\frac{2}{\sqrt{3}}-\frac{1}{\sqrt{3}}}{1+\frac{2}{\sqrt{3}} \times \frac{1}{\sqrt{3}}}\right)+\tan ^{-1}\left(\frac{\frac{3}{\sqrt{3}}-\frac{2}{\sqrt{3}}}{1+\frac{3}{\sqrt{3}} \times \frac{2}{\sqrt{3}}}\right)+\ldots..+\ldots.+\tan ^{-1}\left(\frac{\frac{n+1}{\sqrt{3}}-\frac{n}{\sqrt{3}}}{1+\frac{n+1}{\sqrt{3}} \times \frac{n}{\sqrt{3}}}\right)+\ldots. \\
+& =\left(\tan \frac{2}{\sqrt{3}}-\tan ^{-1} \frac{1}{\sqrt{3}}\right)+\left(\tan ^{-1} \frac{3}{\sqrt{3}}-\tan ^{-1} \frac{2}{\sqrt{3}}\right)+\left(\tan ^{-1} \frac{4}{\sqrt{3}}-\tan ^{-1} \frac{3}{\sqrt{3}}\right)+\ldots..+\left(\tan ^{-1} \frac{n+1}{\sqrt{3}}-\tan ^{-1} \frac{n}{\sqrt{3}}\right) \\
+& \Rightarrow S_n=\tan ^{-1} \frac{n+1}{\sqrt{3}}-\tan ^{-1} \frac{1}{\sqrt{3}} \\
+& S_{\infty}=\frac{\pi}{2}-\frac{\pi}{6}=\frac{\pi}{3}
+\end{aligned}\)
+[END]
+
+[START]
+Question [5] [singlecorrect]
+Let \(A(4,7,8), B(2,3,4)\) and \(C(2,5,7)\) be the position vectors of the vertices of a \(\triangle A B C\). The length of the internal bisector of the angle of \(A\) is
+[option 1]
+\(\frac{3}{2} \sqrt{34}\)
+[option 2]
+\(\frac{2}{3} \sqrt{34}\)
+[option 3]
+\(\frac{1}{2} \sqrt{34}\)
+[option 4]
+\(\frac{1}{3} \sqrt{34}\)
+[solution] answerkey - (b)
+\(\overrightarrow{O A}=4 \hat{i}+7 \hat{j}+8 \hat{k}, \overrightarrow{O B}=2 \hat{i}+3 \hat{j}+4 \hat{k}\)
+<img src="images/11.png">
+And \(\overrightarrow{O C}=2 \hat{i}+5 \hat{j}+7 \hat{k}\),
+\(\begin{aligned}
+& \therefore \overrightarrow{A B}=-2 \hat{i}-4 \hat{j}-4 \hat{k} \\
+& \Rightarrow|\overrightarrow{A B}|=6
+\end{aligned}\)
+And \(\overrightarrow{A C}=-2 \hat{i}-2 \hat{j}-\hat{k}\)
+\(\Rightarrow|\overrightarrow{A C}|=3\)
+Now, \(\overrightarrow{A D}=\frac{2 \overrightarrow{A C}+\overrightarrow{A B}}{3}\)
+\(\begin{aligned}
+& \Rightarrow \overrightarrow{A D}=\frac{-4 \hat{i}-4 \hat{j}-2 \hat{k}-2 \hat{i}}{3} \\
+& \Rightarrow \overrightarrow{A D}=\frac{1}{3}(-6 \hat{i}-8 \hat{j}-6 \hat{k})
+\end{aligned}\)
+Hence, the length of internal bisector of \(\angle A=\frac{2}{3} \sqrt{34}\)
+[END]
+
+[START]
+Question [6] [singlecorrect]
+The domain of definition of the function \(f(x)=\sqrt{\log _{(|x|-1)}\left(x^2+4 x+4\right)}\), is
+[option 1]
+\([-3,-1] \cup[1,2]\)
+[option 2]
+\((-2,-1) \cup[2, \infty)\)
+[option 3]
+\((-\infty,-3] \cup(-2,-1) \cup(2, \infty)\)
+[option 4]
+\([-2,-1] \cup[2, \infty)\)
+[solution] answerkey - (c)
+\(f(x)=\sqrt{\log _{(|\mathbf{x}|-1)}\left(x^2+4 x+4\right)}\)
+Case 1: \(0<|x|-1<1\)
+Ie., \(1<|x|<2\), then
+\(\begin{aligned}
+& x^2+4 x+4 \leq 1 \Rightarrow x^2+4 x+3 \leq 0 \\
+& \Rightarrow-3 \leq x \leq-1
+\end{aligned}\)
+So \(x \in(-2,-1)\)
+Case 2: \(|x|-1>1\)
+Ie., \(|x|>2\)
+\(\begin{aligned}
+& x^2+4 x+4 \geq 1 \\
+& \Rightarrow x \in(-\infty,-3] \cup(2, \infty)
+\end{aligned}\)
+[END]
+
+[START]
+Question [7] [singlecorrect]
+The number of values of \(x\) in the interval \([0,5 \pi]\) satisfying the equation \(3 \sin ^2 x-7 \sin x+2=0\) is
+[option 1]
+0
+[option 2]
+5
+[option 3]
+6
+[option 4]
+10
+[solution] answerkey - (c)
+\(\begin{aligned}
+& 3 \sin ^2 x-7 \sin x+2=0 \\
+& 3 \sin ^2 x-6 \sin x-\sin x+2=0 \\
+& (3 \sin x-1)(\sin x-2)=0 \\
+& \Rightarrow \sin x=\frac{1}{3}, \sin x=2 \text { not possible }
+\end{aligned}\)
+<img src="images/3.png">
+From the figure, 6 roots in \([0,5 \pi]\)
+[END]
+
+[START]
+Question [8] [singlecorrect]
+Find an equation in spherical coordinates from a rectangular equation \(x^2+y^2=z^2\).
+[option 1]
+\(r^2 \tan ^2 \Theta=r^2 \cos ^2 \Theta\)
+[option 2]
+\(\Theta=\pi / 3\)
+[option 3]
+\(\tan ^2 \Theta=1\)
+[option 4]
+\(r^2 \sin ^2 \Theta \cos ^2 \Phi+r^2 \sin ^2 \Theta \sin ^2 \Phi=r^2 \tan ^2 \Theta\)
+[solution] answerkey - (c)
+<img src="images/4.png">
+\(\begin{aligned}
+& x=\rho \sin \varphi \cos \theta \\
+& y=\rho \sin \varphi \sin \theta \\
+& z=\rho \cos \varphi
+\end{aligned}\)
+Given,
+\(\begin{aligned}
+& x^2+y^2=z^2 \\
+& \rho^2 \sin ^2 \varphi \cos ^2 \theta+\rho^2 \sin ^2 \varphi \sin ^2 \theta=\rho^2 \cos ^2 \varphi \\
+& \rho^2 \sin ^2 \varphi\left(\cos ^2 \theta+\sin ^2 \theta\right)=\rho^2 \cos ^2 \varphi \\
+& \rho^2 \sin ^2 \varphi(1)=\rho^2 \cos ^2 \varphi \\
+& \tan ^2 \phi=1
+\end{aligned}\)
+[END]
+
+[START]
+Question [9] [singlecorrect]
+The value of \(\lim _{n \rightarrow \infty}\left(\frac{e^{\frac{1}{n}}}{n^2}+\frac{2 e^{\frac{2}{n}}}{n^2}+\frac{3 e^{\frac{3}{n}}}{n^2}+\ldots+\frac{2 e^2}{n}\right)\) is
+[option 1]
+\(e^2-1\)
+[option 2]
+\(e^2+1\)
+[option 3]
+\(2 e^2+1\)
+[option 4]
+\(2 e^2-1\)
+[solution] answerkey - (b)
+Let, \(I=\lim _{n \rightarrow \infty} \sum_{r=1}^{2 n}\left(\frac{r}{n^2}\right) e_n^r\)
+\(\begin{aligned}
+& \mathrm{I}=\lim _{n \rightarrow \infty} \sum_{r=1}^{2 n}\left(\frac{r}{n}\right) e^{\frac{r}{n}}\left(\frac{1}{n}\right) \\
+& \mathrm{I}=\int_0^2 x e^x d x \\
+& \mathrm{I}=\left(x e^x\right)_0^2-\int_0^2 e^x d x \\
+& \mathrm{I}=2 e^2-\left(e^2-1\right) \\
+& \mathrm{I}=e^2+1
+\end{aligned}\)
+[END]
+
+[START]
+Question [10] [singlecorrect]
+Which of the following is a correct statement?
+[option 1]
+If the primal problem is in its standard form, dual variables will be non-negatives.
+[option 2]
+Dual simplex method always leads to generate basic feasible solution.
+[option 3]
+Dual simplex method is applicable to an LPP, if initial basic feasible solution is not optimum.
+[option 4]
+If the number of primal variables is very small and the number of constraints is very large, then it is more efficient to solve the dual rather than the primal problem.
+[solution] answerkey - (d)
+Option A: Incorrect.
+The sign of dual variables depends on the type of constraints in the primal problem. In the standard form, dual variables are associated with constraints, and their sign restrictions vary based on the inequality type. Hence, they are not always guaranteed to be non-negative.
+Option B: Incorrect.
+The dual simplex method does not guarantee that it will always generate a basic feasible solution unless specific feasibility and optimality conditions are met. It begins with a dual feasible but primal infeasible solution and works toward primal feasibility.
+Option C: Incorrect.
+The dual simplex method is used when the initial solution is optimal for the dual but infeasible for the primal. Simply having a non-optimal basic feasible solution does not necessarily qualify for applying the dual simplex method.
+Option D: Correct.
+This is a known computational strategy in linear programming. If the primal has a small number of variables but a large number of constraints, solving the dual problem-which will have fewer constraints and more variables-can often be more computationally efficient.
+[END]
+
+[START]
+Question [11] [singlecorrect]
+If the number of integral solutions of \(x+y+z+w<25\) are \({ }^{23} C_\lambda\), such that \(x>-2, \mathbf{y}>1, z \geq 0, w>3\), then the value of \(\lambda\) is
+[option 1]
+3
+[option 2]
+5
+[option 3]
+17
+[option 4]
+19
+[solution] answerkey - (d)
+\(x+y+z+w<25\)
+Let, \(x+y+z+w+a=25\), such that \(a>0\)
+\(\begin{aligned}
+& \Rightarrow(x+1)+(y-2)+z+(w-4)+(a-1) \\
+& =t_1+t_2+t_3+t_4+t_5=25+1-2-4-1=19 \\
+& x>-2 \Rightarrow x \geq-1 \Rightarrow x+1 \geq 0 \Rightarrow t_1 \geq 0, \\
+& y>1 \Rightarrow y \geq 2 \Rightarrow y-2 \geq 0 \Rightarrow t_2 \geq 0
+\end{aligned}\)
+\(\begin{aligned}
+& z \geq 0 \Rightarrow t_3 \geq 0 \\
+& w>3 \Rightarrow w \geq 4 \Rightarrow w-4 \geq 0 \Rightarrow t_4 \geq 0 \\
+& a>0 \Rightarrow a \geq 1 \Rightarrow a-1 \geq 0 \Rightarrow t_5 \geq 0 \\
+& t_1+t_2+t_3+t_4+t_5=19 \text { where } t_i \geq 0
+\end{aligned}\)
+Number of integral solutions \(={ }^{19+5-1} C_{5-1}={ }^{23} C_4={ }^{23} C_{19}\)
+[END]
+
+[START]
+Question [12] [singlecorrect]
+If the normal at \(P(18,12)\) to the parabola \(y^2=8 x\) cuts it again at \(Q\), then the equation of the normal at point \(Q\) on the parabola \(y^2=8 x\) is
+[option 1]
+\(27 y=99 x-3058\)
+[option 2]
+\(27 y=99 x+3058\)
+[option 3]
+\(27 y=-99 x-3058\)
+[option 4]
+None of these
+[solution] answerkey - (a)
+Let, \(\left(2 t^2, 4 t\right)=(18,12) \& Q=\left(2 t_1^2, 4 t_1\right)\)
+then \(t=3 \& t_1=-t-\frac{2}{t}\)
+\(\Rightarrow t_1=-3-\frac{2}{3}=-\frac{11}{3}\)
+Equation of the normal at \(Q\) is
+\(\begin{aligned}
+& y=-t_1 x+4 t_1+2 t_1^3 \\
+& \Rightarrow y=\frac{11}{3} x-\frac{44}{3}-\frac{2662}{27} \\
+& \Rightarrow 27 y=99 x-3058
+\end{aligned}\)
+[END]
+
+[START]
+Question [13] [singlecorrect]
+The solution of the differential equation \(\frac{d y}{d x}=\frac{y \cos x-y^2}{\sin x}\) is equal to (where \(c\) is an arbitrary constant)
+[option 1]
+\(\sin x=x-y+c\)
+[option 2]
+\(\sin x=x+y+c\)
+[option 3]
+\(\sin x=x y+c y\)
+[option 4]
+\(\frac{\sin x}{x}=y+c\)
+[solution] answerkey - (c)
+\(\frac{\mathrm{dy}}{\mathrm{dx}}=\frac{\mathrm{y} \cos \mathrm{x}-\mathrm{y}^2}{\sin \mathrm{x}}\)
+\(\mathrm{y} \cos \mathrm{xdx}-\sin \mathrm{xdy}=\mathrm{y}^2 \mathrm{dx}\)
+\(\frac{\mathrm{y} \cos \mathrm{x}. \mathrm{dx}-\sin \mathrm{x}. \mathrm{dy}}{\mathrm{y}^2}=\mathrm{dx}\)
+\(\mathrm{d}\left(\frac{\sin \mathrm{x}}{\mathrm{y}}\right)=\mathrm{dx}\)
+On integrating, we get,
+\(\begin{aligned}
+& \frac{\sin x}{y}=x+c \\
+& \sin x=x y+c y
+\end{aligned}\)
+[END]
+
+[START]
+Question [14] [singlecorrect]
+The straight line \((1+2 i) z+(2 i-1) \bar{z}=10 i\) on the complex plane, has intercept on the imaginary axis equal to
+[option 1]
+5
+[option 2]
+\(\frac{5}{2}\)
+[option 3]
+\(-\frac{5}{2}\)
+[option 4]
+-5
+[solution] answerkey - (a)
+Let \(z=x+i y\)
+\(\Rightarrow(1+2 i) z+(2 i-1) \bar{z}=10 i\)
+\(\begin{aligned}
+& \Rightarrow(1+2 i)(x+i y)+(2 i-1)(x-i y)=10 i \\
+& \Rightarrow(x-2 y)+i(2 x+y)+(-x+2 y)+i(2 x+y)=10 i \\
+& \Rightarrow 2 i(2 x+y)=10 i
+\end{aligned}\)
+Or \(2 x+y=5\)
+For interception on imaginary axis
+Put \(x=0\)
+So, we get \(y=5\)
+Intercept on imaginary axis \(=5\)
+[END]
+
+[START]
+Question [15] [singlecorrect]
+If the mean and variance of a binomial distribution are 4 and 2 respectively, then the probability of 2 successes of that binomial variate \(X\), is
+[option 1]
+\(\frac{1}{2}\)
+[option 2]
+\(\frac{219}{256}\)
+[option 3]
+\(\frac{37}{256}\)
+[option 4]
+\(\frac{7}{64}\)
+[solution] answerkey - (d)
+As we know the mean of a binomial probability distribution is \(n p\) and variance is \(n p q\)
+Given, \(n p=4, n p q=2\)
+\(\Rightarrow n=8, p=\frac{1}{2}, q=\frac{1}{2}\)
+The probability of exactly two success \(p(x=2)={ }^8 C_2\left(\frac{1}{2}\right)^8=\frac{7}{64}\)
+[END]
+
+[START]
+Question [16] [singlecorrect]
+If \(\mathrm{f}\left(\mathrm{x}^2-4 \mathrm{x}+3\right)>0, \forall \mathrm{x} \in(2,3)\), then \(\mathrm{g}(\mathrm{x})=\mathrm{f}(\sin \mathrm{x})\) is increasing in
+[option 1]
+\(\mathrm{x} \in(0, \pi)\)
+[option 2]
+\(\mathrm{x} \in\left(0, \frac{\pi}{2}\right)\)
+[option 3]
+\(\mathrm{x} \in\left(\pi, \frac{5 \pi}{4}\right)\)
+[option 4]
+\(x \in\left(\frac{3 \pi}{2}, 2 \pi\right)\)
+[solution] answerkey - (d)
+\(x^2-4 x+3=(x-2)^2-1\)
+If \(x \in(2,3)\), then \(x^2-4 x+3 \in(-1,0)\)
+Now, \(\mathrm{g}^{\prime}(\mathrm{x})=\mathrm{f}^{\prime}(\sin \mathrm{x}) \cdot \cos \mathrm{x}\)
+For \(\mathrm{g}(\mathrm{x})\) to be increasing
+\(\sin x \in(-1,0)\) and \(\cos x>0\)
+\(\Rightarrow x \in\left(\frac{3 \pi}{2}, 2 \pi\right)\)
+[END]
+
+[START]
+Question [17] [singlecorrect]
+Coefficient of variation of two distributions are \(60 \%\) and \(75 \%\), and their standard deviation are 18 and 15 respectively, then their arithmetic means respectively are
+[option 1]
+30,30
+[option 2]
+30,20
+[option 3]
+20,30
+[option 4]
+20,20
+[solution] answerkey - (b)
+Given, \(\mathrm{CV}_1=60, \mathrm{CV}_2=75, \sigma_1=18\) and \(\sigma_2=15\)
+Let \(\bar{x}_1\) and \(\bar{x}_2\) be the means of \(1^{\text {st }}\) and \(2^{\text {nd }}\) distribution respectively.
+Then, \(\mathrm{CV}_1=\frac{\sigma_1}{\overline{\mathrm{x}}_1} \times 100 \Rightarrow \bar{x}_1=\frac{18 \times 100}{60}=30\)
+\(\mathrm{CV}_2=\frac{\sigma_2}{\bar{x}_2} \times 100 \Rightarrow \bar{x}_2=\frac{15 \times 100}{75}=20\)
+Hence, \(\bar{x}_1=30\) and \(\bar{x}_2=20\)
+[END]
+
+[START]
+Question [18] [singlecorrect]
+\(\int e^{\sin x}(x \cos x-\sec x \tan x) d x=\) \(\_\_\_\_\) \(+C ; 0<x<\frac{\pi}{2}\).
+[option 1]
+\(e^{\sin x}(x-\sec x)\)
+[option 2]
+\(e^{\sin x}(\sec x-x)\)
+[option 3]
+\(e^{\sin x} x \cos x\)
+[option 4]
+\(e^{\sin x}(x+\sec x)\)
+[solution] answerkey - (a)
+Using integration by parts on 1st and 2nd terms seperately
+\(\begin{aligned}
+& \int e^{\sin x}(x \cos x-\sec x \tan x) d x \\
+& =x \int e^{\sin x} \cos x d x-\int e^{\sin x} d x-\left[\left(\sec x. e^{\sin x}\right)-\int e^{\sin x} d x\right] \\
+& =e^{\sin x}(x-\sec x)+C
+\end{aligned}\)
+[END]
+
+[START]
+Question [19] [singlecorrect]
+If \(f(x)=\left\{\begin{array}{cl}\frac{e^{[2 x]+2 x+1}-1}{[2 x]+2 x+1} & : x \neq 0 \\ 1 & : x=0\end{array}\right.\), then (where, [.] represents the greatest integer function)
+[option 1]
+\(\lim _{x \rightarrow 0^{+}} f(x)=1\)
+[option 2]
+\(\lim _{x \rightarrow 0^{-}} f(x)=e-1\)
+[option 3]
+\(f(x)\) is continuous at \(x=0\)
+[option 4]
+\(f(x)\) is discontinuous at \(x=0\)
+[solution] answerkey - (d)
+\(\begin{aligned}
+& \lim _{x \rightarrow 0^{+}} f(x)=\lim _{h \rightarrow 0^{+}} f(0+h) \\
+& =\lim _{h \rightarrow 0^{+}} \frac{e^{[2 h]+2 h+1}-1}{[2 h]+2 h+1} \\
+& =\lim _{h \rightarrow 0^{+}} \frac{e^{2 h+1}-1}{2 h+1}=e-1
+\end{aligned}\)
+And, \(\lim f(x)=\lim f(0-h)\)
+\(\begin{aligned}
+& x \rightarrow 0^{-} \quad \begin{array}{r}
+h \rightarrow 0^{+} \\
+=\lim _{h \rightarrow 0^{+}} \frac{e^{[-2 h]-2 h+1}-1}{[-2 h]-2 h+1} \\
+= \\
+= \\
+\lim _{h \rightarrow 0^{+}} \frac{e^{-2 h}-1}{(-2 h)}=1
+\end{array}
+\end{aligned}\)
+Since, \(\lim _{x \rightarrow 0^{+}} f(x) \neq \lim _{x \rightarrow 0^{-}} f(x)\), therefore, \(f(x)\) is not continuous at \(x=0\)
+[END]
+
+[START]
+Question [20] [singlecorrect]
+If the circles \(x^2+y^2+2 x+2 k y+6=0\) and \(x^2+y^2+2 k y+k=0\) intersect orthogonally. then \(k\) is equal to
+[option 1]
+\(2\) or \(-\frac{3}{2}\)
+[option 2]
+-2 or \(-\frac{3}{2}\)
+[option 3]
+2 or \(\frac{3}{2}\)
+[option 4]
+-2 or \(\frac{3}{2}\)
+[solution] answerkey - (a)
+Two circles are orthogonally if and only if \(\quad 2\left(g_1 g_2+f_1 f_2\right)=c_1+c_2\)
+\(\begin{aligned}
+& \Rightarrow \quad 2[(1 \times 0+(k) k]=6+k \\
+& \Rightarrow \quad 2 k^2=6+k \\
+& \Rightarrow \quad 2 k^2-k-6=0 \\
+& \Rightarrow \quad 2 k^2-4 k+3 k-6=0 \\
+& \Rightarrow \quad 2 k(k-2)+3(k-2)=0 \\
+& \Rightarrow \quad(k-2)(2 k+3)=0 \\
+& \Rightarrow \quad k=2-\text { or } \frac{3}{2}
+\end{aligned}\)
+[END]
+
+[START]
+Question [21] [singlecorrect]
+The coordinates of the orthocenter of the triangle that has the coordinates of midpoints of its sides as \((0,0),(1,2)\) and (\(-6,3\)) is
+[option 1]
+\((0,0)\)
+[option 2]
+\((-4,5)\)
+[option 3]
+\((-5,5)\)
+[option 4]
+\((-4,4)\)
+[solution] answerkey - (c)
+Line joining the midpoints of two sides is \(\|\) to the third side and half of it.
+\(\angle \mathrm{O}=90^{\circ}(\text { as } A O \perp O B)\)
+Hence P will be the orthocentre
+<img src="images/5.png">
+\(\triangle O B P\) forms a rectangle.
+\(\therefore P=A+B-O\) (using the concept that diagonals bisect each other)
+\(P(x, y)=\left[\begin{array}{c}
+x=-6+1-0=-5 \\
+y=2+3-0=5
+\end{array}\right.\)
+[END]
+
+[START]
+Question [22] [singlecorrect]
+A curve in the first quadrant is such that the slope of \(O P\) is twice the slope of the tangent drawn at \(P\) to the curve, where \(O\) is the origin and \(P\) is any general point on the curve. If the curve passes through \((4,2)\), then its equation is
+[option 1]
+\(y=x^2-14\)
+[option 2]
+\(y^2=x\)
+[option 3]
+\(y=x^3-62\)
+[option 4]
+\(y=\sin (x-4)+2\)
+[solution] answerkey - (b)
+<img src="images/6.png">
+Slope of \(O P=2\left(\frac{d y}{d x}\right)_P\)
+\(\begin{aligned}
+& \Rightarrow \frac{y}{x}=2 \frac{d y}{d x} \\
+& \Rightarrow 2 \int \frac{d y}{y}=\int \frac{d x}{x} \\
+& \Rightarrow 2 \ln y=\ln x+\ln c \\
+& \Rightarrow y^2=c x
+\end{aligned}\)
+As it passes through \((4,2) \Rightarrow c=1\)
+∴ the equation of the curve is \(y^2=x\)
+[END]
+
+[START]
+Question [23] [singlecorrect]
+If \(\vec{m}, \vec{n}\) are non-parallel unit vectors and \(\vec{r}\) is a vector which is perpendicular to \(\vec{m}\) and \(\vec{n}\) such that \(|\vec{r}|=5\) and \(|\vec{m}+\vec{n}|^2=2+4|\vec{m} \times \vec{n}|\), then the value of \(|[\vec{m} \vec{n} \vec{r}]|^2\) is equal to
+[option 1]
+7
+[option 2]
+\(\frac{21}{5}\)
+[option 3]
+5
+[option 4]
+\(\frac{10}{3}\)
+[solution] answerkey - (c)
+\(\vec{r}\) is parallel to \(\vec{m} \times \vec{n}\)
+Let \(\theta\) be angle between \(\vec{m}\) and \(\vec{n}\)
+\(\begin{aligned}
+& \therefore|\vec{m}+\vec{n}|^2=2+4|\vec{m} \times \vec{n}| \\
+& 1+1+2 \cos \theta=2+4 \times \sin \theta \\
+& \Rightarrow \tan \theta=\frac{1}{2} \\
+& |[\vec{m} \vec{n} \vec{r}]|^2=|\vec{r} \cdot(\vec{m} \times \vec{n})|^2 \\
+& =|\vec{r}|^2|\vec{m}|^2|\vec{n}|^2 \sin ^2 \theta \\
+& =25 \times \frac{1}{5}=5
+\end{aligned}\)
+[END]
+
+[START]
+Question [24] [singlecorrect]
+A factory produces two products \(A\) and \(B\). In the manufacturing of product \(A\), the machine and the carpenter requires 3 hour each and in manufacturing of product \(B\), the machine and carpenter requires 5 hour and 3 hour respectively. The machine and carpenter work at most 80 hour and 50 hour per week respectively. The profit on \(A\) and \(B\) is Rs. 6 and 8 respectively. If profit is maximum by manufacturing \(x\) and \(y\) units of \(A\) and \(B\) type product respectively, then for the function \(6 x+8 y\) the constraints are
+[option 1]
+\(x \geq 0, y \geq 0,5 x+3 y \leq 80,3 x+2 y \leq 50\)
+[option 2]
+\(x \geq 0, y \geq 0,3 x+5 y \leq 80,3 x+3 y \leq 50\)
+[option 3]
+\(x \geq 0, y \geq 0,3 x+5 y \geq 80,2 x+3 y \geq 50\)
+[option 4]
+\(x \geq 0, y \geq 0,5 x+3 y \geq 80,3 x+2 y \geq 50\)
+[solution] answerkey - (b)
+Machine time constraint:
+Each unit of A takes 3 hours, and each unit of B takes 5 hours.
+The total machine hours must not exceed 80:
+\(3 x+5 y \leq 80\)
+Carpenter time constraint:
+Each unit of A and B takes 3 hours each.
+Total carpenter hours must not exceed 50:
+\(3 x+3 y \leq 50\)
+Non-negativity constraints:
+You can't manufacture negative units:
+\(x \geq 0, \quad y \geq 0\)
+[END]
+
+[START]
+Question [25] [singlecorrect]
+If \(a+b+c>\frac{9 c}{4}\) and the equation \(a x^2+2 b x-5 c=0\) has non-real complex roots, then
+[option 1]
+\(a>0, c>0\)
+[option 2]
+\(\mathrm{a}>0, \mathrm{c}<0\)
+[option 3]
+\(a<0, c<0\)
+[option 4]
+\(\mathrm{a}<0, \mathrm{c}>0\)
+[solution] answerkey - (b)
+\(4 a+4 b+4 c-9 c>0\)
+\(4 a+4 b-5 c>0\)
+\(f(x)=a x^2+2 b x-5 c, D<0\)
+\(f(2)=4 a+4 b-5 c>0\)
+<img src="images/7.png">
+\(a>0 \text { and }\)
+\(\begin{aligned}
+& -5 c>0 \\
+& \Rightarrow c<0
+\end{aligned} \Rightarrow \begin{aligned}
+& a>0 \\
+& c<0
+\end{aligned}\)
+[END]
+
+[START]
+Question [26] [singlecorrect]
+The value of \(\lim _{x \rightarrow 0} \frac{e^{-\frac{x^2}{2}}-\cos x}{x^3 \tan x}\) is equal to
+[option 1]
+\(\frac{1}{4}\)
+[option 2]
+\(\frac{1}{8}\)
+[option 3]
+\(\frac{1}{12}\)
+[option 4]
+\(\frac{1}{16}\)
+[solution] answerkey - (c)
+Using expansion,
+\(\begin{aligned}
+& \lim _{x \rightarrow 0} \frac{\left(1+\left(-\frac{x^2}{2}\right)+\frac{\left(\frac{x^4}{4}\right)}{2!}+\ldots\right)-\left(1-\frac{x^2}{2!}+\frac{x^2}{4!}-\ldots\right)}{x^3\left(x+\frac{x^3}{3}+\ldots\right)} \\
+& \lim _{x \rightarrow 0} \frac{(1-1)+\left(-\frac{x^2}{2}+\frac{x^2}{2}\right)+\left(\frac{x^4}{8}-\frac{x^4}{24}\right)+\ldots}{x^3\left(x+\frac{x^3}{3}+\ldots\right)} \\
+& \Rightarrow \frac{1}{8}-\frac{1}{24}=\frac{1}{12}
+\end{aligned}\)
+[END]
+
+[START]
+Question [27] [singlecorrect]
+If \(\sin ^{-1} x+\sin ^{-1}(1-x)=\cos ^{-1} x\), then \(x \in\) to
+[option 1]
+\(\{1,0\}\)
+[option 2]
+\(\{-1,1\}\)
+[option 3]
+\(\left\{0, \frac{1}{2}\right\}\)
+[option 4]
+\(\{2,0\}\)
+[solution] answerkey - (c)
+We have,
+\(\begin{aligned}
+& \sin ^{-1} x+\sin ^{-1}(1-x)=\cos ^{-1} x \\
+& \Rightarrow \sin ^{-1}(1-x)=\frac{\pi}{2}-\sin ^{-1} x-\sin ^{-1} x \\
+& =\frac{\pi}{2}-2 \sin ^{-1} x \\
+& {\left[\because \cos ^{-1} x+\sin ^{-1} x=\frac{\pi}{2}\right]} \\
+& \Rightarrow \sin ^{-1}(1-x)=\sin ^{-1} 1-\sin ^{-1} 2 x \sqrt{1-x^2} \\
+& \Rightarrow \sin ^{-1}(1-x)=\sin ^{-1}\left(1 \sqrt{1-4 x^2\left(1-x^2\right)}-0\right) \\
+& \Rightarrow(1-x)=\sqrt{1-4 x^4+4 x^2}=\sqrt{\left(1-2 x^2\right)^2} \\
+& \Rightarrow(1-x)=1-2 x^2 \\
+& \Rightarrow 2 x^2-x=0 \\
+& \Rightarrow x(2 x-1)=0 \\
+& \Rightarrow x=0, \frac{1}{2} \\
+& \therefore x \in\left\{0, \frac{1}{2}\right\}
+\end{aligned}\)
+[END]
+
+[START]
+Question [28] [singlecorrect]
+If \(A\) and \(B\) are square matrices of order 3 such that \(|A|=3\) and \(|B|=2\), then the value of \(\left|A^{-1} a d j B^{-1} a d j\left(3 A^{-1}\right)\right|\) is equal to
+[option 1]
+27
+[option 2]
+\(\frac{27}{4}\)
+[option 3]
+\(\frac{1}{108}\)
+[option 4]
+\(\frac{1}{4}\)
+[solution] answerkey - (b)
+\(\begin{aligned}
+& \left|A^{-1} a d j B^{-1} a d j\left(3 A^{-1}\right)\right|=|A|^{-1}\left|a d j B^{-1}\right|\left|a d j\left(3 A^{-1}\right)\right| \\
+& =\frac{1}{|A|}\left|B^{-1}\right|^2 \times\left|3 A^{-1}\right|^2 \\
+& =\frac{1}{|A|} \times \frac{1}{|B|^2} \times \frac{3^6}{|A|^2} \\
+& =\frac{3^6}{3^3 \times 2^2}=\frac{27}{4}
+\end{aligned}\)
+[END]
+
+[START]
+Question [29] [singlecorrect]
+The foot of the perpendicular from \((0,2,3)\) to the line \(\frac{x+3}{5}=\frac{y-1}{2}=\frac{z+4}{3}\) is
+[option 1]
+\((-2,3,4)\)
+[option 2]
+\((2,-1,3)\)
+[option 3]
+\((2,3,-1)\)
+[option 4]
+\((3,2,-1)\)
+[solution] answerkey - (c)
+Let \(N\) be the foot of the perpendicular from the point \(P(0,2,3)\) on the given line
+\(\frac{x+3}{5}=\frac{y-1}{2}=\frac{z+4}{3}=r \quad \text { (say)... (i) }\)
+Any point on the line (i) is
+\((5 r-3,2 r+1,3 r-4)\)
+If this point is \(N\), The direction ratio's of \(N P\) are
+\(5 r-3,2 r+1-2,3 r-4-3\)
+i.e.
+\(5 r-3,2 r-1,3 r-7\)
+Since, \(N P\) is perpendicular to the given line, then
+\(\begin{aligned}
+& 5(5 r-3)+2(2 r-1)+3(3 r-7)=0 \\
+\Rightarrow \quad & 38 r-38=0 \Rightarrow r=1
+\end{aligned}\)
+The point \(N\) is \(\quad(5-3,2+1,3-4)\)
+\(\text { i.e., } \quad(2,3,-1).\)
+[END]
+
+[START]
+Question [30] [singlecorrect]
+Let \(l, m\) and \(n\) are three distinct numbers in arithmetic progression. Also \(l^2, m^2\) and \(n^2\) are in geometric progression and \(l+m+n=3\). If \(l<m<n\), then \(n\) is equal to
+[option 1]
+1
+[option 2]
+\(1-\sqrt{2}\)
+[option 3]
+\(1+\sqrt{2}\)
+[option 4]
+\(2+\sqrt{5}\)
+[solution] answerkey - (c)
+\(l, m, n\) are in A.P.
+\(\Rightarrow 2 m=l+n\)
+Given, \(l+m+n=3 \Rightarrow m=1\)
+Let, \(l=1-d, n=1+d, d>0\)
+Now, \(m^4=l^2 n^2 \Rightarrow m^2=-l n\) or \(l n\)
+So \((1+d)(1-d)= \pm 1\)
+\(\Rightarrow d=0 \text { or } \sqrt{2}(d=0 \text { is rejected })\)
+Hence, \(n=1+\sqrt{2}\)
+[END]
+
+[START]
+Question [31] [singlecorrect]
+The number of four-digit numbers formed by using the digits \(0,2,4,5\) and which are not divisible by 5, is
+[option 1]
+10
+[option 2]
+8
+[option 3]
+6
+[option 4]
+4
+[solution] answerkey - (b)
+No. of four-digit numbers divisible by \(5=6+4=10\)
+\(---\underline{0} \Rightarrow 3!=6\)
+\(---\underline{5} \Rightarrow 3!-2!=4\)
+Total four-digit numbers \(=4!-3!=18\)
+\(\text { ∴ } \text { Required cases }=18-10=8\)
+[END]
+
+[START]
+Question [32] [singlecorrect]
+The expression \(\sin 27^{\circ} \cos 57^{\circ} \sin 87^{\circ}\) simplifies to
+[option 1]
+\(\frac{\sin 9^{\circ}}{4}\)
+[option 2]
+\(\frac{\cos 9^{\circ}}{4}\)
+[option 3]
+\(\frac{\sin 9^{\circ}}{2}\)
+[option 4]
+\(\frac{\cos 9^{\circ}}{2}\)
+[solution] answerkey - (b)
+\(\begin{aligned}
+& \sin 27^{\circ} \cos 57^{\circ} \sin \left(90^{\circ}-3^{\circ}\right) \\
+& =\frac{1}{2} \sin 27^{\circ}\left(2 \cos 57^{\circ} \cos 3^{\circ}\right) \\
+& =\frac{1}{2} \sin 27^{\circ}\left(\cos 60^{\circ}+\cos 54^{\circ}\right)
+\end{aligned}\)
+\(\begin{aligned}
+& =\frac{1}{2} \sin 27^{\circ}\left(\frac{1}{2}\right)+\frac{1}{2} \sin 27^{\circ} \sin 36^{\circ} \\
+& =\frac{1}{4} \sin 27^{\circ}+\frac{1}{4}\left(2 \sin 27^{\circ} \sin 36^{\circ}\right) \\
+& =\frac{1}{4} \sin 27^{\circ}+\frac{1}{4}\left(\cos 9^{\circ}-\cos 63^{\circ}\right) \\
+& =\frac{1}{4} \sin 27^{\circ}+\frac{1}{4} \cos 9^{\circ}-\frac{1}{4} \sin 27^{\circ} \\
+& =\frac{1}{4} \cos 9^{\circ}
+\end{aligned}\)
+[END]
+
+[START]
+Question [33] [singlecorrect]
+If \(n\) is an odd positive integer and \(\left(1+x+x^2+x^3\right)^n=\sum_{r=0}^{3 n} a_r x^r\), then \(a_0-a_1+a_2-a_3+\ldots-a_{3 n}\) is equal to
+[option 1]
+\(4^n\)
+[option 2]
+1
+[option 3]
+-1
+[option 4]
+0
+[solution] answerkey - (d)
+Given, \(\left(1+x+x^2+x^3\right)^n=\sum_{r=0}^{3 n} a_r x^r\) and \(n\) is an odd positive integer.
+\(\begin{aligned}
+& \Rightarrow \quad\left[(1+x)\left(1+x^2\right)\right]^n=\sum_{r=0}^{3 n} a_r x^r \\
+& \Rightarrow \quad(1+x)^n\left(1+x^2\right)^n=\sum_{r=0}^{3 n} a_r x^r
+\end{aligned}\)
+If we take \(n=1\),
+\(\begin{aligned}
+& \left(1+x+x^2+x^3\right)=\sum_{r=0}^3 a_r x^r \\
+& =a_0+a_1 x+a_2 x^2+a_3 x^3
+\end{aligned}\)
+On comparing both sides,
+\(a_0=1, a_1=1, a_2=1, a_3=1\)
+If we take \(n=3\),
+\(\begin{aligned}
+& (1+x)^3\left(1+x^2\right)^3=\sum_{r=0}^9 a_r x^r \\
+& \left(1+x^3+3 x^2+3 x\right)\left(1+x^6+3 x^4+3 x^2\right) \\
+= & \sum_{r=0}^9 a_r x^r\left(1+x^3+3 x^2+3 x+x^6+x^9\right. \\
+& +3 x^8+3 x^7+3 x^4+3 x^7+9 x^6 \\
+& \left.+9 x^5+3 x^2+3 x^5+9 x^4+9 x^3\right) \\
+= & \sum_{r=0}^9 a_r x^r\left(1+3 x+6 x^2+10 x^3+12 x^4\right. \\
+& \left.+12 x^5+10 x^6+6 x^7+3 x^8+x^9\right) \\
+= & \sum_{r=0}^9 a_r x^r
+\end{aligned}\)
+On comparing the coefficient of \(x\) on both sides; \(a_0=1, a_1=3, a_2=6, a_3=10, a_4=12, a_5=12\),
+\(a_6=10, a_7=6, a_8=3, a_9=1\)
+From Eq. (i), we see that,
+\(a_0-a_1+a_2-a_3=0, \text { when } n=1\)
+From Eq. (ii), we see that,
+\(\begin{aligned}
+a_0-a_1+a_2-a_3+a_4-a_5+ & a_6-a_7 \\
+& +a_8-a_9=0
+\end{aligned}\)
+when \(n=3\),
+Similarly, for each odd terms:
+\(a_0-a_1+a_2-a_3+\ldots-a_{3 n}=0\)
+[END]
+
+[START]
+Question [34] [singlecorrect]
+If the system of equations \(x+y+z=6, x+2 y+\lambda z=10\) and \(x+2 y+3 z=\mu\) has infinite solutions, then the value of \(\lambda+2 \mu\) is equal to
+[option 1]
+20
+[option 2]
+22
+[option 3]
+23
+[option 4]
+25
+[solution] answerkey - (c)
+For infinite solutions,
+\(\begin{aligned}
+& \Delta=\Delta_1=\Delta_2=\Delta_3=0 \\
+& \Delta=\left|\begin{array}{lll}
+1 & 1 & 1 \\
+1 & 2 & \lambda \\
+1 & 2 & 3
+\end{array}\right|=1(6-2 \lambda)-1(3-\lambda)+0=0 \Rightarrow \lambda=3 \\
+& \Delta_1=\left|\begin{array}{lll}
+6 & 1 & 1 \\
+10 & 2 & \lambda \\
+\mu & 2 & 3
+\end{array}\right|=0 \Rightarrow 6(6-2 \lambda)-1(30-4 \lambda)+1(20-2 \mu)=0 \\
+& \because \lambda=3 \Rightarrow \mu=10 \\
+& \Delta_2=\left|\begin{array}{lll}
+1 & 6 & 1 \\
+1 & 10 & 3 \\
+1 & 10 & 3
+\end{array}\right|=0, \Delta_3=\left|\begin{array}{lll}
+1 & 1 & 6 \\
+1 & 2 & 10 \\
+1 & 2 & 10
+\end{array}\right|=0 \\
+& \lambda+2 \mu=23
+\end{aligned}\)
+[END]
+
+[START]
+Question [35] [singlecorrect]
+The negation of \(p \wedge(q \rightarrow \sim r)\) is
+[option 1]
+\(\sim p \wedge(q \wedge r)\)
+[option 2]
+\(p \vee(q \vee r)\)
+[option 3]
+\(p \vee(q \wedge r)\)
+[option 4]
+\(\sim p \vee(q \wedge r)\)
+[solution] answerkey - (d)
+\(\sim(p \wedge(q \rightarrow \sim r))=\sim p \vee(\sim(q \rightarrow \sim r))\)
+\((\because \sim(p \wedge q)=\sim p \vee \sim q \& \sim(p \rightarrow q)=p \wedge \sim q)\)
+\(\begin{aligned}
+& =\sim p \vee(q \wedge \sim(\sim r)) \\
+& =\sim p \vee(q \wedge r)
+\end{aligned}\)
+[END]
+
+[START]
+Question [36] [singlecorrect]
+If \(y=4 x-5\) is tangent to the curve \(y^2=p x^3+q\) at \((2,3)\) then \((p, q)\) is
+[option 1]
+\((2,7)\)
+[option 2]
+\((-2,7)\)
+[option 3]
+\((-2,-7)\)
+[option 4]
+\((2,-7)\)
+[solution] answerkey - (d)
+Curve is \(y^2=p x^3+q\)
+\(\therefore \quad 2 y \frac{d y}{d x}=3 p x^2\)
+\(\begin{aligned}
+& \Rightarrow \quad\left(\frac{d y}{d x}\right)_{(2,3)}=\frac{3 p \cdot 4}{2 \cdot 3} \\
+& \Rightarrow \quad 4=2 p \\
+& \Rightarrow \quad p=2
+\end{aligned}\)
+Also, curve is passing through \((2,3)\)
+\(\begin{aligned}
+& \therefore \quad 9=8 p+q \\
+& \Rightarrow \quad q=-7
+\end{aligned}\)
+\(\therefore \quad(p, q)\) is \((2,-7)\)
+[END]
+
+[START]
+Question [37] [singlecorrect]
+The area of the region bounded by \(x=0, y=0, x=2, y=2, y \leq e^x\) and \(y \geq \ln x\) is
+[option 1]
+\(6-4 \ln 2\) sq. units
+[option 2]
+\(4 \ln 2-2\) sq. units
+[option 3]
+\(2 \ln 2-4\) sq. units
+[option 4]
+\(6-2 \ln 2\) sq. units
+[solution] answerkey - (a)
+<img src="images/8.png">
+\(\begin{aligned}
+& A=\int_1^2 \ln x d x \\
+& =[x \ln x-x]_1^2 \\
+& =2 \ln 2-1 \\
+& \Rightarrow \text { Required area }=4-2(2 \ln 2-1)=6-4 \ln 2 \text { sq.units }
+\end{aligned}\)
+[END]
+
+[START]
+Question [38] [singlecorrect]
+A vertical tower subtends an angle of \(60^{\circ}\) at a point on the same level as the foot of the tower. On moving 100 m further in line with the tower, it subtends an angle of \(30^{\circ}\) at the point. Then, the height of the tower is
+[option 1]
+\(20 \sqrt{3} \mathrm{~m}\)
+[option 2]
+\(30 \sqrt{3} \mathrm{~m}\)
+[option 3]
+\(50 \sqrt{3} \mathrm{~m}\)
+[option 4]
+\(10 \sqrt{3} \mathrm{~m}\)
+[solution] answerkey - (c)
+<img src="9.png">
+From \(\triangle \mathrm{ABD}\) and \(\triangle \mathrm{ACD}\),
+\(\begin{aligned}
+& \tan 60^{\circ}=\frac{\mathrm{H}}{\mathrm{x}}, \tan 30^{\circ}=\frac{\mathrm{H}}{\mathrm{x}+100} \\
+& \Rightarrow \frac{\mathrm{H}}{\tan 60^{\circ}}=\frac{\mathrm{H}}{\tan 30^{\circ}}-100 \\
+& \Rightarrow \frac{\mathrm{H}}{\sqrt{3}}=\frac{\mathrm{H}}{\frac{1}{\sqrt{3}}}-100 \\
+& \Rightarrow \sqrt{3} \mathrm{H}-\frac{\mathrm{H}}{\sqrt{3}}=100 \\
+& \Rightarrow 3 \mathrm{H}-\mathrm{H}=100 \sqrt{3} \\
+& \Rightarrow \mathrm{H}=50 \sqrt{3} \mathrm{~m}
+\end{aligned}\)
+[END]
+
+[START]
+Question [39] [singlecorrect]
+If the sum to infinity of the series \(1+4 x+7 x^2+10 x^3+\) \(\_\_\_\_\) is \(\frac{35}{16}\), where \(|x|<1\), then \(x\) is equal to
+[option 1]
+\(\frac{19}{7}\)
+[option 2]
+\(\frac{1}{5}\)
+[option 3]
+\(\frac{1}{4}\)
+[option 4]
+\(\frac{4}{7}\)
+[solution] answerkey - (b)
+\(\begin{aligned}
+& S=1+4 x+7 x^2+10 x^3+\ldots \ldots \ldots \\
+& x S=x+4 x^2+7 x^3+\ldots \ldots \ldots
+\end{aligned}\)
+On subtracting, we get,
+\(\begin{aligned}
+& S(1-x)=1+3 x+3 x^2+3 x^3+\ldots \ldots \ldots \\
+& =1+3 x\left(\frac{1}{1-x}\right),|x|<1 \\
+& (1-x) S=\frac{1-x+3 x}{1-x}=\frac{1+2 x}{1-x} \\
+& S=\frac{1+2 x}{(1-x)^2}=\frac{35}{16} \text { (given) } \\
+& 16+32 x=35+35 x^2-70 x \\
+& \Rightarrow 35 x^2-102 x+19=0 \\
+& \Rightarrow(5 x-1)(7 x-19)=0 \\
+& x=\frac{1}{5}, \frac{19}{7}
+\end{aligned}\)
+But, \(|x|<1 \Rightarrow x=\frac{1}{5}\)
+[END]
+
+[START]
+Question [40] [singlecorrect]
+The number of ways in which 5 boys and 4 girls can be arranged on a circular table such that no two girls sit together and two particular boys are always together is
+[option 1]
+288
+[option 2]
+44
+[option 3]
+720
+[option 4]
+540
+[solution] answerkey - (a)
+Let two particular boys as one boy, we have only four boys which can be seated at a round table in 3 ! ways.
+The two boys together can be arranged in 2 ways.
+<img src="images/10.png">
+So, boys can be seated in \(2 \times 3\) ! ways.
+\(B_1 B_2\) are together. Now 4 girls can be seated at four places (marked ×) in \(4!\) ways.
+⇒ Required number of ways \(=3!\times 2 \times 4!\)
+\(=6 \times 2 \times 24=288\) ways
+[END]
+
+[START]
+Question [41] [singlecorrect]
+A body of mass 3 kg is under a constant force which causes a displacement \(s\) in metres in it, given by the relation \(s=\frac{1}{3} t^2\), where \(t\) is in seconds. Work done by the force in 2 seconds is:
+[option 1]
+\(\frac{19}{5} \mathrm{~J}\)
+[option 2]
+\(\frac{5}{19} \mathrm{~J}\)
+[option 3]
+\(\frac{3}{8} \mathrm{~J}\)
+[option 4]
+\(\frac{8}{3} \mathrm{~J}\)
+[solution] answerkey - (d)
+It is given that:
+\(s=\frac{t^2}{3}\)
+Differentiating w.r.t. \(t\) we have
+\(U=\frac{d s}{d t}=\frac{2 t}{3}\)
+Again differentiating w.r.t. \(t\) we have
+\(a=\frac{d^2 s}{d t^2}=\frac{2}{3}\)
+Now \(\mathrm{W}=\int \mathrm{F} d s=\int\) mads
+\(\begin{aligned}
+& =\int m \times \frac{2}{3} \times \frac{2 t}{3} d t \\
+& =\frac{4}{9} m \int t d t \\
+W & =\frac{4}{9} m \times\left[\frac{t^2}{2}\right]_0^2 \\
+& =\frac{4}{9} \times 3 \times 2=\frac{8}{3} \mathrm{~J}
+\end{aligned}\)
+[END]
+
+[START]
+Question [42] [singlecorrect]
+A block performs simple harmonic motion with equilibrium point \(x=0\). Graph of acceleration of the block as a function of time is shown. Which of the following statement is correct about the block?
+<img src="images/19.png">
+[option 1]
+Displacement from equilibrium is maximum at \(t=4 \mathrm{~s}\)
+[option 2]
+Speed is maximum at \(t=4 \mathrm{~s}\)
+[option 3]
+Speed is minimum at \(t=4 \mathrm{~s}\)
+[option 4]
+Speed is maximum at \(t=3 \mathrm{~s}\)
+[solution] answerkey - (b)
+<img src="images/24.png">
+From the figure given in the question, the speed of block will be maximum at \(t=0,2\) and 4. So, the block can execute the simple harmonic motion. At extreme points at time \(t=1 \mathrm{~s}\) and \(t=3 \mathrm{~s}\), the direction of acceleration is changed. So,
+at \(t=4 \mathrm{~s}\) the speed of the block is maximum.
+[END]
+
+[START]
+Question [43] [singlecorrect]
+In Davisson-Germer experiment, the decrease of the wavelength of the electron wave was done by,
+[option 1]
+keeping more distance between anode and filament.
+[option 2]
+keeping the same potential difference between anode and filament.
+[option 3]
+decreasing the potential difference between anode and filament.
+[option 4]
+increasing the potential difference between anode and filament.
+[solution] answerkey - (d)
+The Davisson-Germer experiment was performed to verify wave nature of electrons.
+Now, the energy of electron is, \(E=\frac{h c}{\lambda}\)
+where, \(\lambda\) is the wavelength of electrons.
+Therefore, if the wavelength of electron decreases, its energy increases.
+From de-Broglie equation, wavelength is related to potential difference as, \(\lambda \propto \frac{1}{\sqrt{V}}\).
+Thus, potential difference also increase.
+Hence, to decrease the wavelength of the electrons, increase the potential difference between anode and filament.
+[END]
+
+[START]
+Question [44] [singlecorrect]
+Two identical condensers \(M\) and \(N\) are connected in series with a battery. The space between the plates of \(M\) is completely filled with a dielectric medium of dielectric constant 8 and a copper plate of thickness \(\frac{d}{2}\) is introduced between the plates of \(N\). (\(d\) is the distance between the plates). Then potential differences across \(M\) and \(N\) are, respectively, in the ratio
+[option 1]
+\(1: 4\)
+[option 2]
+\(4: 1\)
+[option 3]
+\(3: 8\)
+[option 4]
+\(1: 6\)
+[solution] answerkey - (a)
+Let the capacitance of condensor, \(M=C\)
+The new capacitance of condensor, \(C_M=8 C\)
+The capacitance of condensor, \(N=C\)
+The new capacitance of condensor, \(C_N=\frac{C^{\prime}}{2}\)
+where \(C^{\prime}=\frac{A \varepsilon_0}{d / 4}=\frac{4 A \varepsilon_0}{d}=4 C\)
+\(\therefore \quad C_N=\frac{C^{\prime}}{2}=\frac{4 C}{2}=2 C\)
+Since the two condensers are connected in series
+\(\begin{aligned}
+\therefore \quad V_M: V_N & =\frac{1}{C_M}: \frac{1}{C_N} \\
+& =\frac{1}{8 C}: \frac{1}{2 C}=1: 4 \\
+\Rightarrow \quad V_M: V_N & =1: 4
+\end{aligned}\)
+[END]
+
+[START]
+Question [45] [singlecorrect]
+A particle of mass \(M\) and charge \(q\) is released from rest in a region of uniform electric field magnitude \(E\). After a time \(t\), the distance travelled by the charge is \(S\) and the kinetic energy attained by the particle is \(T\). Then, the ratio \(T / S\)
+[option 1]
+remains constant with time t
+[option 2]
+varies linearly with the mass \(M\) of the particle
+[option 3]
+is independent of the charge \(q\)
+[option 4]
+is independent of the magnitude of the electric field E
+[solution] answerkey - (a)
+Given, mass of the particle \(=M\).
+Charge on the particle \(=q\)
+Electric field \(=E\)
+Initial velocity, \(u=0\)
+∴ Acceleration, \(a=\frac{F}{M}=\frac{q E}{M}\)
+∴ Distance travelled in electric field, \(S=u t+\frac{1}{2} a t^2\)
+\(S=\frac{1}{2}\left(\frac{q E}{M}\right) t^2\)
+Also, kinetic energy \(T=\frac{1}{2} M\left(\frac{q E t}{M}\right)^2\)
+So, \(\quad \frac{T}{S}=\frac{\frac{1}{2} M\left(\frac{q E t}{M}\right)^2}{\frac{1}{2}\left(\frac{q E}{M}\right) t^2}=q E\)
+⇒ Ratio of \(\frac{T}{S}\) remains constant with time t.
+[END]
+
+[START]
+Question [46] [singlecorrect]
+An H -atom in the ground state is excited by monochromatic radiation of photon energy 13.056 eV. The number of emission lines will be (given its ionisation energy is 13.6 eV)
+[option 1]
+one
+[option 2]
+two
+[option 3]
+four
+[option 4]
+ten
+[solution] answerkey - (d)
+If n, is the value of excited state, then
+\(\text { number of spectral lines }=\frac{n(n-1)}{2}\)
+Energy of electron in ground state \(=-(\) ionisation energy \()=-13.6 \mathrm{eV}\)
+Final energy \(-13.6+13.056=-0.544 \mathrm{eV}\)
+If \(n\) be the value of excited state, then
+\(\begin{aligned}
+& -\frac{13.6}{\mathrm{n}^2}=-0.544 \\
+& \Rightarrow \quad \mathrm{n}^2=25 \\
+& \Rightarrow \quad \mathrm{n}=5
+\end{aligned}\)
+Now, the number of spectral lines are
+\(=\frac{\mathrm{n}(\mathrm{n}-1)}{2}=\frac{5 \times 4}{2}=10 \text { lines }\)
+[END]
+
+[START]
+Question [47] [singlecorrect]
+A piece of blue glass heated to a high temperature and a piece of red glass at room temperature are taken inside a dimly-lit room. Then,
+[option 1]
+The blue piece will look blue and the red piece will look red as usual
+[option 2]
+The red piece will look brighter red and the blue piece will look ordinary blue
+[option 3]
+The blue will look brighter as compared to the red piece
+[option 4]
+Both the pieces will look equal red
+[solution] answerkey - (c)
+When blue glass is heated at high temperature, it absorbs all the radiation of higher wavelength except blue. If it is taken inside a dimly-lit room, it emits all the radiation of higher wavelength, hence it looks brighter as compared to the red piece.
+[END]
+
+[START]
+Question [48] [singlecorrect]
+Two solid cylinders A and B of the same mass and same radius start rolling down a fixed inclined plane from the same height at the same time. The cylinder A has most of its mass concentrated near the surface, while B has most of its mass concentrated near the axis. Which statement is correct?
+[option 1]
+Both cylinder A and B reach the ground at the same time
+[option 2]
+Cylinder A has larger linear acceleration than cylinder B
+[option 3]
+Cylinder B reaches the ground with larger angular speed
+[option 4]
+Both cylinder A and B reach the ground with the same translational kinetic energy.
+[solution] answerkey - (c)
+We can treat cylinders A as hollow and B as solid. For the hollow cylinder A, \(\frac{K^2}{R^2}=1\) and
+Solid cylinder \(\mathrm{B}, \frac{K^2}{R^2}=\frac{1}{2}\)
+\(\begin{aligned}
+& \therefore V_A=\sqrt{\frac{2 g h}{1+1}}=\sqrt{2 g h} \\
+& V_B=\sqrt{\frac{2 g h}{1+\frac{1}{2}}}=\sqrt{\frac{4 g h}{3}}
+\end{aligned}\)
+\(V_B>V_A\)
+\(\therefore \omega_B>\omega_A\)
+[END]
+
+[START]
+Question [49] [singlecorrect]
+Question: A full wave rectifier circuit with diodes \(\left(D_1\right)\) and \(\left(D_2\right)\) is shown in the figure. If input supply voltage Vin \(=220 \sin (100 \pi t)\) volt, then at \(t=15 \mathrm{msec}\)
+<img src="images/20.png">
+[option 1]
+\(\mathrm{D}_1\) is forward biased, \(\mathrm{D}_2\) is reverse biased
+[option 2]
+\(\mathrm{D}_1\) is reverse biased, \(\mathrm{D}_2\) is forward biased
+[option 3]
+\(\mathrm{D}_1\) and \(\mathrm{D}_2\) both are forward biased
+[option 4]
+\(\mathrm{D}_1\) and \(\mathrm{D}_2\) both are reverse biased
+[solution] answerkey - (b)
+<img src="images/25.png">
+\(V_{\text {in }}=220 \times \sin (100 \pi t) \text { volt }\)
+Given: \(\mathrm{t}=15 \mathrm{~ms}=0.015 \mathrm{~s}\)
+\(\begin{aligned}
+& \omega=100 \pi \\
+& 2 \pi / T=100 \pi \\
+& \Rightarrow T=1 / 50 \mathrm{~s} \\
+& \Rightarrow T=0.02 \mathrm{~s}
+\end{aligned}\)
+Now, \(\mathrm{t}=(3 \mathrm{~T} / 4)\)
+i.e., the signal is in the negative half cycle.
+So now the negative half cycle is fed to the circuit, making \(D_1\) reverse biased and \(D_2\) forward biased.
+[END]
+
+[START]
+Question [50] [singlecorrect]
+Match the I List with the List II from the combinations shown
+\(\begin{array}{|l|l|l|l|}
+\hline \text{(I)} & \text{Presbiopia} & \text{(A)} & \text{Sphero-cylindrical lens} \\
+\hline \text{(II)} & \text{Hypermetropia} & \text{(B)} & \text{Convex lens of proper power} \\
+& \text{(farsightness)} & \text{(B)} & \text{maybe used close to the eye} \\
+\hline \text{(III)} & \text{Astigmatism} & \text{(C)} & \text{Concave lens of suitable focal length} \\
+\hline \text{(IV)} & \text{Myopia} & \text{(D)} & \text{Bifocal lens of suitable focal length} \\
+& \text{(Shortsightness)} & & \\
+\hline
+\end{array}\)
+[option 1]
+\(\mathrm{I}-\mathrm{A} ; \mathrm{II}-\mathrm{C} ; \mathrm{III}-\mathrm{B} ; \mathrm{IV}-\mathrm{D}\)
+[option 2]
+\(\mathrm{I}-\mathrm{B}\); II - D; III - C; IV - A
+[option 3]
+\(\mathrm{I}-\mathrm{D}\); II - B ; III - A ; IV - C
+[option 4]
+\(\mathrm{I}-\mathrm{D}\); \(\mathrm{II}-\mathrm{A}\); \(\mathrm{III}-\mathrm{C}\); \(\mathrm{IV}-\mathrm{B}\)
+[solution] answerkey - (c)
+(i) Bifocal lens of suitable focal length is used to Presbyopia. (ii) Convex lens of proper power may be used close to the eye is used to resolve hypermetropia. (iii) Sphere-cylindrical lens is used to resolve Astigmatism.
+(iv) Concave lens of suitable focal length myopia.
+[END]
+
+[START]
+Question [51] [singlecorrect]
+Pressure versus temperature graph of an ideal gas is shown, The density of gas at point A is \(\rho_0\) then the density of gas at point B would be
+<img src="images/21.png">
+[option 1]
+\(\frac{3}{4} \rho_0\)
+[option 2]
+\(\frac{3}{2} \rho_0\)
+[option 3]
+\(\frac{4}{3} \rho_0\)
+[option 4]
+\(2 \rho_0\)
+[solution] answerkey - (b)
+If mass of a gas is constant then there is variation in density of gas with the variation of temperature and pressure because the molar volume of the gas goes on changing because \(\rho=\frac{M}{V}\)
+We know, from Ideal gas law \(\mathrm{p}=\frac{\rho \mathrm{RT}}{\mathrm{M}}\)
+For point \(\mathrm{A}, \mathrm{p}=\frac{\rho_0 \mathrm{RT}_0}{\mathrm{M}} \Rightarrow \mathrm{M}=\frac{\rho_0 \mathrm{RT}_0}{\mathrm{p}}\)
+For point \(\mathrm{B}, 3 \mathrm{p}=\frac{\rho \mathrm{R}\left(2 \mathrm{~T}_0\right)}{\mathrm{M}}=\frac{\rho \mathrm{R}\left(2 \mathrm{~T}_0\right)}{\rho_0 \mathrm{RT}_0} \times \mathrm{p}\)
+[By Eq. (i)]
+\(\Rightarrow \rho=\frac{3 \rho_0}{2}\)
+[END]
+
+[START]
+Question [52] [singlecorrect]
+A man can swim with speed \(5 \mathrm{~m} \mathrm{~s}^{-1}\) in still river while the river is also flowing with speed \(10 \mathrm{~m} \mathrm{~s}^{-1}\). If the width of the river is 100 m then minimum possible drift is
+[option 1]
+100 m
+[option 2]
+0
+[option 3]
+\(100 \sqrt{3} \mathrm{~m}\)
+[option 4]
+\(100 \sqrt{2} \mathrm{~m}\)
+[solution] answerkey - (c)
+<img src="images/12.png">
+Let the man swim with an angle \(\theta\) with upstream, By using the concept of relative velocity with respect to river and substituting given values,
+\(\text { Drift }=(10-5 \cos \theta) \frac{100}{5 \sin \theta}\)
+Differentiate this find \(\theta\) at extremum \& then put \(\theta\) value in the formula
+\(\text { Drift }=100 \sqrt{3} \mathrm{~m}.\)
+[END]
+
+[START]
+Question [53] [singlecorrect]
+The electric field portion of an electromagnetic wave is given by (all variables in SI units) \(E=10^{-4} \sin \left(6 \times 10^5 t-0.01 x\right)\). The frequency \((f)\) and the speed \((v)\) of electromagnetic wave are
+[option 1]
+\(f=\frac{30}{\pi} \mathrm{kHz}\) and \(v=1.5 \times 10^7 \mathrm{~m} \mathrm{~s}^{-1}\)
+[option 2]
+\(f=\frac{90}{\pi} \mathrm{kHz}\) and \(v=6.0 \times 10^7 \mathrm{~m} \mathrm{~s}^{-1}\)
+[option 3]
+\(f=\frac{300}{\pi} \mathrm{kHz}\) and \(v=6.0 \times 10^7 \mathrm{~m} \mathrm{~s}^{-1}\)
+[option 4]
+\(f=\frac{600}{\pi} \mathrm{kHz}\) and \(v=7.5 \times 10^7 \mathrm{~m} \mathrm{~s}^{-1}\)
+[solution] answerkey - (c)
+\(\omega=6 \times 10^5=2 \pi f\)
+\(\begin{aligned}
+f & =\frac{6}{2 \pi} \times 10^5=\frac{3}{\pi} \times 10^5 \mathrm{~Hz} \\
+& =\frac{300}{\pi} \times 10^3 \mathrm{~Hz} \\
+& =\frac{300}{\pi} \mathrm{kHz}
+\end{aligned}\)
+Wave speed \(=\frac{\omega}{k}\)
+\(=\frac{6 \times 10^5}{0.01}=6 \times 10^7 \mathrm{~m} / \mathrm{s}\)
+[END]
+
+[START]
+Question [54] [singlecorrect]
+Five Styrofoam balls are suspended from insulating threads. Several experiments are performed on the balls and the following observations are made:
+(i) Ball A repels C and attracts B.
+(ii) Ball D attracts B and has no effect on E.
+(iii) A negatively charged rod attracts both A and E.
+An electrically neutral Styrofoam ball gets attracted if placed nearby a charged body due to induced charge. What are the charges, if any, on each ball A, B, C, D and E?
+[option 1]
+\(++-+0\)
+[option 2]
+\(+-++0\)
+[option 3]
+\(+-+00\)
+[option 4]
+\(-+-00\)
+[solution] answerkey - (c)
+An electrically neutral Styrofoam ball gets attracted if placed nearby a charged body due to induced charge From statement (i), we can conclude that A and B are charged particles, either positively or negatively charged.
+From statement (ii), we can conclude that B is charged but D and E are uncharged particles.
+From statement (iii), we can conclude that A is positively charged and hence, B is negatively charged.
+In this respect charge on \(E\) may be positive or 0.
+In respect of all these possibilities charges on \(A, B, C, D\) and \(E\) are +-+0 and 0.
+[END]
+
+[START]
+Question [55] [singlecorrect]
+An open organ pipe is closed suddenly with the result that the second overtone of the closed pipe is found to be higher in frequency by 100 than the first overtone of the original pipe. Then the fundamental frequency of the open pipe is
+[option 1]
+\(200 \mathrm{~s}^{-1}\)
+[option 2]
+\(100 \mathrm{~s}^{-1}\)
+[option 3]
+\(250 \mathrm{~s}^{-1}\)
+[option 4]
+\(150 \mathrm{~s}^{-1}\)
+[solution] answerkey - (a)
+Frequency of second overtone (fifth harmonic) of close pipe
+\(=\frac{5 \mathrm{v} / 4}{1}\)
+Frequency of first overtone (second harmonic) of an open pipe
+\(=\frac{2 \mathrm{v}}{21}\)
+Accordingly,
+\(\frac{5 \mathrm{v}}{4 \mathrm{l}}-\frac{2 \mathrm{v}}{2 \mathrm{l}}=100\)
+Or
+\(\frac{v}{41}=100\)
+Or
+\(v=4001\)
+The fundamental frequency of open pipe
+\(=\frac{\mathrm{v}}{21}=\frac{4001}{21}=200 \mathrm{~s}^{-1}\)
+[END]
+
+[START]
+Question [56] [singlecorrect]
+In the circuit, the galvanometer \(G\) shows zero deflection. If the batteries \(A\) and \(B\) have negligible internal resistance, the value of the resistor \(R\) will be
+<img src="images/22.png">
+[option 1]
+\(200 \Omega\)
+[option 2]
+\(100 \Omega\)
+[option 3]
+\(500 \Omega\)
+[option 4]
+\(1000 \Omega\)
+[solution] answerkey - (b)
+The galvanometer shows zero deflection, i.e, current through \(X \& Y\) is zero.
+<img src="images/26.png">
+As a result potential drop across \(R\) is 2 V. Thus the circuit can be redrawn as,
+\(I=\frac{12}{500+R}\)
+<img src="images/27.png">
+Voltage across \(R, V=I R\)
+\(\begin{aligned}
+& \Longrightarrow 2=\frac{12}{500+R} \times R \\
+& \Longrightarrow 1000+2 R=12 R \\
+& \Longrightarrow R=100 \Omega
+\end{aligned}\)
+[END]
+
+[START]
+Question [57] [singlecorrect]
+Dimensional formula of \(\frac{a}{b}\) satisfying \(P=\frac{a-t^2}{b x}\) where \(P\) is pressure, \(x\) is distance and \(t\) is time will be
+[option 1]
+\(\mathrm{ML}^1 \mathrm{~T}^{-1}\)
+[option 2]
+\(\mathrm{M}^2 \mathrm{LT}^{-1}\)
+[option 3]
+\(\mathrm{ML}^0 \mathrm{~T}^{-2}\)
+[option 4]
+\(\mathrm{M}^0 \mathrm{~L}^{-1}\)
+[solution] answerkey - (c)
+\(P=\frac{a-t^2}{b x}=\frac{a}{b x}-\frac{t^2}{b x}\)
+By the principle of homogeneity.
+\(\begin{aligned}
+& {[P]=\frac{\text { force }}{\text { area }}=\frac{a}{b[x]}} \\
+& \mathrm{ML}^{-1} \mathrm{~T}^{-2}=\frac{a}{b}\left[\frac{1}{L}\right] \Rightarrow \frac{a}{b}=\mathrm{MT}^{-2}
+\end{aligned}\)
+[END]
+
+[START]
+Question [58] [singlecorrect]
+A thin circular disk of radius \(R\) is uniformly charged with density \(\rho>0\) per unit area. The disk rotates about its axis with a uniform angular speed \(\omega\). The magnetic moment of the disk is
+[option 1]
+\(2 \pi R^4 \omega \rho\)
+[option 2]
+\(\pi R^4 \omega \rho\)
+[option 3]
+\(\frac{\pi R^4}{2} \omega \rho\)
+[option 4]
+\(\frac{\pi R^4}{4} \omega \rho\)
+[solution] answerkey - (d)
+\(\begin{aligned}
+& \frac{M}{L}=\frac{q}{2 m} \\
+& M=\frac{q}{2 m} L
+\end{aligned}\)
+\(M=\frac{\rho \pi R^2}{2 m} \times I \omega\)
+\(M=\frac{\rho \pi R^2}{2 m} \times \frac{m R^2}{2} \omega\)
+\(M=\frac{1}{4} \pi R^4 \rho \omega\)
+[END]
+
+[START]
+Question [59] [singlecorrect]
+Two polaroids are kept crossed to each other. If one of them is rotated an angle \(60^{\circ}\), the percentage of incident light now transmitted through the system is
+[option 1]
+\(10 \%\)
+[option 2]
+\(20 \%\)
+[option 3]
+\(25 \%\)
+[option 4]
+\(12.5 \%\)
+[solution] answerkey - (d)
+Let the intensity of unpolarised light be \(\mathrm{I}_0\), so the intensity of first polaroid is \(\frac{\mathrm{I}_0}{2}\).
+On rotating through \(60^{\circ}\), the intensity of light from second polaroid
+\(\mathrm{I}=\left(\frac{\mathrm{I}_0}{2}\right)(\cos 60)^2=\frac{\mathrm{I}_0}{2} \frac{1}{4}=\frac{\mathrm{I}_0}{8}=0.125 \mathrm{I}_0\)
+\(\therefore \quad\) percentage of incident light transmitted through the system \(=12.5 \%\).
+[END]
+
+[START]
+Question [60] [singlecorrect]
+The system is pushed by a force F as shown in the figure. All surfaces are smooth except between B and C. Friction coefficient between B and C is \(\mu\). Minimum value of F to prevent block B from downward slipping is
+<img src="images/23.png">
+[option 1]
+\(\left(\frac{3}{2 \mu}\right) m g\)
+[option 2]
+\(\left(\frac{5}{2 \mu}\right) m g\)
+[option 3]
+\(\left(\frac{5}{2}\right) \mu m g\)
+[option 4]
+\(\left(\frac{3}{2}\right) \mu m g\)
+[solution] answerkey - (b)
+<img src="images/28.png">
+\(\begin{aligned}
+&N_C=\frac{F}{5 m}(2 m)=\frac{2 F}{5}\\
+&\text { Since block } B \text { is not falling therefore. }\\
+&\mu N_C=m g\\
+&\mu\left(\frac{2 F}{5}\right)=m g\\
+&F=\left(\frac{5}{2 \mu}\right) m g
+\end{aligned}\)
+[END]
+
+[START]
+Question [61] [singlecorrect]
+Assertion: Maxwell speed distribution graph is symmetric about most probable speed.
+Reason: rms speed of ideal gas, depends upon its type (monoatomic, diatomic and polyatomic)
+[option 1]
+If both Assertion and Reason are true and the Reason is correct explanation of the Assertion.
+[option 2]
+If both Assertion and Reason are true but Reason is not correct explanation of the Assertion.
+[option 3]
+If Assertion is true but the Reason is false.
+[option 4]
+If Assertion is false but Reason is true.
+[solution] answerkey - (d)
+Assertion: False
+The Maxwell speed distribution graph is not symmetric about the most probable speed. It is asymmetrical (skewed to the right) - it rises sharply to the most probable speed and then falls gradually. Therefore, the distribution is not symmetric.
+Reason: True
+The rms speed of an ideal gas is given by:
+\(v_{\mathrm{rms}}=\sqrt{\frac{3 R T}{M}}\)
+Here, \(M\) is the molar mass, which varies with the type of gas (monoatomic, diatomic, or polyatomic).
+Hence, rms speed depends on the type of gas.
+[END]
+
+[START]
+Question [62] [singlecorrect]
+A particle of mass \(m=1 \mathrm{~kg}\) is projected on a horizontal surface with speed \(u=20 \sqrt{2} \mathrm{~m} \mathrm{~s}^{-1}\) at an angle \(45^{\circ}\) with horizontal. Find the torque of the weight of the particle about the point of projection when the particle is the highest point. Take \(g=10 \mathrm{~m} \mathrm{~s}^{-2}\)
+[option 1]
+\(400 \mathrm{~N}-\mathrm{m}\)
+[option 2]
+\(200 \mathrm{~N}-\mathrm{m}\)
+[option 3]
+\(150 \mathrm{~N}-\mathrm{m}\)
+[option 4]
+\(450 \mathrm{~N}-\mathrm{m}\)
+[solution] answerkey - (a)
+\(\tau=\frac{m g R}{2}=\frac{(m g) u^2 \sin 2 \theta}{2 g}\)
+<img src="images/13.png">
+\(\begin{aligned} & =\frac{m u^2}{2}\left(\text { as } \theta=45^{\circ}\right) \\ & =\frac{(1)(20 \sqrt{2})^2}{2} \\ & =400 \mathrm{~N} \mathrm{~m}\end{aligned}\)
+[END]
+
+[START]
+Question [63] [singlecorrect]
+A transformer is used to light a \(100 \mathrm{~W}, 110 \mathrm{~V}\) lamp from a 220 V supply. If the supply current is 0.6 A, then the efficiency of the transformer is
+[option 1]
+\(66 \%\)
+[option 2]
+\(76 \%\)
+[option 3]
+\(86 \%\)
+[option 4]
+\(96 \%\)
+[solution] answerkey - (b)
+For a transformer,
+Input voltage, \(V_1=220 \mathrm{~V}\)
+Input current, \(I_1=0.6 \mathrm{~A}\)
+Output power, \(P_2=100 \mathrm{~W}\)
+From, input power, \(\quad P_1=V_1 I_1\)
+\(\begin{aligned}
+& =220 \times 0.6 \\
+& =132 \mathrm{~W}
+\end{aligned}\)
+We know that, efficiency of transformer,
+\(\begin{aligned}
+\eta & =\frac{P_2}{P_1}=\frac{100}{132}=0.7576 \\
+& =75.76 \% \simeq 76 \%
+\end{aligned}\)
+[END]
+
+[START]
+Question [64] [singlecorrect]
+Two drops, of the same radius, are falling through air with a steady velocity of \(5 \mathrm{~cm} \mathrm{~s}^{-1}\). If the two drops coalesce, the terminal velocity would be
+[option 1]
+\(10 \mathrm{~cm} \mathrm{~s}^{-1}\)
+[option 2]
+\(2.5 \mathrm{~cm} \mathrm{~s}^{-1}\)
+[option 3]
+\(5 \times(4)^{1 / 3} \mathrm{~cm} \mathrm{~s}^{-1}\)
+[option 4]
+\(5 \times \sqrt{3} \mathrm{~cm} \mathrm{~s}^{-1}\)
+[solution] answerkey - (c)
+If \(R\) is radius of bigger drop formed, then
+\(\frac{4}{3} \pi R^3=2 \times \frac{4}{3} \pi r^3 \text { or } R=2^{1 / 3} r\)
+As, \(v_0 \propto r^2\)
+\(\begin{aligned}
+& \therefore \frac{\left(v_0\right)_1}{v_0}=\frac{R^2}{r^2}=\frac{\left(2^{1 / 3} r\right)^2}{r^2}=2^{2 / 3} \\
+& \text { or }\left(v_0\right)_1=v_0 2^{2 / 3} \\
+& 5 \times(4)^{1 / 3} \\
+& =(5) \times(2)^{2 / 3} \\
+& =5 \times(4)^{1 / 3} \mathrm{~cm} \mathrm{~s}^{-1}
+\end{aligned}\)
+[END]
+
+[START]
+Question [65] [singlecorrect]
+Brown, Red and Orange coloured bands on a Carbon resistor are followed by silver band. The value of resistor is \(\_\_\_\_\)
+[option 1]
+\(320 \Omega \pm 5 \%\)
+[option 2]
+\(12 k \Omega \pm 5 \%\)
+[option 3]
+\(320 \Omega \pm 10 \%\)
+[option 4]
+\(12 k \Omega \pm 10 \%\)
+[solution] answerkey - (d)
+number of colour in carbon resistance
+Brown \(=1\), Red \(=2\), Orange \(=3\), and silver \(=10 \%\)
+so resistance of carbon resister
+\(\Rightarrow 12 \mathrm{k} \Omega \pm 10 \%\)
+[END]
+
+[START]
+Question [66] [singlecorrect]
+The electrical conductivity of a semiconductor increases when electromagnetic radiation of a wavelength shorter than 2480 nm is incident on it. The bandgap (in eV) for the semiconductor is
+[option 1]
+0.9
+[option 2]
+0.7
+[option 3]
+0.5
+[option 4]
+0.1
+[solution] answerkey - (c)
+Band gap is the energy gap between conduction and valence band
+<img src="images/29.png">
+For excitation of \(e^{-}\)from valence band to conduction band
+\(\begin{aligned}
+& E_{\text {phton }} \geq E_g \\
+& \frac{h C}{\lambda} \geq E_g \\
+& \mathrm{E}_{\mathrm{g}}=\frac{1240 \mathrm{eV}}{\lambda(\mathrm{~nm})} \\
+& \mathrm{E}_{\mathrm{g}}=\frac{1240 \mathrm{eV}}{2480}=0.5 \mathrm{eV}
+\end{aligned}\)
+[END]
+
+[START]
+Question [67] [singlecorrect]
+A radioactive sample at any instant has its disintegration rate 5000 dpm. After 5 minutes, the rate is 1250 dpm. Then, the decay constant (per minute) is
+[option 1]
+\(0.8 \ln 2\)
+[option 2]
+\(0.4 \ln 2\)
+[option 3]
+\(0.2 \ln 2\)
+[option 4]
+\(0.1 \ln 2\)
+[solution] answerkey - (b)
+\(\frac{1250}{5000}=\frac{1}{2^n}\)
+\((\mathrm{n}=2)\)
+\(\mathrm{T}_{\frac{1}{2}}^1=\frac{\mathrm{t}}{\mathrm{n}}=\frac{5}{2}=2.5 \mathrm{~min}\)
+decay constant,
+\(\lambda=\frac{\ln 2}{\mathrm{~T}_{\frac{1}{2}}}=\frac{\ln 2}{2.5}=0.4 \ln 2\)
+[END]
+
+[START]
+Question [68] [singlecorrect]
+A particle of mass \(m\) is projected upwards with velocity \(v=\frac{v_e}{2}\), where \(v_e\) is the escape velocity then at the maximum height the potential energy of the particle is : (\(R\) is radius of earth and \(M\) is mass of earth)
+[option 1]
+\(\frac{-\mathrm{GMm}}{2 \mathrm{R}}\)
+[option 2]
+\(\frac{-\mathrm{GMm}}{4 \mathrm{R}}\)
+[option 3]
+\(\frac{-3 \mathrm{GMm}}{4 \mathrm{R}}\)
+[option 4]
+\(\frac{-2 \mathrm{GMm}}{3 \mathrm{R}}\)
+[solution] answerkey - (c)
+\(\begin{aligned}
+&\text { When only conservative forces are acting, mechanical energy is conserved and at maximum height speed is zero. }\\
+& \frac{-\mathrm{GMm}}{\mathrm{R}}+\frac{1}{2} \mathrm{~m}\left(\frac{\mathrm{v}_{\mathrm{e}}}{2}\right)^2=\mathrm{U}+0 \\
+& \frac{-\mathrm{GMm}}{\mathrm{R}}+\frac{1}{2} \mathrm{~m}\left(\frac{\mathrm{GM}}{2 \mathrm{R}}\right)=\mathrm{U}\\
+& \mathrm{U}=\frac{-\mathrm{GMm}}{\mathrm{R}}+\frac{\mathrm{GMm}}{4 \mathrm{R}}=\frac{-3 \mathrm{GMm}}{4 \mathrm{R}}
+\end{aligned}\)
+[END]
+
+[START]
+Question [69] [singlecorrect]
+The variation of magnetic susceptibility \((\chi)\) with absolute temperature \(T\) for a ferromagnetic substance is represented by which graph.
+[option 1]
+<img src="images/14.png">
+[option 2]
+<img src="images/15.png">
+[option 3]
+<img src="images/16.png">
+[option 4]
+<img src="images/17.png">
+[solution] answerkey - (a)
+Ferromagnetic materials behave like paramagnetic materials above Curie temperature. Curie-Weiss law states that, \(\chi=\frac{c}{T-T_{\mathrm{C}}}\), where \(T\) is absolute temperature, \(T_{\mathrm{C}}\) is curie temperature and \(c\) is proportionality constant.
+From the equation, the relationship between \(\chi\) and \(T\) is hyperbola. So, option 1 is correct answer.
+[END]
+
+[START]
+Question [70] [singlecorrect]
+The difference between the apparent frequency of a source of sound as perceived by the observer during its approach and recession is \(2 \%\) of the frequency of the source. If the speed of sound in air is \(300 \mathrm{~ms}^{-1}\), then the velocity of the source is
+[option 1]
+\(1.5 \mathrm{~ms}^{-1}\)
+[option 2]
+\(12 \mathrm{~ms}^{-1}\)
+[option 3]
+\(6 \mathrm{~ms}^{-1}\)
+[option 4]
+\(3 \mathrm{~ms}^{-1}\)
+[solution] answerkey - (d)
+If frequency of source be \(f_s\), then
+\(\begin{aligned}
+& f_{\text {approach }}-f_{\text {recession }}=\frac{2}{100} \times f_o \\
+& \Rightarrow \quad f_s\left(\frac{v+v_s}{v}\right)-f_s\left(\frac{v-v_s}{v}\right)=\frac{f_s}{50} \\
+& \Rightarrow \quad \frac{2 v_s}{v}=\frac{1}{50} \Rightarrow \frac{2 v_s}{300}=\frac{1}{50} \\
+& \Rightarrow \quad v_s=\frac{300}{2 \times 50}=3 \mathrm{~ms}^{-1}
+\end{aligned}\)
+[END]
+
+[START]
+Question [71] [singlecorrect]
+The reaction \(X \rightarrow\) product follows first order kinetics. In 40 minutes, the concentration of \(X\) changes from 0.1 M to 0.025 M, then the rate of reaction when concentration of X is 0.01 M is
+[option 1]
+\(3.47 \times 10^{-5} \mathrm{M} / \mathrm{min}\)
+[option 2]
+\(1.73 \times 10^{-4} \mathrm{M} / \mathrm{min}\)
+[option 3]
+\(1.73 \times 10^{-5} \mathrm{M} / \mathrm{min}\)
+[option 4]
+\(3.47 \times 10^{-4} \mathrm{M} / \mathrm{min}\)
+[solution] answerkey - (d)
+\(\begin{aligned}
+& \mathrm{k}=\frac{2.303}{\mathrm{t}} \log \frac{\mathrm{C}_0}{\mathrm{C}_{\mathrm{t}}}=\frac{2.303}{40} \log \frac{0.1}{0.025} \\
+& =\frac{2.303}{40} \log 4=\frac{2.303 \times 0.6021}{40} \mathrm{~min}^{-1} \\
+& \text { Rate }=\mathrm{k}[\mathrm{~A}]=\frac{2.303 \times 0.6021}{40} \mathrm{~min}^{-1} \times 0.01 \mathrm{M} \\
+& =3.47 \times 10^{-4} \mathrm{M} / \mathrm{min}
+\end{aligned}\)
+[END]
+
+[START]
+Question [72] [singlecorrect]
+Parkinson's disease is linked to abnormalities in the levels of dopamine in the body. The structure of dopamine is
+[option 1]
+<img src="images/57.png">
+[option 2]
+<img src="images/56.png">
+[option 3]
+<img src="images/55.png">
+[option 4]
+<img src="images/54.png">
+[solution] answerkey - ()
+Dopamine is produced in several areas of the brain. If the amount of dopamine increases in the brain, the patient may be affected with Parkinson's disease. The IUPAC name of dopamine is 2-(3,4-dihydroxyphenyl) ethylamine and its structure is as follows :
+<img src="images/35.png">
+[END]
+
+[START]
+Question [73] [singlecorrect]
+For the reaction \(\mathrm{M}^{\mathrm{x}+}+\mathrm{MnO}_4^{-} \longrightarrow \mathrm{MO}_3^{-}+\mathrm{Mn}^{2+}\), if 1 mol of \(\mathrm{MnO}_4^{-}\)oxidises 1.67 mol of \(\mathrm{M}^{\mathrm{x}+}\) to \(\mathrm{MO}_3^{-}\), then the value of \(x\) in the reaction is
+[option 1]
+5
+[option 2]
+3
+[option 3]
+2
+[option 4]
+1
+[solution] answerkey - (c)
+\(\begin{aligned}
+& \mathrm{M}^{\mathrm{x}+} \rightarrow\left[\mathrm{M}_3^{+5}\right]^{-1}+(5-\mathrm{x}) \mathrm{e}^{-} \quad(\mathrm{OHR}) \\
+& {\left[\mathrm{MnO}_4^{+7}\right]^{-1}+5 \overline{\mathrm{e}} \rightarrow \mathrm{Mn}^{2+} \quad(\mathrm{RHR})}
+\end{aligned}\)
+Equivalent of \(\mathrm{MnO}_4^{-} \equiv\) Equivalents of \(\mathrm{M}^{\mathrm{X}+}\)
+1 mole \(\times 5=1.67\) mole \((5-\mathrm{x})\)
+\(\begin{aligned}
+& 5=\frac{5}{3}(5-x) \Rightarrow 3=5-x \\
+& \therefore x=2.
+\end{aligned}\)
+[END]
+
+[START]
+Question [74] [singlecorrect]
+The major product of the following reaction is
+<img src="images/53.png">
+[option 1]
+<img src="images/52.png">
+[option 2]
+<img src="images/51.png">
+[option 3]
+<img src="images/50.png">
+[option 4]
+<img src="images/49.png">
+[solution] answerkey - ()
+This reaction occurs by the following mechanism given here.
+<img src="images/34.png">
+[END]
+
+[START]
+Question [75] [singlecorrect]
+The color of an octopus's blood is:
+[option 1]
+Red
+[option 2]
+Blue
+[option 3]
+Green
+[option 4]
+Colorless
+[solution] answerkey - (b)
+The Fact:
+Just like the snail, an octopus uses Copper (in a protein called Hemocyanin) to transport oxygen instead of Iron. This copper-based chemistry turns the blood blue when itˋs oxygenated.
+[END]
+
+[START]
+Question [76] [singlecorrect]
+Question: Which of the following complex compounds will exhibit highest paramagnetic behaviour?
+(At. no. : \(\mathrm{Ti}=22, \mathrm{Cr}=24, \mathrm{Co}=27, \mathrm{Zn}=30\))
+[option 1]
+\(\left[\mathrm{Ti}\left(\mathrm{NH}_3\right)_6\right]^{3+}\)
+[option 2]
+\(\left[\mathrm{Cr}\left(\mathrm{NH}_3\right)_6\right]^{3+}\)
+[option 3]
+\(\left[\mathrm{Co}\left(\mathrm{NH}_3\right)_6\right]^{3+}\)
+[option 4]
+\(\left[\mathrm{Zn}\left(\mathrm{NH}_3\right)_6\right]^{2+}\)
+[solution] answerkey - (b)
+(A) Electronic configuration of \(\mathrm{Ti}^{3+}\) in \(\left[\mathrm{Ti}\left(\mathrm{NH}_3\right)_6\right]^{3+}\)
+<img src="images/66.png">
+(B) Electronic configuration of \(\mathrm{Cr}^{3+}\) in \(\left[\mathrm{Cr}\left(\mathrm{NH}_3\right)_6\right]^{3+}\)
+<img src="images/65.png">
+(C) Electronic configuration of \(\mathrm{Co}^{3+}\) in \(\left[\mathrm{Co}\left(\mathrm{NH}_3\right)_6\right]^{3+}\) :
+<img src="images/64.png">
+In the presence of strong field ligand \(\mathrm{NH}_3\), pairing of electrons takes place and thus, octahedral complex, \(\quad\left[\mathrm{Co}\left(\mathrm{NH}_3\right)_6\right]^{3+}\) is diamagnetic.
+\(\begin{aligned}
+& {\left[\mathrm{Co}\left(\mathrm{NH}_3\right)_6\right]^{3+}} \\
+& {\left[\begin{array}{l}
+\text { inner orbital or } \\
+\text { low spin complex }
+\end{array}\right]\left(6 \mathrm{NH}_3 \text { molecules }\right)}
+\end{aligned}\)
+<img src="images/63.png">
+(D) Electronic configuration of \(\mathrm{Zn}^{2+}\) in \(\left[\mathrm{Zn}\left(\mathrm{NH}_3\right)_6\right]^{2+}\) :
+<img src="images/62.png">
+\(\therefore\left[\mathrm{Zn}\left(\mathrm{NH}_3\right)_6\right]^{2+}\) is an outer orbital complex and is diamagnetic.
+[END]
+
+[START]
+Question [77] [singlecorrect]
+The order of acidic strength of following acids is
+<img src="images/61.png">
+[option 1]
+(iii) > (ii) > (i)
+[option 2]
+(ii) > (iii) > (i)
+[option 3]
+(iii) > (i) > (ii)
+[option 4]
+(ii) > (i) > (iii) 
+[solution] answerkey - ()
+<img src="images/60.png">
+Aromatic carboxylic acids are stronger to aliphatic carboxylic acids.
+Acidic strength order: (iii) \(>\) (ii) \(>\) (i) [Option-(a)]
+* If (i) is 4-ethylbenzoic acid, answer will be option-(c), but it is not given in (i).
+[END]
+
+[START]
+Question [78] [singlecorrect]
+Which situation is not characteristic of the collision theory model of the reaction \(\mathrm{A}+\mathrm{BC} \rightarrow \mathrm{AB}+\mathrm{C}\) ?
+[option 1]
+The electron density around \(\mathrm{A}, \mathrm{B}\), and C must change
+[option 2]
+The orientation of the two species must be correct
+[option 3]
+As A approaches BC, a strong attraction between any filled shells of electrons will develop between the two species
+[option 4]
+The kinetic energy of the molecules may be the only source of energy for attaining the activation energy. The collisions of A and BC that result in a reaction are a very small fraction of the total number of collisions
+[solution] answerkey - (c)
+As A approaches BC, a strong repulsion between any filled shells of electrons will develop between the two species. Because the like charges repel and as the shells are filled, charge density will be high and more repelusion.
+[END]
+
+[START]
+Question [79] [singlecorrect]
+Which among the following is classified as a condensation polymer?
+[option 1]
+Dacron
+[option 2]
+Neoprene
+[option 3]
+Teflon
+[option 4]
+Acrylonitrile
+[solution] answerkey - (a)
+Dacron is made by the removal of \(\mathrm{CH}_3 \mathrm{OH}\) from the constittuents (phthalic acid) and ethylene diol.
+<img src="images/59.png">
+[END]
+
+[START]
+Question [80] [singlecorrect]
+The IUPAC name of the compound is:
+<img src="images/48.png">
+[option 1]
+5-Chloro oct-2-ene
+[option 2]
+7-Chloro bicyclo [2, 2, 2] oct-2-ene
+[option 3]
+5-Chloro bicyclo [2, 2, 2] oct-2-ene
+[option 4]
+None of these
+[solution] answerkey - ()
+<img src="images/33.png">
+It is a bicyclo compound in which the two rings are joined with two or more atoms.
+Numbering starts from the bridgehead carbon atom by which the primary suffix gets the least numbering because \(\Rightarrow-\mathrm{Cl}\) is in the priority order.
+Word root of the bicyclo compound contains bridgehead + all bridging atoms in the given compound.
+Numbering begins with one bridgehead and follows the longest path towards the second bridge head.
+If both ring are of an equal number of carbon, number two is given to the more substituted ring or functional group containing ring.
+Pattern for the bicylo compound:
+Secondary prefix + Bicyclo \(+\) [Bridging atoms in joined rings in the decreasing order] \(+\) Word root + Primary suffix + Secondary suffix
+Compound contains a double bond at the position -1.i.e. primary suffix 'ene' will be used.
+In the given compound, chain is of eight carbon, so the word root is oct.
+Chloro is the secondary prefix of the system present at the position 5.
+Bridging atoms in the compounds are at the position \(2,3,5,6,7,8\). So, the name of the compound is 5-chloro bicyclo [2.2.2] oct-2-ene.
+[END]
+
+[START]
+Question [81] [singlecorrect]
+\(\mathrm{CuSO}_4\) reacts with excess KCN to form
+[option 1]
+\(\mathrm{Cu}(\mathrm{CN})_2\)
+[option 2]
+\(\mathrm{Cu}(\mathrm{NCN})_2\)
+[option 3]
+\(\mathrm{K}_2\left[\mathrm{Cu}(\mathrm{CN})_4\right]\)
+[option 4]
+\(\mathrm{K}_3\left[\mathrm{Cu}(\mathrm{CN})_4\right]\)
+[solution] answerkey - (d)
+\(\begin{aligned}
+& \mathrm{CuSO}_4+2 \mathrm{KCN} \rightarrow \mathrm{Cu}(\mathrm{CN})_2+\mathrm{K}_2 \mathrm{SO}_4 \\
+& 2 \mathrm{Cu}(\mathrm{CN})_2 \rightarrow \mathrm{Cu}_2(\mathrm{CN})_2+(\mathrm{CN})_2 \\
+& \mathrm{Cu}_2(\mathrm{CN})_2+\mathrm{KCN}(\text { excess }) \rightarrow \mathrm{K}_3\left[\mathrm{Cu}(\mathrm{CN})_4\right]
+\end{aligned}\)
+[END]
+
+[START]
+Question [82] [singlecorrect]
+The correct statement regarding defects in solids is-
+[option 1]
+Frenkel defect is favoured by a very small difference in the size of cation and anion.
+[option 2]
+Frenkel defect is not a dislocation defect.
+[option 3]
+Trapping of \(\mathrm{e}^{-}\) in lattice leads to the formation of F-center.
+[option 4]
+Schottky defects have no effect on the physical properties of solid.
+[solution] answerkey - (c)
+The correct statement regarding defects in solids is - Trapping of \(\mathrm{e}^{-}\) in lattice leads to the formation of F-center.
+[END]
+
+[START]
+Question [83] [singlecorrect]
+A salt on treatment with dil. HCl gives a pungent smelling gas and a yellow precipitate. The salt gives green flame when tested. The salt solution gives a yellow precipitate with potassium chromate. The salt is
+[option 1]
+\(\mathrm{NiSO}_4\)
+[option 2]
+\(\mathrm{BaS}_2 \mathrm{O}_3\)
+[option 3]
+\(\mathrm{PbS}_2 \mathrm{O}_3\)
+[option 4]
+\(\mathrm{CuSO}_4\)
+[solution] answerkey - (b)
+\(\mathrm{Ba}^{+2}+2 \mathrm{CH}_3 \mathrm{COO}^{-} \rightarrow\left(\mathrm{CH}_3 \mathrm{COO}\right)_2 \mathrm{Ba}\)
+\(\mathrm{BaS}_2 \mathrm{O}_3\) gives \(\mathrm{SO}_2\) gas with dil. HCl and also yellow ppt. of Barium chromate.
+\(\left(\mathrm{CH}_3 \mathrm{COO}\right)_2 \mathrm{Ba}+\mathrm{K}_2 \mathrm{CrO}_4 \rightarrow 2 \mathrm{CH}_3 \mathrm{COOK}+\underset{\text{(yellow ppt.)}}{\mathrm{BaCrO}_4 \downarrow}\)
+[END]
+
+[START]
+Question [84] [singlecorrect]
+If the bond energies of \(\mathrm{H}-\mathrm{H}, \mathrm{Br}-\mathrm{Br}\), and \(\mathrm{H}-\mathrm{Br}\) are 433,192 and \(364 \mathrm{~kJ} \mathrm{~mol}^{-1}\) respectively, the \(\Delta \mathrm{H}^{\circ}\) for the reaction \(\mathrm{H}_2(\mathrm{~g})+\mathrm{Br}_2(\mathrm{~g}) \rightarrow 2 \mathrm{HBr}(\mathrm{g})\) is
+[option 1]
+-261 kJ
+[option 2]
++103 kJ
+[option 3]
++261 kJ
+[option 4]
+-103 kJ
+[solution] answerkey - (d)
+\(\mathrm{H}_2(\mathrm{~g})+\mathrm{Br}_2(\mathrm{~g}) \rightarrow 2 \mathrm{HBr}(\mathrm{~g})\)
+Enthalpy change for this reaction will equal to the difference in the energy consumed for breaking bonds of reactants and energy released when bonds of products are made
+Enthalpy = Sum of bond energies broken - sum of bond energies formed
+\(\Delta \mathrm{H}^{\circ}=(\mathrm{B} \mathrm{E})_{\text {reactant }}-(\mathrm{B} \mathrm{E})_{\text {product }}\)
+\(=(433+192)-(2 \times 364)\)
+\(=625-728=-103 \mathrm{~kJ}\)
+[END]
+
+[START]
+Question [85] [singlecorrect]
+In the reaction. the product P is
+<img src="images/47.png">
+[option 1]
+<img src="images/46.png">
+[option 2]
+<img src="images/45.png">
+[option 3]
+<img src="images/44.png">
+[option 4]
+<img src="images/43.png">
+[solution] answerkey - ()
+<img src="images/32.png">
+It is birch reduction.
+[END]
+
+[START]
+Question [86] [singlecorrect]
+Terpinen-4-ol is an active ingredient in tea tree oil has the following structure
+<img src="images/42.png">
+The correct observations for terpinen-4-ol is/are
+I. It rotates the plane of plane polarized light.
+II. It reacts with Baeyer's reagent to form form a triol
+III. On reaction with NaBr and \(\mathrm{H}_2 \mathrm{SO}_4\), it gives a di bromo compound
+IV. On ozonolysis it gives a compound with molecular formula \(\mathrm{C}_{10} \mathrm{H}_{18} \mathrm{O}_3\)
+[option 1]
+I, II, III and IV
+[option 2]
+I, III and IV
+[option 3]
+II and III
+[option 4]
+III and IV
+[solution] answerkey - (a)
+(I) Terpinen-4-ol is an optically active molecule because it is chiral molecule
+<img src="images/31.png">
+[END]
+
+[START]
+Question [87] [singlecorrect]
+When a bio-chemical reaction is carried out in laboratory, outside the human body in absence of enzyme, then rate of reaction obtained is \(10^{-6}\) times, the activation energy of reaction in the presence of enzyme is
+[option 1]
+-6 RT
+[option 2]
++6 RT
+[option 3]
+-6 (2.303) RT
+[option 4]
++6 (2.303) RT
+[solution] answerkey - (c)
+We know that,
+\(\text { Rate of reaction(K) }=\mathrm{Ae}^{-\mathrm{E} / \mathrm{RT}}\)
+And, \(10^6 \cdot \mathrm{~K}=\mathrm{Ae}^{-\mathrm{E}_{\mathrm{c}} / \mathrm{RT}}\)
+By dividing equation (ii) by (i)
+\(\begin{aligned}
+& \frac{10^6 \cdot \mathrm{~K}}{\mathrm{~K}}=\frac{\mathrm{Ae}^{-\mathrm{E}_{\mathrm{c}} / \mathrm{RT}}}{\mathrm{Ae}^{-\mathrm{E} / \mathrm{RT}}} \\
+& 10^6=\mathrm{e}^{\left(\mathrm{E}-\mathrm{E}_{\mathrm{c}}\right) / \mathrm{RT}}
+\end{aligned}\)
+6. \(\ln 10=(\mathrm{E}-\mathrm{Ec}) / \mathrm{RT}\)
+\(\frac{\mathrm{E}-\mathrm{E}_{\mathrm{c}}}{\mathrm{RT}}=2.303 \times 6\)
+\(\mathrm{E}-\mathrm{E}_{\mathrm{c}}=6 \times 2.303 \mathrm{RT}\)
+or \(\Delta \mathrm{E}_{\mathrm{a}}=\mathrm{E}_{\mathrm{c}}-\mathrm{E}=-6 \times 2.303 R \mathrm{~T}\)
+[END]
+
+[START]
+Question [88] [singlecorrect]
+Which one of the following statement is not true?
+[option 1]
+pH of drinking water should be between 5.5-9.5
+[option 2]
+Concentration of DO below 6 ppm is good for the growth of fish
+[option 3]
+Clean water would have a BOD value of less than 5 ppm
+[option 4]
+Oxides of sulphur, nitrogen and carbon, are the most wider spread air pollutant
+[solution] answerkey - (b)
+Fish dies in water bodies polluted by sewage due to decreases in dissolved oxygen (D.O.).
+[END]
+
+[START]
+Question [89] [singlecorrect]
+The alloy best suited for making meter scales is:
+[option 1]
+Stainless steel
+[option 2]
+Invar
+[option 3]
+Alnico
+[option 4]
+Tungsten steel
+[solution] answerkey - (b)
+Invar, also known generically as FeNi 36, is a nickel-iron alloy notable for its uniquely low coefficient of thermal expansion.
+The name Invar comes from the word invariable, referring to its relative lack of expansion or contraction with temperature changes.
+It is the best suited for making measuring tapes and scales.
+[END]
+
+[START]
+Question [90] [singlecorrect]
+RNA and DNA are chiral molecules, their chirality is due to
+[option 1]
+Chiral bases
+[option 2]
+Chiral phospbate ester units
+[option 3]
+D-sugar component
+[option 4]
+L-sugar component
+[solution] answerkey - (c)
+The constituents of nucleic acids are nitrogenous bases, sugar and phosphoric acid. The sugar present in DNA is D(-)-2-deoxyribose and the sugar present in RNA is D(-)-ribose. Due to these D(-)-sugar components, DNA and RNA molecules are chiral molecules.
+<img src="images/58.png">
+[END]
+
+[START]
+Question [91] [singlecorrect]
+For an ideal gas, consider only \(\mathrm{P}-\mathrm{V}\) work in going from an initial state X to the final state Z. The final state Z can be reached by either of the two paths shown in the figure. Which of the following set choice is correct? (take \(\Delta \mathrm{S}\) as change in entropy and W as work done)
+<img src="images/41.png">
+\(\begin{aligned}
+& (1) \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} M A R \\
+& (2) \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} \\
+& \text { (3) } \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}+\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}} \\
+& \text { (4) } \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}}
+\end{aligned}\)
+[option 1]
+1,2
+[option 2]
+1,3
+[option 3]
+2,3
+[option 4]
+\(1,2,3\)
+[solution] answerkey - (b)
+Since entropy is a state function
+\(\Delta \mathrm{S}_{\mathrm{X} \rightarrow \mathrm{Z}}=\Delta \mathrm{S}_{\mathrm{X} \rightarrow \mathrm{Y}}+\Delta \mathrm{S}_{\mathrm{Y} \rightarrow \mathrm{Z}}\)
+Now \(\mathrm{W}_{\mathrm{Y} \rightarrow \mathrm{Z}}=0\) (for isochoric)
+\(\mathrm{W}_{\mathrm{X} \rightarrow \mathrm{Y} \rightarrow \mathrm{Z}}=\mathrm{W}_{\mathrm{X} \rightarrow \mathrm{Y}}\)
+[END]
+
+[START]
+Question [92] [singlecorrect]
+The major product of the following reaction is:
+<img src="images/40.png">
+[option 1]
+<img src="images/39.png">
+[option 2]
+<img src="images/38.png">
+[option 3]
+<img src="images/37.png">
+[option 4]
+<img src="images/36.png">
+[solution] answerkey - ()
+Nitriles are selectively reduced by DIBAL-H to imines followed by hydrolysis to aldehydes. Similarly, esters are also reduced to aldehyde with DIBAL-H
+<img src="images/30.png">
+[END]
+
+[START]
+Question [93] [singlecorrect]
+Match the molecules given from (List I) with the shape obtained through VSEPR theory (List II).
+\(\begin{array}{|l|l|l|l|}
+\hline & \text{List (I) Molecules} & & \text{List (II) Shapes} \\
+\hline \text{(A)} & \mathrm{PCl}_5 & \text{(i) }& \text{V - Shaped} \\
+\hline \text{(B)} & \mathrm{OF}_2 & \text{(ii)} & \text{Triangular planar} \\
+\hline \text{(C)} & \mathrm{BCl}_3 & \text{(iii)} & \text{Trigonal bipyramidal} \\
+\hline \text{(D)} & \mathrm{NH}_3 & \text{(iv)} & \text{Trigonal pyramidal} \\
+\hline & & \text{(v)} & \text{Tetrahedral} \\
+\hline
+\end{array}\)
+[option 1]
+\(\mathrm{A}-\) i, \(\mathrm{B}-\) v, \(\mathrm{C}-\) iv, \(\mathrm{D}-\) iii
+[option 2]
+A - ii, B - iii, C - i, D - ii
+[option 3]
+A - iv, B - iii, C - ii, D - v
+[option 4]
+A - iii, B - i, C - ii, D - iv
+[solution] answerkey - (d)
+\(\begin{array}{|l|l|l|l|}
+\hline & \text{Molecules} & \text{Hybridisation} & \text{Shape} \\
+\hline \text{(A)} & \mathrm{PCl}_5 & \mathrm{sp}^3 \mathrm{~d} & \text{Trigonal bipyramidal} \\
+\hline \text{(B)} & \mathrm{OF}_2 & \mathrm{sp}^3 &\text{ V-shape} \\
+\hline \text{(C)} & \mathrm{BCl}_3 & \mathrm{sp}^2 & \text{Trigonal planer} \\
+\hline \text{(D)} & \mathrm{NH}_3 & \mathrm{sp}^3 & \text{Trigonal pyramidal} \\
+\hline
+\end{array}\)
+[END]
+
+[START]
+Question [94] [singlecorrect]
+Which of the following is correctly matched with the given property?
+[option 1]
+\(\mathrm{MgSO}_4<\mathrm{CaSO}_4<\mathrm{SrSO}_4<\mathrm{BaSO}_4\) (Solubility in water)
+[option 2]
+\(\mathrm{BeCO}_3>\mathrm{MgCO}_3>\mathrm{CaCO}_3>\mathrm{SrCO}_3>\mathrm{BaCO}_3\) (Thermal Stability)
+[option 3]
+\(\mathrm{NaOCl}>\mathrm{NaOBr}>\mathrm{NaOI}\) (Oxidising nature)
+[option 4]
+\(\mathrm{F}_2>\mathrm{Cl}_2>\mathrm{Br}_2>\mathrm{I}_2\) (Bond energy)
+[solution] answerkey - (c)
+Solubility order: \(\mathrm{MgSO}_4>\mathrm{CaSO}_4>\mathrm{SrSO}_4>\mathrm{BaSO}_4\)
+Thermal stability: \(\mathrm{BaCO}_3>\mathrm{SrCO}_3>\mathrm{CaCO}_3>\mathrm{MgCO}_3>\mathrm{BeCO}_3\)
+Correct order is \(\mathrm{NaOCl}>\mathrm{NaOBr}>\mathrm{NaOI}=\) Oxidising nature
+EN of Helogen ↑ the tendency to gain of electron ↑ Oxidising nature ↑
+Bond energy \(\mathrm{Cl}_2>\mathrm{Br}_2>\mathrm{F}_2>\mathrm{I}_2\)
+[END]
+
+[START]
+Question [95] [singlecorrect]
+Which of the following pair of solutions is isotonic?
+[option 1]
+\(0.01 \mathrm{MBaCl}_2\) and 0.015 MNaCl
+[option 2]
+\(0.001 \mathrm{MAl}_2\left(\mathrm{SO}_4\right)_3\) and \(0.001 \mathrm{MBaCl}_2\)
+[option 3]
+\(0.001 \mathrm{MCaCl}_2\) and \(0.001 \mathrm{MAl}_2\left(\mathrm{SO}_4\right)_3\)
+[option 4]
+\(0.01 \mathrm{MBaCl}_2\) and \(0.001 \mathrm{MCaCl}_2\)
+[solution] answerkey - (a)
+To solutions are isotonic, if their osmotic pressure are same.
+Here, \(0.01 \mathrm{MBaCl}_2\) and 0.015 MNaCl will have same value of osmotic pressure.
+We know, \(\pi=C R T\)
+Here, \(R\) and \(T\) are constant and their value is same for both the solutions. \(\pi=C_{\text {effective }} R T\)
+If \(C_{\text {effective }}\) of two solutions are equal then their osmotic pressures will also be equal.
+\(\mathbf{B a C l}_{\mathbf{2}}\)
+NaCl
+(a) \(C_{\text {effective }}=0.01 \times 3=0.03\) and \(0.015 \times 2=0.03\)
+\(\mathbf{A l}_{\mathbf{2}}\left(\mathbf{S O}_{\mathbf{4}}\right)_{\mathbf{3}}\)
+\(\mathbf{B a C l}_{\mathbf{2}}\)
+(b) \(C_{\text {effective }}=0.001 \times 5=0.005\) and \(0.01 \times 3=0.03\)
+\(\mathbf{C a C l}_{\mathbf{2}}\)
+\(\mathbf{A l}_{\mathbf{2}}\left(\mathbf{S O}_{\mathbf{4}}\right)_{\mathbf{3}}\)
+(c) \(C_{\text {effective }}=0.001 \times 3=0.003\) and
+\(0.001 \times 5=0.005\)
+\(\mathbf{B a C l}_{\mathbf{2}}\)
+\(\mathbf{C a C l}_{\mathbf{2}}\)
+(d) \(C_{\text {effective }}=0.01 \times 3=0.03\) and \(0.001 \times 3=0.003\)
+So, option (a) has equal value of \(C_{\text {effective }}\) and hence, this pair will be isotonic.
+[END]
+
+[START]
+Question [96] [singlecorrect]
+Diborane reacts with ammonia to form \(X\), which on heating gives \(\mathrm{H}_2\) and borazine. \(X\) is
+[option 1]
+\(\left[\mathrm{BH}_2\left(\mathrm{NH}_3\right)_2\right]^{+}\left[\mathrm{BH}_4\right]\)
+[option 2]
+\(\mathrm{B}_3 \mathrm{~N}_3 \mathrm{H}_6\)
+[option 3]
+\(\mathrm{BH}_3 \cdot \mathrm{NH}_3\)
+[option 4]
+\(\left.\mathrm{BH}\left(\mathrm{NH}_3\right)_3\right]^{+}\left[\mathrm{BH}_4\right]\)
+[solution] answerkey - (a)
+\(\begin{aligned}
+& \mathrm{B}_2 \mathrm{H}_6+2 \mathrm{NH}_3 \longrightarrow\left[\mathrm{BH}_2\left(\mathrm{NH}_3\right)_2\right]^{+}\left[\mathrm{BH}_4\right]^{-} \\
+& 3\left[\mathrm{BH}_2\left(\mathrm{NH}_3\right)_2\right]^{+}\left[\mathrm{BH}_4\right]^{-} \xrightarrow{\Delta} 2 \mathrm{~B}_3 \mathrm{~N}_3 \mathrm{H}_6+12 \mathrm{H}_2
+\end{aligned}\)
+[END]
+
+[START]
+Question [97] [singlecorrect]
+The Hinsberg test of a \(\mathrm{C}_5 \mathrm{H}_{14} \mathrm{~N}_2\) compound produces a solid that is insoluble in \(10 \%\) aq. NaOH. This solid derivative dissolves in 10\% aq. Sulfuric acid. Which of the following would best fit these facts?
+[option 1]
+\(\mathrm{NH}_2 \mathrm{CH}_2 \mathrm{CH}_2 \mathrm{CH}_2 \mathrm{~N}\left(\mathrm{CH}_3\right)_2\)
+[option 2]
+\(\left(\mathrm{CH}_3\right)_2 \mathrm{NCH}_2 \mathrm{CH}_2 \mathrm{NHCH}_3\)
+[option 3]
+\(\mathrm{NH}_2 \mathrm{CH}_2 \mathrm{C}\left(\mathrm{CH}_3\right)_2 \mathrm{CH}_2 \mathrm{NH}_2\)
+[option 4]
+\(\left(\mathrm{CH}_3\right)_2 \mathrm{NCH}_2 \mathrm{~N}\left(\mathrm{CH}_3\right)_2\)
+[solution] answerkey - (b)
+\(\left(\mathrm{CH}_3\right)_2 \mathrm{NCH}_2 \mathrm{CH}_2 \mathrm{NHCH}_3\) is a \(\mathrm{C}_5 \mathrm{H}_{14} \mathrm{~N}_2\) compound which has a secondary amino group. It produces a solid that is insoluble in \(10 \%\) aq. NaOH. This solid derivative dissolves in \(10 \%\) aq. Sulfuric acid.
+[END]
+
+[START]
+Question [98] [singlecorrect]
+\(\mathrm{CH}_3 \mathrm{NH}_2\left(0.12\right.\) mole, \(\left.\mathrm{pK}_{\mathrm{b}}=3.3\right)\) is added to 0.08 moles of HCl and the solution is diluted to one litre, resulting pH of solution is:
+[option 1]
+10.7
+[option 2]
+3.6
+[option 3]
+10.4
+[option 4]
+11.3
+[solution] answerkey - (c)
+\(\begin{array}{lccc} 
+& \mathrm{CH}_3 \mathrm{NH}_2 & + & \mathrm{HCl} & \rightarrow & \mathrm{CH}_3 \stackrel{\oplus\quad}{\mathrm{NH}_3} \stackrel{\ominus}{\mathrm{Cl}} \\
+\text { at } \mathrm{t}=0 & 0.12 & & 0.08 & & - \\
+\text { at } \mathrm{t}=\mathrm{t} & 0.04 & & - & & 0.08
+\end{array}\)
+\(\begin{aligned} & \mathrm{pOH}=\mathrm{pK}_{\mathrm{b}}+\log \frac{\left[\mathrm{CH}_3 \mathrm{NH}_3^{+}\right]}{\left[\left(\mathrm{CH}_3 \mathrm{NH}_2\right)\right]} \\ & =3.3+\log \frac{0.08}{0.04}=3.6 \\ & \therefore \mathrm{pH}=10.4\end{aligned}\)
+[END]
+
+[START]
+Question [99] [singlecorrect]
+Which of the following statements are incorrect about phenol formaldehyde resin?
+[option 1]
+Novolac or resol is a linear polymer and is used in the manufacture of adhesive
+[option 2]
+Bakelite is a cross linked polymer and is used in making switches and plugs
+[option 3]
+Novolac is prepared when (P/F) (phenol/formaldehyde) ratio if greater than 1, whereas bakelite is prepared when (P/F) ratio is less than 1
+[option 4]
+Novolac is prepared when \(\mathrm{P} / \mathrm{F}<1\), and bakelite is prepared when \(\mathrm{P} / \mathrm{F}>1\)
+[solution] answerkey - (d)
+Novolac is prepared when \(\mathrm{P} / \mathrm{F}<1\), and bakelite is prepared when \(\mathrm{P} / \mathrm{F}>1\).
+[END]
+
+[START]
+Question [100] [singlecorrect]
+Two different electrolytic cells filled with molten \(\mathrm{Cu}\left(\mathrm{NO}_3\right)_2\) and molten \(\mathrm{Al}\left(\mathrm{NO}_3\right)_3\) respectively are connected in series. When electricity is passed 2.7 g Al is deposited on electrode. Calculate the weight of Cu deposited on cathode.
+\(\left[\mathrm{Cu}=63.5 ; \mathrm{Al}=27.0 \mathrm{~g} \mathrm{~mol}^{-1}\right]\)
+[option 1]
+190.5 g
+[option 2]
+9.525 g
+[option 3]
+63.5 g
+[option 4]
+31.75 g
+[solution] answerkey - (b)
+\(\frac{\text { wt. of } \mathrm{Al} \text { deposited }}{\text { wt. of } \mathrm{Cu} \text { deposited }}=\frac{\text { eq. wt. of } \mathrm{Al}}{\text { eq. wt. of } \mathrm{Cu}}\)
+\(\frac{2.7}{\text { wt.of } \mathrm{Cu}}=\frac{27 / 3}{63.5 / 2}\)
+wt. of \(\mathrm{Cu}=9.525 \mathrm{~g}\)
+[END]
+
+[START]
+Question [101] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [102] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [103] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [104] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [105] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [106] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [107] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [108] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [109] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [110] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [111] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [112] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [113] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [114] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [115] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [116] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [117] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [118] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [119] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [120] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [121] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [122] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [123] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [124] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [125] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [126] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [127] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [128] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [129] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [130] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [131] [singlecorrect]
+\(\operatorname{Limit}_{n \rightarrow \infty} \frac{-3 n+(-1)^n}{4 n-(-1)^n}\) is
+[option 1]
+\(-\frac{3}{4}\)
+[option 2]
+\(-\frac{3}{4}\) if \(n\) is even; \(\frac{3}{4}\) if \(n\) is odd
+[option 3]
+not exist if \(n\) is even ; \(-\frac{3}{4}\) if \(n\) is odd
+[option 4]
++1 if \(n\) is even ; does not exist if \(n\) is odd
+[solution] answerkey - (a)
+We are given:
+\(\lim _{n \rightarrow \infty} \frac{-3 n+(-1)^n}{4 n-(-1)^n}\)
+Step 1: Understand the behavior of \((-1)^n\)
+- If \(n\) is even, \((-1)^n=+1\)
+- If \(n\) is odd, \((-1)^n=-1\)
+So, let's compute the limit separately for even and odd values of \(n\) :
+Case 1: \(n\) is even
+Then \((-1)^n=1\), so the expression becomes:
+\(\frac{-3 n+1}{4 n-1}\)
+Divide numerator and denominator by \(n\) :
+\(\frac{-3+\frac{1}{n}}{4-\frac{1}{n}} \rightarrow \frac{-3}{4} \text { as } n \rightarrow \infty\)
+Case 2: \(n\) is odd
+Then \((-1)^n=-1\), so the expression becomes:
+\(\frac{-3 n-1}{4 n+1}\)
+Again, divide numerator and denominator by \(n\) :
+\(\frac{-3-\frac{1}{n}}{4+\frac{1}{n}} \rightarrow \frac{-3}{4} \text { as } n \rightarrow \infty\)
+Conclusion:
+In both even and odd cases, the limit is:
+\(-\frac{3}{4}\)
+[END]
+
+[START]
+Question [132] [singlecorrect]
+If \(e_1\) and \(e_2\) are the eccentricities of the ellipse \(\frac{x^2}{18}+\frac{y^2}{4}=1\) and the hyperbola \(\frac{x^2}{9}-\frac{y^2}{4}=1\) respectively and \(\left(e_1, e_2\right)\) is a point on the ellipse \(15 x^2+3 y^2=k\), then the value of \(k\) is equal to
+[option 1]
+16
+[option 2]
+17
+[option 3]
+15
+[option 4]
+14
+[solution] answerkey - (a)
+\(\begin{aligned}
+& e_1=\sqrt{1-\frac{4}{18}}=\sqrt{\frac{7}{9}}=\frac{\sqrt{7}}{3} \\
+& e_1=\sqrt{1+\frac{4}{9}}=\sqrt{\frac{13}{9}}=\frac{\sqrt{13}}{3}
+\end{aligned}\)
+Also,
+\(\begin{aligned}
+& 15 e_1^2+3 e_2^2=k \Rightarrow k=15\left(\frac{7}{9}\right)+3\left(\frac{13}{9}\right) \\
+& \therefore k=16
+\end{aligned}\)
+[END]
+
+[START]
+Question [133] [singlecorrect]
+Let \(\vec{a}=\hat{i}-2 \hat{j}+\hat{k}\) and \(\vec{b}=\hat{i}-\hat{j}+\hat{k}\), be two vectors. If \(\vec{c}\), is a vector such that \(\vec{b} \times \vec{c}=\vec{b} \times \vec{a}\) and \(\vec{c} \cdot \vec{a}=0\), then \(\vec{c} \cdot \vec{b}\), is equal to.
+[option 1]
+\(-\frac{3}{2}\)
+[option 2]
+\(\frac{1}{2}\)
+[option 3]
+\(-\frac{1}{2}\)
+[option 4]
+-1
+[solution] answerkey - (c)
+\(\begin{aligned}
+& \vec{a} \times(\vec{b} \times \vec{c})=\vec{a} \times(\vec{b} \times \vec{a}) \\
+& \Rightarrow-(\vec{a} \cdot \vec{b}) \vec{c}=(\vec{a} \cdot \vec{a}) \vec{b}-(\vec{a} \cdot \vec{b}) \vec{a}
+\end{aligned}\)
+Using given information \(\vec{a}=\hat{i}-2 \hat{j}+\hat{k}\) and \(\vec{b}=\hat{i}-\hat{j}+\hat{k}\), we can write \(\vec{a} \cdot \vec{b}=4, \vec{a} \cdot \vec{a}=6\)
+\(\begin{aligned}
+& \Rightarrow-4 \vec{c}=6(\hat{i}-\hat{j}+\hat{k})-4(\hat{i}-2 \hat{j}+\hat{k}) \\
+& \Rightarrow-4 \vec{c}=2 \hat{i}+2 \hat{j}+2 \hat{k} \\
+& \Rightarrow \vec{c}=-\frac{1}{2}(\hat{i}+\hat{j}+\hat{k}) \\
+& \Rightarrow \vec{b} \cdot \vec{c}=-\frac{1}{2}
+\end{aligned}\)
+[END]
+
+[START]
+Question [134] [singlecorrect]
+Two identical thin plano-convex glass lenses (refractive index 1.5) each having radius of curvature of 20 cm are placed with their convex surfaces in contact at the centre. The intervening space is filled with the oil of refractive index 1.7. The focal length of the combination is:
+[option 1]
+-20 cm
+[option 2]
+-25 cm
+[option 3]
+-50 cm
+[option 4]
+50 cm
+[solution] answerkey - (c)
+Consider the situation shown in figure.
+As \(\frac{1}{f}=(1.5-1)\left(\frac{1}{R}-\frac{1}{\infty}\right)\)
+<img src="images/18.png">
+\(\Rightarrow \frac{1}{f}=\frac{0.5}{R}\)
+\(\Rightarrow \frac{1}{f_{\text {concave }}}=(1.7-1)\left(-\frac{2}{R}\right)\)
+\(\Rightarrow \frac{1}{f_{\text {concave }}}=\frac{0.7 \times 2}{R}=-\frac{1.4}{R}\)
+\(\therefore \frac{1}{f_{e q}}=\frac{0.5}{R}-\frac{1.4}{R}+\frac{0.5}{R}\)
+Also, \(=\frac{-0.4}{R}=\frac{-0.4}{20}\)
+\(\Rightarrow f_{e q}=-50 \mathrm{~cm}\)
+[END]
+
+[START]
+Question [135] [singlecorrect]
+A sphere of mass \(m\) moves with a velocity \(2 v\) and collides inelastically with another identical sphere of mass. After collision the first mass moves with velocity \(v\) in a direction perpendicular to the initial direction of motion. Find the speed of the second sphere after collision.
+[option 1]
+\(v\)
+[option 2]
+\(v \sqrt{5}\)
+[option 3]
+\(\frac{2}{\sqrt{3}} \mathrm{v}\)
+[option 4]
+\(\frac{v}{\sqrt{3}}\)
+[solution] answerkey - (b)
+Initially first mass moves along \(x\) direction, after collision first mass moves along \(y\) direction.
+Let the velocity of second mass be \(\vec{v}^{\prime}\)
+\(\Rightarrow \vec{P}_i=\vec{P}_f\)
+\(\Rightarrow m(2 v) \hat{\mathrm{i}}=m v \hat{\mathrm{j}}+m \vec{v}^{\prime}\)
+\(\Rightarrow \vec{v}^{\prime}=2 \hat{v}-v \hat{\mathrm{i}}\)
+\(\Rightarrow v^{\prime}=\sqrt{(2 v)^2+(v)^2}\)
+\(\Rightarrow v^{\prime}=v \sqrt{5}\)
+[END]
+
+[START]
+Question [136] [singlecorrect]
+A current \(I=10 \sin (100 \pi t) \mathrm{A}\) is passed in first coil, which induces a maximum EMF of \(5 \pi \mathrm{~V}\) in second coil. The mutual inductance between the coils is
+[option 1]
+5 mH
+[option 2]
+10 mH
+[option 3]
+15 mH
+[option 4]
+20 mH
+[solution] answerkey - (a)
+Let current is \(I=I_0 \sin \omega t\),
+Where \(I_0=10, \omega=100 \pi\)
+Then induced e.m.f. is given by
+\(\begin{aligned}
+& \omega=-\frac{M d I}{d t}=-\frac{M d}{d t}\left(I_0\right) \\
+& \omega=-M I_0 \omega \cos \omega t
+\end{aligned}\)
+∴ Maximum e.m.f. is
+\(\begin{aligned}
+& \omega_{-} \max =M I_0 \omega \\
+& 5 \pi=M \times 10 \times 100 \pi \\
+& M=5 \mathrm{mH}
+\end{aligned}\)
+[END]
+
+[START]
+Question [137] [singlecorrect]
+Which one of the following pairs is correctly matched?
+[option 1]
+Sucrose : reducing sugar
+[option 2]
+Glucose : mutarotation
+[option 3]
+Fructose : aldose sugar
+[option 4]
+Sucrose : monosaccharide
+[solution] answerkey - (b)
+Here only correct matching is in option B as
+Glucose shows mutarotation as follows
+\(\beta-\mathrm{D}(+)\) glucose ⇌ open chain from ⇌ \(\alpha-\mathrm{D}(+)\) glucose.
+Sucrose is a disaccharide and non-reducing. Fructose is a ketose sugar
+[END]
+
+[START]
+Question [138] [singlecorrect]
+Statement (I) : Aqueous solution of ammonium carbonate is basic.
+Statement (II) : Acidic/basic nature of salt solution of a salt of weak acid and weak base depends on \(\mathrm{K}_{\mathrm{a}}\) and \(\mathrm{K}_{\mathrm{b}}\) value of acid and the base forming it.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+[option 1]
+Both Statement I and Statement II are correct
+[option 2]
+Statement I is correct but Statement II is incorrect
+[option 3]
+Both Statement I and Statement II are incorrect
+[option 4]
+Statement I is incorrect but Statement II is correct
+[solution] answerkey - (a)
+Aqueous solution of \(\left(\mathrm{NH}_4\right)_2 \mathrm{CO}_3\) is Basic.
+pH of salt of weak acid and weak base depends on \(\mathrm{K}_{\mathrm{a}}\) and \(\mathrm{K}_{\mathrm{b}}\) value of acid and the base forming it.
+Solution is basic if
+\(\mathrm{K}_{\mathrm{b}}\) (weak base) \(>\mathrm{K}_{\mathrm{a}}\) (weak acid).
+\(\mathrm{K}_{\mathrm{a}}\left(\mathrm{HCO}_3^{-}\right)=4.3 \times 10^{-13}\)
+\(\mathrm{K}_{\mathrm{b}}\left(\mathrm{NH}_4 \mathrm{OH}\right)=1.8 \times 10^{-5}\)
+\(\mathrm{K}_{\mathrm{b}}\) (Ammonium hydroxide) \(>\mathrm{K}_{\mathrm{a}}\) (Hydrogen carbonate)
+∴ Hence, solution of Ammonium carbonate is basic in nature.
+Hence Both Statement I and Statement II are correct.
+[END]
+
+[START]
+Question [139] [singlecorrect]
+In van der Waals equation at constant temperature 300 K, if \(a=1.4 \mathrm{~atm} \mathrm{~L} \mathrm{~mol}^{-2}, V=100 \mathrm{~mL}, n=1\) mole, then what is the pressure of the gas?
+[option 1]
+42 atm
+[option 2]
+210 atm
+[option 3]
+500 atm
+[option 4]
+106 atm
+[solution] answerkey - (d)
+At moderate pressure van der Waals equation is given as :
+\(\begin{aligned}
+& \left(P+\frac{a n^2}{V^2}\right)(V)=n R T \\
+& \left(P+\frac{1.4}{(0.1)^2}\right)(0.1)=1 \times 0.082 \times 300 \\
+& (P+140) \times 0.1=24.6 \\
+& 0.1 P+14=24.6 \\
+& 0.1 P=10.6 \Rightarrow P=106 \mathrm{~atm}
+\end{aligned}\)
+[END]
+
+[START]
+Question [140] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [141] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]
+
+[START]
+Question [142] [singlecorrect]
+
+[option 1]
+
+[option 2]
+
+[option 3]
+
+[option 4]
+
+[solution] answerkey - ()
+
+[END]

@@ -1,0 +1,93 @@
+% Question 134 — gemini-2.5-flash (formatter LLM)
+% Stem images: 0
+
+The combination consists of three lenses in contact:
+\begin{enumerate}
+    \item A plano-convex glass lens (Lens 1).
+    \item A biconcave oil lens (Lens 2), formed by the space between the two glass lenses.
+    \item A plano-convex glass lens (Lens 3).
+\end{enumerate}
+
+Given:
+\[
+\text{Refractive index of glass, } n_g = 1.5
+\]
+\[
+\text{Refractive index of oil, } n_o = 1.7
+\]
+\[
+\text{Radius of curvature of the convex surfaces, } R = 20 \text{ cm}
+\]
+
+\medskip
+
+\textbf{Focal length of each plano-convex glass lens (Lens 1 and Lens 3):}
+
+For a plano-convex lens, one surface is flat (\(R_1 = \infty\)) and the other is curved (\(R_2 = -R\), using the Cartesian sign convention where the convex surface faces the incident light and its center of curvature is to the left).
+
+Using the lens maker's formula:
+\[
+\frac{1}{f_g} = (n_g - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+
+For Lens 1 (and Lens 3, as they are identical):
+\[
+\frac{1}{f_g} = (1.5 - 1)\left(\frac{1}{\infty} - \frac{1}{-20}\right)
+\]
+\[
+\frac{1}{f_g} = (0.5)\left(0 + \frac{1}{20}\right) = \frac{0.5}{20} = \frac{1}{40}
+\]
+So, \(f_g = 40\) cm.
+
+\medskip
+
+\textbf{Focal length of the biconcave oil lens (Lens 2):}
+
+The two plano-convex lenses are placed with their convex surfaces in contact. This means the oil fills the space between these two convex surfaces, forming a biconcave lens.
+
+For the first surface of the oil lens, it is concave to the incident light, and its radius of curvature is \(R_1 = -20\) cm (center of curvature to the left).
+
+For the second surface of the oil lens, it is also concave to the incident light, and its radius of curvature is \(R_2 = +20\) cm (center of curvature to the right).
+
+Using the lens maker's formula for the oil lens:
+\[
+\frac{1}{f_o} = (n_o - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+\[
+\frac{1}{f_o} = (1.7 - 1)\left(\frac{1}{-20} - \frac{1}{20}\right)
+\]
+\[
+\frac{1}{f_o} = (0.7)\left(\frac{-1 - 1}{20}\right) = (0.7)\left(\frac{-2}{20}\right) = (0.7)\left(-\frac{1}{10}\right) = -\frac{7}{100}
+\]
+So, \(f_o = -\dfrac{100}{7}\) cm.
+
+\medskip
+
+\textbf{Focal length of the combination:}
+
+For lenses in contact, the equivalent focal length \(F\) is given by:
+\[
+\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2} + \frac{1}{f_3}
+\]
+\[
+\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_o} + \frac{1}{f_g}
+\]
+\[
+\frac{1}{F} = \frac{1}{40} + \left(-\frac{7}{100}\right) + \frac{1}{40}
+\]
+\[
+\frac{1}{F} = \frac{2}{40} - \frac{7}{100}
+\]
+\[
+\frac{1}{F} = \frac{1}{20} - \frac{7}{100}
+\]
+
+To combine the fractions, find a common denominator, which is 100:
+\[
+\frac{1}{F} = \frac{5}{100} - \frac{7}{100}
+\]
+\[
+\frac{1}{F} = \frac{5 - 7}{100} = \frac{-2}{100} = -\frac{1}{50}
+\]
+
+Therefore, the focal length of the combination is \(F = -50\) cm.

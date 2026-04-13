@@ -1,0 +1,83 @@
+% Question 134 — gemini-2.5-flash (formatter LLM)
+% Stem images: 0
+
+The lens combination consists of three parts:
+\begin{enumerate}
+    \item A plano-convex glass lens (left).
+    \item A biconcave oil lens (middle).
+    \item A plano-convex glass lens (right).
+\end{enumerate}
+
+\medskip
+
+\textbf{1. Focal length of each plano-convex glass lens (\(f_g\)):}
+
+The refractive index of glass is \( n_g = 1.5 \).  
+The radius of curvature of the convex surface is \( R = 20 \) cm.
+
+For the first plano-convex lens, light enters from the flat side.  
+The first surface is flat, so \( R_1 = \infty \).  
+The second surface is convex, with its center of curvature to the right (assuming light travels left to right). So, \( R_2 = -20 \) cm.
+
+Using the lens maker's formula:
+\[
+\frac{1}{f_g} = (n_g - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+\[
+\frac{1}{f_g} = (1.5 - 1)\left(\frac{1}{\infty} - \frac{1}{-20}\right)
+\]
+\[
+\frac{1}{f_g} = (0.5)\left(0 + \frac{1}{20}\right) = \frac{0.5}{20} = \frac{1}{40}
+\]
+So, \( f_g = 40 \) cm. Both glass lenses have this focal length.
+
+\medskip
+
+\textbf{2. Focal length of the biconcave oil lens (\(f_o\)):}
+
+The refractive index of the oil is \( n_o = 1.7 \).  
+The oil lens is formed by the two inner curved surfaces.
+
+For the first surface of the oil lens (which is the inner curved surface of the left glass lens), its center of curvature is to the left. So, \( R_1 = -20 \) cm.  
+For the second surface of the oil lens (which is the inner curved surface of the right glass lens), its center of curvature is to the right. So, \( R_2 = +20 \) cm.
+
+Using the lens maker's formula:
+\[
+\frac{1}{f_o} = (n_o - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
+\]
+\[
+\frac{1}{f_o} = (1.7 - 1)\left(\frac{1}{-20} - \frac{1}{+20}\right)
+\]
+\[
+\frac{1}{f_o} = (0.7)\left(-\frac{1}{20} - \frac{1}{20}\right) 
+               = (0.7)\left(-\frac{2}{20}\right) 
+               = (0.7)\left(-\frac{1}{10}\right) 
+               = -\frac{7}{100}
+\]
+So, \( f_o = -\dfrac{100}{7} \) cm.
+
+\medskip
+
+\textbf{3. Focal length of the combination (\(F\)):}
+
+For lenses in contact, the reciprocal of the equivalent focal length is the sum of the reciprocals of individual focal lengths:
+\[
+\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_o} + \frac{1}{f_g}
+\]
+\[
+\frac{1}{F} = \frac{1}{40} + \left(-\frac{7}{100}\right) + \frac{1}{40}
+\]
+\[
+\frac{1}{F} = \frac{2}{40} - \frac{7}{100} 
+           = \frac{1}{20} - \frac{7}{100}
+\]
+To combine these fractions, find a common denominator, which is 100:
+\[
+\frac{1}{F} = \frac{5}{100} - \frac{7}{100} 
+           = \frac{5 - 7}{100} 
+           = \frac{-2}{100} 
+           = -\frac{1}{50}
+\]
+Therefore, the focal length of the combination is \( F = -50 \) cm.
+
+

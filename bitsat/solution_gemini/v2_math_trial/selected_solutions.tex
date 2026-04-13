@@ -1,0 +1,394 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{mathtools}
+\usepackage{ragged2e}
+\usepackage[shortlabels]{enumitem}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\graphicspath{{../../images/}}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.35em, parsep=0.25em, topsep=0.35em}
+\allowdisplaybreaks
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\textbf{BITSAT --- Selected Solutions}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\questionbox}[1]{#1}
+\newcommand{\solutionbox}[1]{#1}
+
+\title{\textbf{BITSAT --- Selected Solutions}\\[0.3em]\large gemini-3-flash-preview + OpenRouter layout}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\section*{Question 1}
+\questionbox{%
+The plane containing the line \(\frac{x-1}{1}=\frac{y-2}{2}=\frac{z-3}{3}\) and parallel to the line \(\frac{x}{1}=\frac{y}{1}=\frac{z}{4}\) passes through the point
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \((1,0,5)\) & \textbf{(b)} \((0,3,-5)\) \\
+\textbf{(c)} \((-1,-3,0)\) & \textbf{(d)} \((1,-2,5)\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (a)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\textbf{Insight --- Geometry of the Normal Vector}
+The core of this problem lies in identifying the orientation of the plane. A plane is uniquely determined if we know a point on it and its normal vector. Here, the plane contains the first line $L_1$, meaning it must pass through the point $(1, 2, 3)$ and its normal vector $\vec{n}$ must be perpendicular to the direction of $L_1$. Furthermore, because the plane is parallel to the second line $L_2$, the normal vector $\vec{n}$ must also be perpendicular to the direction of $L_2$. The "Aha!" moment is realizing that the normal vector is simply the cross product of the direction vectors of the two lines.
+
+\textbf{Standard --- Vector Cross Product and Plane Equation}
+Let the direction vector of the first line be $\vec{d_1} = \hat{i} + 2\hat{j} + 3\hat{k}$ and the direction vector of the second line be $\vec{d_2} = \hat{i} + \hat{j} + 4\hat{k}$. Since the plane contains $L_1$ and is parallel to $L_2$, the normal vector $\vec{n} = a\hat{i} + b\hat{j} + c\hat{k}$ is given by:
+\begin{align*}
+\vec{n} &= \vec{d_1} \times \vec{d_2} \\
+&= \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} \\
+&= \hat{i}(8 - 3) - \hat{j}(4 - III) + \hat{k}(1 - 2) \\
+&= 5\hat{i} - \hat{j} - \hat{k}
+\end{align*}
+The general equation of a plane passing through $(x_0, y_0, z_0)$ with normal $(a, b, c)$ is $a(x - x_0) + b(y - y_0) + c(z - z_0) = 0$. Using the point $(1, 2, 3)$ from $L_1$:
+\begin{align*}
+5(x - 1) - 1(y - 2) - 1(z - 3) &= 0 \\
+5x - 5 - y + 2 - z + 3 &= 0 \\
+5x - y - z &= 0
+\end{align*}
+Now, we test the given points against this equation:
+(a) $(1, 0, 5) \implies 5(1) - 0 - 5 = 0$ (Satisfied)
+(b) $(0, 3, -5) \implies 5(0) - 3 - (-5) = 2 \neq 0$
+(c) $(-1, -3, 0) \implies 5(-1) - (-3) - 0 = -2 \neq 0$
+(d) $(1, -2, 5) \implies 5(1) - (-2) - 5 = 2 \neq 0$
+
+\textbf{Quick --- Determinant Form}
+In a competitive exam, you can write the equation of the plane directly using a determinant. If a plane passes through $(x_1, y_1, z_1)$ and is parallel to vectors $(a_1, b_1, c_1)$ and $(a_2, b_2, c_2)$, its equation is:
+\[
+\begin{vmatrix} x - x_1 & y - y_1 & z - z_1 \\ a_1 & b_1 & c_1 \\ a_2 & b_2 & c_2 \end{vmatrix} = 0
+\]
+Substituting the point $(1, 2, 3)$ and the direction ratios $(1, 2, 3)$ and $(1, 1, 4)$:
+\[
+\begin{vmatrix} x - 1 & y - 2 & z - 3 \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} = 0
+\]
+Expanding along the first row:
+\[
+(x - 1)(8 - 3) - (y - 2)(4 - 3) + (z - 3)(1 - 2) = 0
+\]
+\[
+5(x - 1) - 1(y - 2) - 1(z - 3) = 0 \implies 5x - y - z = 0
+\]
+Checking the options quickly, $(1, 0, 5)$ gives $5 - 0 - 5 = 0$, which is an immediate match.
+
+\textbf{Traps --- Direction vs. Point}
+A common error is using the point $(0, 0, 0)$ from the second line $L_2$. While the plane is parallel to $L_2$, it does not necessarily contain $L_2$. If you mistakenly assumed the plane passes through the origin because $L_2$ does, you might get the correct equation $5x - y - z = 0$ by luck in this specific case (since the plane happens to pass through the origin), but the logic would be flawed. Always use the point from the line that is explicitly stated to be \textbf{contained} in the plane. Another trap is a simple sign error during the cross product calculation, particularly with the $j$-component.
+
+$\boxed{\text{Answer: (a)}}$
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 2}
+\questionbox{%
+The maximum value of \(z=9 x+13 y\) subject to \(2 x+3 y \leq 18,2 x+y \leq 10, x \geq 0, y \geq 0\) is
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} 130 & \textbf{(b)} 81 \\
+\textbf{(c)} 79 & \textbf{(d)} 99 \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (c)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\medskip\noindent\textbf{Insight --- The Geometry of Optimization}
+This is a classic Linear Programming Problem (LPP). The objective function $z = 9x + 13y$ represents a family of parallel lines. As we increase $z$, the line moves further from the origin. Since the constraints define a convex polygonal region (the feasible region) and the objective function is linear, the Fundamental Theorem of Linear Programming guarantees that the maximum value must occur at one of the corner points (vertices) of this region. The examiner has placed the objective function's slope very close to one of the constraint's slopes, so we must be precise with our vertex calculations.
+
+\medskip\noindent\textbf{Standard --- Corner Point Analysis}
+First, we identify the feasible region by plotting the boundary lines and applying the inequalities:
+\begin{enumerate}
+    \item \textbf{Line 1}: $2x + 3y = 18$. The intercepts are $(9, 0)$ and $(0, 6)$.
+    \item \textbf{Line 2}: $2x + y = 10$. The intercepts are $(5, 0)$ and $(0, 10)$.
+    \item \textbf{Non-negativity}: $x \geq 0$, $y \geq 0$ restricts us to the first quadrant.
+\end{enumerate}
+The feasible region is the intersection of the half-planes $2x + 3y \leq 18$ and $2x + y \leq 10$ in the first quadrant. To find the vertices, we look at the intersection of these boundaries:
+\begin{itemize}
+    \item The origin: $(0, 0)$.
+    \item Intersection of $2x + y = 10$ and the $x$-axis: $(5, 0)$. Note that $(9, 0)$ is outside the region because it violates $2x + y \leq 10$.
+    \item Intersection of $2x + 3y = 18$ and the $y$-axis: $(0, 6)$. Note that $(0, 10)$ is outside the region because it violates $2x + 3y \leq 18$.
+    \item Intersection of the two lines:
+    \begin{align*}
+    2x + 3y &= 18 \\
+    2x + y &= 10
+    \end{align*}
+    Subtracting the second equation from the first gives $2y = 8$, so $y = 4$. Substituting $y = 4$ into $2x + y = 10$ gives $2x + 4 = 10 \implies 2x = 6 \implies x = 3$. The intersection point is $(3, 4)$.
+\end{itemize}
+Now, we evaluate the objective function $z = 9x + 13y$ at each vertex:
+\begin{itemize}
+    \item At $(0, 0)$: $z = 9(0) + 13(0) = 0$
+    \item At $(5, 0)$: $z = 9(5) + 13(0) = 45$
+    \item At $(0, 6)$: $z = 9(0) + 13(6) = 78$
+    \item At $(3, 4)$: $z = 9(3) + 13(4) = 27 + 52 = 79$
+\end{itemize}
+Comparing these values, the maximum value is $79$.
+
+\medskip\noindent\textbf{Quick --- Slope Comparison Method}
+We can predict the optimal vertex by comparing the slope of the objective function with the slopes of the constraints.
+The slope of $z = 9x + 13y$ is $m_z = -\frac{9}{13} \approx -0.692$.
+The slope of $L_1: 2x + 3y = 18$ is $m_1 = -\frac{2}{3} \approx -0.667$.
+The slope of $L_2: 2x + y = 10$ is $m_2 = -2$.
+Since $m_2 < m_z < m_1$ (specifically, $-2 < -0.692 < -0.667$), the objective function line is "trapped" between the slopes of the two constraints. In a maximization problem with $\leq$ constraints, this configuration almost always points to the intersection of the two lines as the optimal solution. Calculating $z$ at $(3, 4)$ gives $79$, which is slightly higher than the value at the $y$-intercept $(0, 6)$, where $z = 78$. This confirms our intuition.
+
+\medskip\noindent\textbf{Traps --- The "Almost" Vertex}
+A common mistake is to assume the maximum occurs at one of the axis intercepts without checking the intersection point. Here, the value at $(0, 6)$ is $78$, which is very close to $79$. If a student makes a small arithmetic error while solving the system of equations or evaluating $z(3, 4)$, they might be tempted to pick $81$ (option b) or stick with $78$ if it were an option. Always verify the feasibility of your points; for instance, $(0, 10)$ and $(9, 0)$ are intercepts of the individual lines but lie outside the shared feasible region.
+
+$\boxed{\text{Answer: (c)}}$
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 3}
+\questionbox{%
+A function \(y=f(x)\) satisfies the differential equation \(\frac{d y}{d x}-y=\cos x-\sin x\), with initial condition that \(y\) is bounded when \(x \rightarrow \infty\). The area enclosed by \(y=f(x), y=\cos x\) and the \(Y\)-axis in the 1st quadrant i.e. \(x \in\left[0, \frac{\pi}{2}\right]\).
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(\sqrt{2}-1\) & \textbf{(b)} \(\sqrt{2}\) \\
+\textbf{(c)} 1 & \textbf{(d)} \(\frac{1}{\sqrt{2}}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (a)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\textbf{Insight --- The Boundedness Constraint}
+
+The core of this problem lies in the differential equation $\frac{dy}{dx} - y = \cos x - \sin x$. While solving a first-order linear differential equation is standard, the examiner has provided a specific "initial condition": the function $y = f(x)$ must remain bounded as $x \to \infty$. In the general solution of such equations, we typically encounter an exponential term $C e^x$. Since $e^x \to \infty$ as $x \to \infty$, the only way for the function to stay bounded is if the coefficient $C$ is exactly zero. This "kills" the divergent part of the solution, leaving us with a purely trigonometric function.
+
+\textbf{Standard --- Solving the Differential Equation}
+
+The given equation is a linear differential equation of the form $\frac{dy}{dx} + P(x)y = Q(x)$, where $P(x) = -1$ and $Q(x) = \cos x - \sin x$.
+
+\textbf{Step 1: Find the Integrating Factor (IF)}
+\begin{align*}
+IF &= e^{\int P(x) dx} = e^{\int -1 dx} = e^{-x}
+\end{align*}
+
+\textbf{Step 2: Write the General Solution}
+The solution is given by $y \cdot (IF) = \int Q(x) \cdot (IF) dx + C$:
+\begin{align*}
+y e^{-x} &= \int e^{-x}(\cos x - \sin x) dx + C
+\end{align*}
+To evaluate the integral, notice that $\frac{d}{dx}(e^{-x} \sin x) = e^{-x} \cos x - e^{-x} \sin x = e^{-x}(\cos x - \sin x)$. Thus:
+\begin{align*}
+y e^{-x} &= e^{-x} \sin x + C \\
+y &= \sin x + C e^x
+\end{align*}
+
+\textbf{Step 3: Apply the Boundedness Condition}
+As $x \to \infty$, $\sin x$ oscillates between $-1$ and $1$ (bounded), but $e^x \to \infty$. For $y$ to be bounded, we must have $C = 0$. Therefore, the function is:
+\begin{align*}
+f(x) = \sin x
+\end{align*}
+
+\textbf{Step 4: Calculate the Enclosed Area}
+We need the area enclosed by $y = \sin x$, $y = \cos x$, and the $Y$-axis ($x=0$) in the first quadrant. First, find the intersection point:
+\begin{align*}
+\sin x = \cos x \implies \tan x = 1 \implies x = \frac{\pi}{4}
+\end{align*}
+In the interval $[0, \frac{\pi}{4}]$, $\cos x \geq \sin x$. The area $A$ is:
+\begin{align*}
+A &= \int_{0}^{\pi/4} (\cos x - \sin x) dx \\
+A &= [\sin x + \cos x]_{0}^{\pi/4} \\
+A &= \left( \sin \frac{\pi}{4} + \cos \frac{\pi}{4} \right) - (\sin 0 + \cos 0) \\
+A &= \left( \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} \right) - (0 + 1) = \sqrt{2} - 1
+\end{align*}
+
+\textbf{Quick --- Inspection Method}
+
+In a competitive exam, you can often "guess" the particular solution. Looking at $\frac{dy}{dx} - y = \cos x - \sin x$, if we try $y = \sin x$, then $\frac{dy}{dx} = \cos x$. Substituting these into the DE gives $\cos x - \sin x$, which matches the RHS perfectly. Since $y = \sin x$ is bounded and the general solution $y = \sin x + Ce^x$ would be unbounded for $C \neq 0$, we immediately conclude $f(x) = \sin x$. The area between $\sin x$ and $\cos x$ from the $y$-axis to their first intersection is a standard result: $(\text{sum of trig values at intersection}) - (\text{sum of trig values at } 0) = \sqrt{2} - 1$.
+
+\textbf{Traps --- Common Pitfalls}
+
+\begin{enumerate}
+    \item \textbf{The Constant of Integration}: One might forget the $C e^x$ term or fail to realize that "boundedness" forces $C=0$. Without this, the area would be undefined.
+    \item \textbf{Integration Limits}: A common mistake is integrating from $0$ to $\frac{\pi}{2}$. However, the region is "enclosed" by the two curves and the $y$-axis, which naturally terminates at the intersection point $x = \frac{\pi}{4}$.
+    \item \textbf{Order of Subtraction}: Integrating $(\sin x - \cos x)$ would yield $1 - \sqrt{2}$, a negative value. Area must always be positive; always subtract the lower curve from the upper curve.
+\end{enumerate}
+
+$\boxed{\text{Answer: (a)}}$
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 39}
+\questionbox{%
+If the sum to infinity of the series \(1+4 x+7 x^2+10 x^3+\) \(\_\_\_\_\) is \(\frac{35}{16}\), where \(|x|<1\), then \(x\) is equal to
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(\frac{19}{7}\) & \textbf{(b)} \(\frac{1}{5}\) \\
+\textbf{(c)} \(\frac{1}{4}\) & \textbf{(d)} \(\frac{4}{7}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\textbf{Insight --- Identifying the Arithmetico-Geometric Progression}
+The given series $S = 1 + 4x + 7x^2 + 10x^3 + \dots$ is a classic Arithmetico-Geometric Progression (AGP). We can see this by looking at the terms as products of two sequences:
+1. An Arithmetic Progression (AP): $1, 4, 7, 10, \dots$ with first term $a = 1$ and common difference $d = 3$.
+2. A Geometric Progression (GP): $1, x, x^2, x^3, \dots$ with common ratio $x$.
+The examiner has provided the sum to infinity and the constraint $|x| < 1$, which ensures the series converges. Our goal is to find the value of $x$ that satisfies the sum $S = \frac{35}{16}$.
+
+\medskip\noindent\textbf{Standard --- Summation via Method of Differences}
+Let the sum be $S$:
+\[
+S = 1 + 4x + 7x^2 + 10x^3 + \dots \quad \text{--- (i)}
+\]
+Multiply both sides by the common ratio $x$:
+\[
+xS = x + 4x^2 + 7x^3 + 10x^4 + \dots \quad \text{--- (ii)}
+\]
+Subtracting (ii) from (i) allows us to isolate the GP part:
+\begin{align*}
+S - xS &= 1 + (4x - x) + (7x^2 - 4x^2) + (10x^3 - 7x^3) + \dots \\
+S(1-x) &= 1 + 3x + 3x^2 + 3x^3 + \dots \\
+S(1-x) &= 1 + 3x(1 + x + x^2 + \dots)
+\end{align*}
+Since $|x| < 1$, the infinite GP sum $1 + x + x^2 + \dots$ is $\frac{1}{1-x}$. Substituting this:
+\begin{align*}
+S(1-x) &= 1 + \frac{3x}{1-x} \\
+S(1-x) &= \frac{1 - x + 3x}{1 - x} = \frac{1 + 2x}{1 - x} \\
+S &= \frac{1 + 2x}{(1 - x)^2}
+\end{align*}
+We are given $S = \frac{35}{16}$. Thus:
+\begin{align*}
+\frac{1 + 2x}{(1 - x)^2} &= \frac{35}{16} \\
+16(1 + 2x) &= 35(1 - 2x + x^2) \\
+16 + 32x &= 35 - 70x + 35x^2 \\
+35x^2 - 102x + 19 &= 0
+\end{align*}
+To solve $35x^2 - 102x + 19 = 0$, we look for factors of $35 \times 19 = 665$ that sum to $102$. These are $95$ and $7$ ($95 \times 7 = 665$ and $95 + 7 = 102$):
+\begin{align*}
+35x^2 - 95x - 7x + 19 &= 0 \\
+5x(7x - 19) - 1(7x - 19) &= 0 \\
+(5x - 1)(7x - 19) &= 0
+\end{align*}
+This gives $x = \frac{1}{5}$ or $x = \frac{19}{7}$. Since the problem states $|x| < 1$, we must reject $x = \frac{19}{7} \approx 2.71$. Therefore, $x = \frac{1}{5}$.
+
+\medskip\noindent\textbf{Quick --- Verification by Substitution}
+In a multiple-choice format, once we have the simplified expression for the sum $S = \frac{1+2x}{(1-x)^2}$, we can test the options.
+Testing option (b) $x = \frac{1}{5}$:
+\[
+S = \frac{1 + 2(1/5)}{(1 - 1/5)^2} = \frac{1 + 2/5}{(4/5)^2} = \frac{7/5}{16/25} = \frac{7}{5} \times \frac{25}{16} = \frac{7 \times 5}{16} = \frac{35}{16}
+\]
+This matches the given sum perfectly.
+
+\medskip\noindent\textbf{Traps --- Convergence and Calculation}
+A common mistake is to solve the quadratic equation and pick the first root found. Here, $x = \frac{19}{7}$ is an algebraic solution to the equation but is physically impossible for the series to converge. If $x = \frac{19}{7}$, the terms of the series would grow infinitely large, and the sum would not exist. Always check the domain constraint $|x| < 1$ in AGP problems. Additionally, ensure the subtraction of the shifted series is done carefully; forgetting the first term '1' or miscalculating the numerator $1+2x$ are frequent errors.
+
+\medskip
+$\boxed{\text{Answer: (b)}}$
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 131}
+\questionbox{%
+\(\operatorname{Limit}_{n \rightarrow \infty} \frac{-3 n+(-1)^n}{4 n-(-1)^n}\) is
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(-\frac{3}{4}\) & \textbf{(b)} \(-\frac{3}{4}\) if \(n\) is even; \(\frac{3}{4}\) if \(n\) is odd \\
+\textbf{(c)} not exist if \(n\) is even ; \(-\frac{3}{4}\) if \(n\) is odd & \textbf{(d)} +1 if \(n\) is even ; does not exist if \(n\) is odd \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (a)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\medskip\noindent\textbf{Insight --- Dominance of Linear Terms}
+The examiner is testing your understanding of limits involving sequences that oscillate but are bounded. In the expression $\frac{-3n + (-1)^n}{4n - (-1)^n}$, we have two types of terms: those that grow linearly with $n$ (the $-3n$ and $4n$) and those that oscillate between $-1$ and $1$ (the $(-1)^n$). As $n$ approaches infinity, the linear terms become infinitely large, while the oscillating terms remain trapped in a tiny interval. In the "tug-of-war" of the limit, the terms with the highest power of $n$ always win.
+
+\medskip\noindent\textbf{Standard --- Algebraic Simplification}
+To evaluate the limit rigorously, we divide both the numerator and the denominator by the highest power of $n$ present in the expression, which is $n^1$.
+\begin{align*}
+L &= \lim_{n \rightarrow \infty} \frac{-3n + (-1)^n}{4n - (-1)^n} \\
+&= \lim_{n \rightarrow \infty} \frac{\frac{-3n}{n} + \frac{(-1)^n}{n}}{\frac{4n}{n} - \frac{(-1)^n}{n}} \\
+&= \lim_{n \rightarrow \infty} \frac{-3 + \frac{(-1)^n}{n}}{4 - \frac{(-1)^n}{n}}
+\end{align*}
+Now, we examine the term $\frac{(-1)^n}{n}$. We know that $-1 \le (-1)^n \le 1$ for all $n \in \mathbb{N}$. Dividing by $n$ (where $n > 0$), we get:
+\[
+-\frac{1}{n} \le \frac{(-1)^n}{n} \le \frac{1}{n}
+\]
+As $n \rightarrow \infty$, both $-\frac{1}{n} \rightarrow 0$ and $\frac{1}{n} \rightarrow 0$. By the \textbf{Squeeze Theorem} (or Sandwich Theorem), we conclude:
+\[
+\lim_{n \rightarrow \infty} \frac{(-1)^n}{n} = 0
+\]
+Substituting this back into our simplified expression:
+\[
+L = \frac{-3 + 0}{4 - 0} = -\frac{3}{4}
+\]
+
+\medskip\noindent\textbf{Quick --- Subsequence Verification}
+In competitive exams, if you suspect a limit might not exist due to oscillation, check the two main subsequences: $n$ is even and $n$ is odd.
+If $n = 2k$ (even):
+\[
+L_{\text{even}} = \lim_{k \rightarrow \infty} \frac{-3(2k) + 1}{4(2k) - 1} = \lim_{k \rightarrow \infty} \frac{-6k + 1}{8k - 1} = -\frac{6}{8} = -\frac{3}{4}
+\]
+If $n = 2k+1$ (odd):
+\[
+L_{\text{odd}} = \lim_{k \rightarrow \infty} \frac{-3(2k+1) - 1}{4(2k+1) + 1} = \lim_{k \rightarrow \infty} \frac{-6k - 4}{8k + 5} = -\frac{6}{8} = -\frac{3}{4}
+\]
+Since both subsequences converge to the same value, the limit exists and is equal to that value.
+
+\medskip\noindent\textbf{Traps --- The "Oscillation" Distraction}
+A common mistake is to see the $(-1)^n$ and immediately assume the limit does not exist (DNE) because $(-1)^n$ itself does not converge. However, a limit fails to exist only if the oscillation is "large" enough to affect the final ratio. Here, the oscillation is "damped" by the $n$ in the denominator. Another trap is represented in option (b), which suggests the limit depends on parity. As shown in the subsequence method, while the values for even and odd $n$ are slightly different for finite $n$, they converge to the exact same point at infinity.
+
+\medskip
+$\boxed{\text{Answer: (a)}}$
+\endgroup
+}
+
+\end{document}

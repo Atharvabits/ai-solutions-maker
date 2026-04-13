@@ -1,0 +1,51 @@
+% Question 135 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+To find the speed of the second sphere after the collision, we use the principle of conservation of linear momentum. Since no external forces act on the system of two spheres, the total momentum before the collision must equal the total momentum after the collision.
+
+\medskip
+\textbf{1. Define the initial and final momentum vectors:}
+
+Let the first sphere of mass \(m\) move along the \(x\)-axis with initial velocity \(\vec{u}_1 = 2v \hat{i}\).  
+The second identical sphere of mass \(m\) is initially at rest, so \(\vec{u}_2 = 0\).  
+After the collision, the first sphere moves with velocity \(v\) in a direction perpendicular to its initial motion. Let this be the \(y\)-direction: \(\vec{v}_1 = v \hat{j}\).  
+Let the velocity of the second sphere after the collision be \(\vec{v}_2 = v_x \hat{i} + v_y \hat{j}\).
+
+\medskip
+\textbf{2. Apply Conservation of Momentum:}
+
+The total momentum before collision is:
+\[
+\vec{P}_{\text{initial}} = m\vec{u}_1 + m\vec{u}_2 = m(2v \hat{i}) + 0 = 2mv \hat{i}
+\]
+
+The total momentum after collision is:
+\[
+\vec{P}_{\text{final}} = m\vec{v}_1 + m\vec{v}_2 = m(v \hat{j}) + m(v_x \hat{i} + v_y \hat{j}) = mv_x \hat{i} + m(v + v_y) \hat{j}
+\]
+
+Equating the components of \(\vec{P}_{\text{initial}}\) and \(\vec{P}_{\text{final}}\):
+
+\begin{itemize}
+    \item \textbf{x-component:} \(2mv = mv_x \implies v_x = 2v\)  
+    \item \textbf{y-component:} \(0 = m(v + v_y) \implies v_y = -v\)  
+\end{itemize}
+
+\medskip
+\textbf{3. Calculate the speed of the second sphere:}
+
+The speed \(v_2\) is the magnitude of the velocity vector \(\vec{v}_2\):
+\[
+v_2 = |\vec{v}_2| = \sqrt{v_x^2 + v_y^2}
+\]
+\[
+v_2 = \sqrt{(2v)^2 + (-v)^2}
+\]
+\[
+v_2 = \sqrt{4v^2 + v^2} = \sqrt{5v^2}
+\]
+\[
+v_2 = v\sqrt{5}
+\]
+
+The speed of the second sphere after the collision is \(v\sqrt{5}\).

@@ -1,0 +1,16 @@
+{
+  "quizId": "a86a65f0-12a8-446b-9277-56164b8cf07b",
+  "title": "Test 1 (PFT)",
+  "listPosition": {
+    "sectionOrder": 1,
+    "itemOrder": 1
+  },
+  "quiz": {
+    "quizId": "a86a65f0-12a8-446b-9277-56164b8cf07b",
+    "examPattern": "BITSAT",
+    "durationMinutes": 180,
+    "name": "Test 1 (PFT)",
+    "publishedStatus": true
+  },
+  "questionCount": 142
+}

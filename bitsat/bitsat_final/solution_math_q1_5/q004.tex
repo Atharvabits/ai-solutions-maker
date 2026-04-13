@@ -1,0 +1,61 @@
+% Question 4 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\medskip\noindent\textbf{Insight --- The Telescoping Pattern}
+The core of summing inverse trigonometric series, especially those involving $\tan^{-1}$ or $\cot^{-1}$, is to transform the general term into a difference of two terms, $f(r+1) - f(r)$. This allows the intermediate terms to cancel out, leaving only the first and last parts of the sum. The examiner has provided a sequence of numerators ($5, 9, 15, 23, \dots$) that follows a quadratic pattern. By identifying this pattern and using the identity $\tan^{-1} x - \tan^{-1} y = \tan^{-1} \left( \frac{x-y}{1+xy} \right)$, we can "telescope" the infinite sum.
+
+\medskip\noindent\textbf{Standard --- Method of Differences}
+First, let's find the general term $T_r$ of the series. The numerators are $5, 9, 15, 23, \dots$.
+Let the $r$-th numerator be $N_r = Ar^2 + Br + C$.
+For $r=1$, $A + B + C = 5$.
+For $r=2$, $4A + 2B + C = 9$.
+For $r=3$, $9A + 3B + C = 15$.
+Subtracting the first from the second: $3A + B = 4$.
+Subtracting the second from the third: $5A + B = 6$.
+Solving these gives $2A = 2 \implies A = 1$, which leads to $B = 1$ and $C = 3$.
+Thus, the general term is:
+\[
+T_r = \cot^{-1} \left( \frac{r^2 + r + 3}{\sqrt{3}} \right) = \tan^{-1} \left( \frac{\sqrt{3}}{r^2 + r + 3} \right)
+\]
+We want to write the argument in the form $\frac{x-y}{1+xy}$. Let's manipulate the denominator:
+\[
+r^2 + r + 3 = 3 \left( 1 + \frac{r^2 + r}{3} \right) = 3 \left( 1 + \frac{r(r+1)}{3} \right)
+\]
+So,
+\[
+T_r = \tan^{-1} \left( \frac{\sqrt{3}}{3 \left( 1 + \frac{r(r+1)}{3} \right)} \right) = \tan^{-1} \left( \frac{1/\sqrt{3}}{1 + \frac{r}{\sqrt{3}} \cdot \frac{r+1}{\sqrt{3}}} \right)
+\]
+Using the identity $\tan^{-1} \left( \frac{x-y}{1+xy} \right) = \tan^{-1} x - \tan^{-1} y$ with $x = \frac{r+1}{\sqrt{3}}$ and $y = \frac{r}{\sqrt{3}}$:
+\[
+T_r = \tan^{-1} \left( \frac{r+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{r}{\sqrt{3}} \right)
+\]
+Now, we sum from $r=1$ to $n$:
+\[
+S_n = \sum_{r=1}^n \left[ \tan^{-1} \left( \frac{r+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{r}{\sqrt{3}} \right) \right]
+\]
+\[
+S_n = \left( \tan^{-1} \frac{2}{\sqrt{3}} - \tan^{-1} \frac{1}{\sqrt{3}} \right) + \left( \tan^{-1} \frac{3}{\sqrt{3}} - \tan^{-1} \frac{2}{\sqrt{3}} \right) + \dots + \left( \tan^{-1} \frac{n+1}{\sqrt{3}} - \tan^{-1} \frac{n}{\sqrt{3}} \right)
+\]
+\[
+S_n = \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right)
+\]
+For the infinite sum, we take the limit as $n \to \infty$:
+\[
+S_\infty = \lim_{n \to \infty} \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right) = \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}
+\]
+
+\medskip\noindent\textbf{Quick --- Exam Speed Strategy}
+In a competitive exam, once you identify $T_r = \tan^{-1} \frac{\sqrt{3}}{r^2+r+3}$, you can quickly test the telescoping form $\tan^{-1} \frac{r+1}{\sqrt{3}} - \tan^{-1} \frac{r}{\sqrt{3}}$.
+Calculating the first term: $\tan^{-1} \frac{2}{\sqrt{3}} - \tan^{-1} \frac{1}{\sqrt{3}} = \tan^{-1} \frac{1/\sqrt{3}}{1 + 2/3} = \tan^{-1} \frac{\sqrt{3}}{5}$.
+This matches the first term of the series.
+For an infinite telescoping sum of the form $\sum [f(r+1) - f(r)]$, the result is simply $f(\infty) - f(1)$.
+\[
+S = \tan^{-1}(\infty) - \tan^{-1}(1/\sqrt{3}) = \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}
+\]
+
+\medskip\noindent\textbf{Traps --- Common Pitfalls}
+1. \textbf{General Term Error}: Misidentifying the numerator sequence. Always verify your $N_r$ formula with at least the first three terms.
+2. \textbf{Starting Index}: Ensure you start the sum from $r=1$. If you accidentally started from $r=0$, you would subtract $\tan^{-1}(0) = 0$ instead of $\tan^{-1}(1/\sqrt{3})$, leading to an incorrect result of $\pi/2$.
+3. \textbf{Trigonometric Values}: Confusing $\tan^{-1}(1/\sqrt{3})$ with $\pi/3$ instead of $\pi/6$. A quick check: $\tan(30^\circ) = 1/\sqrt{3}$.
+
+$\boxed{\text{Answer: (b)}}$

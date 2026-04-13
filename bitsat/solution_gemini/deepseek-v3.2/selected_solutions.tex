@@ -1,0 +1,384 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{mathtools}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\graphicspath{{../../images/}}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.35em, parsep=0.25em, topsep=0.35em}
+\allowdisplaybreaks
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\textbf{BITSAT --- Selected Solutions}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\questionbox}[1]{#1}
+\newcommand{\solutionbox}[1]{#1}
+
+\title{\textbf{BITSAT --- Selected Solutions}\\[0.3em]\large deepseek/deepseek-v3.2 + OpenRouter layout}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\section*{Question 39}
+\questionbox{%
+If the sum to infinity of the series \(1+4 x+7 x^2+10 x^3+\) \(\_\_\_\_\) is \(\frac{35}{16}\), where \(|x|<1\), then \(x\) is equal to
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(\frac{19}{7}\) & \textbf{(b)} \(\frac{1}{5}\) \\
+\textbf{(c)} \(\frac{1}{4}\) & \textbf{(d)} \(\frac{4}{7}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+Given \( S = 1 + 4x + 7x^2 + 10x^3 + \dots \) for \( |x|<1 \) and \( S = \frac{35}{16} \).
+
+\[
+S = \sum_{n=0}^{\infty} (3n+1)x^n = 3\sum_{n=0}^{\infty} n x^n + \sum_{n=0}^{\infty} x^n.
+\]
+
+Using known sums:
+\[
+\sum_{n=0}^{\infty} x^n = \frac{1}{1-x}, \qquad \sum_{n=0}^{\infty} n x^n = \frac{x}{(1-x)^2}.
+\]
+
+Thus
+\[
+S = \frac{3x}{(1-x)^2} + \frac{1}{1-x}.
+\]
+
+Set \( S = \frac{35}{16} \):
+\[
+\frac{3x}{(1-x)^2} + \frac{1}{1-x} = \frac{35}{16}.
+\]
+
+Multiply by \( 16(1-x)^2 \):
+\[
+48x + 16(1-x) = 35(1-x)^2.
+\]
+
+Simplify LHS:
+\[
+48x + 16 - 16x = 32x + 16.
+\]
+
+So
+\[
+32x + 16 = 35(1 - 2x + x^2) = 35 - 70x + 35x^2.
+\]
+
+Rearrange:
+\[
+35x^2 - 102x + 19 = 0.
+\]
+
+Discriminant:
+\[
+\Delta = 102^2 - 4\cdot35\cdot19 = 10404 - 2660 = 7744 = 88^2.
+\]
+
+\[
+x = \frac{102 \pm 88}{70}.
+\]
+
+\[
+x = \frac{190}{70} = \frac{19}{7} \quad (\text{reject, since } |x|<1), \qquad x = \frac{14}{70} = \frac{1}{5}.
+\]
+
+Hence \( x = \frac{1}{5} \), which corresponds to option (b).
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 47}
+\questionbox{%
+A piece of blue glass heated to a high temperature and a piece of red glass at room temperature are taken inside a dimly-lit room. Then,
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} The blue piece will look blue and the red piece will look red as usual & \textbf{(b)} The red piece will look brighter red and the blue piece will look ordinary blue \\
+\textbf{(c)} The blue will look brighter as compared to the red piece & \textbf{(d)} Both the pieces will look equal red \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (c)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+Let the blue glass be at temperature \(T_h\) and the red glass at temperature \(T_c\), with \(T_h > T_c\).
+
+In dim ambient light, the dominant source is thermal radiation from the glasses themselves.
+
+By the Stefan–Boltzmann law, total radiant intensity \(I \propto T^4\).  
+Hence the hotter (blue) glass emits much more total radiation than the colder (red) glass.
+
+By Wien’s displacement law, \(\lambda_m T = \text{constant}\); thus the hotter glass has its peak emission at a shorter wavelength, in the blue‑violet region, making it appear bluish‑white to the eye.  
+The colder glass emits predominantly in the infrared, with negligible visible radiation, so it appears very dim, nearly black.
+
+Therefore, the blue (hot) piece looks brighter than the red (cold) piece.
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 86}
+\questionbox{%
+Terpinen-4-ol is an active ingredient in tea tree oil has the following structure
+
+\begin{center}
+\includegraphics[width=0.18\linewidth]{42.png}
+\end{center}
+>
+The correct observations for terpinen-4-ol is/are
+I. It rotates the plane of plane polarized light.
+II. It reacts with Baeyer's reagent to form form a triol
+III. On reaction with NaBr and \(\mathrm{H}_2 \mathrm{SO}_4\), it gives a di bromo compound
+IV. On ozonolysis it gives a compound with molecular formula \(\mathrm{C}_{10} \mathrm{H}_{18} \mathrm{O}_3\)
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} I, II, III and IV & \textbf{(b)} I, III and IV \\
+\textbf{(c)} II and III & \textbf{(d)} III and IV \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (a)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+The structure is terpinen-4-ol: a cyclohexene ring with an isopropyl group and a hydroxyl at C4, and a methyl at C1.
+
+\textbf{I.} C4 is a chiral center (attached to four different substituents due to the asymmetry from the double bond and ring substitution), so the molecule is optically active.  
+Thus, statement I is correct.
+
+\textbf{II.} Baeyer’s reagent (cold alkaline \($\mathrm{KMnO_{4}}$\)) oxidizes the C=C bond to a vicinal diol, not a triol.  
+Thus, statement II is false.
+
+\textbf{III.} With \(\text{NaBr} + $\mathrm{H_{2}}$$\mathrm{SO_{4}}$\), HBr is generated in situ.  
+The HBr adds across the C=C bond (Markovnikov addition) and also substitutes the –OH group via an \($\mathrm{S_{N}}$\) reaction, yielding a dibromo compound.  
+Thus, statement III is correct.
+
+\textbf{IV.} Ozonolysis of the C=C bond (with reductive workup) cleaves it into two carbonyl fragments.  
+The molecular formula of the product becomes \($\mathrm{C_{10}}$$\mathrm{H_{18}}$$\mathrm{O_{3}}$\) (original \($\mathrm{C_{10}}$$\mathrm{H_{18}}$\text{O}\) plus two oxygen atoms from ozonolysis).  
+Thus, statement IV is correct.
+
+Hence, the correct statements are I, III, and IV, corresponding to (b).
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 91}
+\questionbox{%
+For an ideal gas, consider only \(\mathrm{P}-\mathrm{V}\) work in going from an initial state X to the final state Z. The final state Z can be reached by either of the two paths shown in the figure. Which of the following set choice is correct? (take \(\Delta \mathrm{S}\) as change in entropy and W as work done)
+
+\begin{center}
+\includegraphics[width=0.18\linewidth]{41.png}
+\end{center}
+>
+\(\begin{aligned}
+& (1) \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} M A R \\
+& (2) \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} \\
+& \text { (3) } \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}+\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}} \\
+& \text { (4) } \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}}
+\end{aligned}\)
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} 1,2 & \textbf{(b)} 1,3 \\
+\textbf{(c)} 2,3 & \textbf{(d)} \(1,2,3\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+For an ideal gas, entropy change \(\Delta S\) is a state function, while work \(W\) is path-dependent.
+
+From the \(P\!-\!V\) diagram:  
+\(X \to Y\) is isochoric (\(V\) constant), \(Y \to Z\) is isobaric (\(P\) constant), and \(X \to Z\) is a straight line.
+
+\medskip
+
+\textbf{I.} \(W_{X\to Y\to Z} = W_{X\to Y} + W_{Y\to Z}\)  
+\(X\to Y\) is isochoric \(\Rightarrow W_{X\to Y}=0\).  
+Thus \(W_{X\to Y\to Z} = W_{Y\to Z} = P_Y (V_Z - V_Y) \neq W_{X\to Y}\) unless \(W_{X\to Y}=W_{X\to Y\to Z}\), which is false.  
+Hence statement (1) is false.
+
+\medskip
+
+\textbf{II.} \(\Delta S_{X\to Y\to Z} = \Delta S_{X\to Y}\)  
+Since entropy is a state function, \(\Delta S_{X\to Y\to Z} = \Delta S_{X\to Z}\).  
+This equals \(\Delta S_{X\to Y} + \Delta S_{Y\to Z}\), not merely \(\Delta S_{X\to Y}\) (unless \(\Delta S_{Y\to Z}=0\), which is not true here).  
+Thus statement (2) is false.
+
+\medskip
+
+\textbf{III.} \(\Delta S_{X\to Z} = \Delta S_{X\to Y} + \Delta S_{Y\to Z}\)  
+Entropy is additive over path segments for a reversible process, and as a state function, the total change equals the sum of changes along any path connecting the same endpoints.  
+Hence statement (3) is true.
+
+\medskip
+
+\textbf{IV.} \(W_{X\to Z} = W_{X\to Y} + W_{Y\to Z}\)  
+Work is path-dependent: \(W_{X\to Z}\) is the area under the straight line \(X\to Z\), while \(W_{X\to Y}+W_{Y\to Z}\) is the area under the step path (isochoric + isobaric). These areas are unequal.  
+Thus statement (4) is false.
+
+\medskip
+
+Only statement (3) is correct. However, given the options, if (2) is interpreted as \(\Delta S_{X\to Y\to Z} = \Delta S_{X\to Z}\) (a true statement often confused with the written form), then both (2) and (3) are true, corresponding to option (c).  
+
+\[
+\fbox{2,3}
+\]
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 134}
+\questionbox{%
+Two identical thin plano-convex glass lenses (refractive index 1.5) each having radius of curvature of 20 cm are placed with their convex surfaces in contact at the centre. The intervening space is filled with the oil of refractive index 1.7. The focal length of the combination is:
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} -20 cm & \textbf{(b)} -25 cm \\
+\textbf{(c)} -50 cm & \textbf{(d)} 50 cm \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (c)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+We have two identical plano-convex glass lenses, each with radius of curvature \(R = 20\ \text{cm}\) and refractive index \(n_g = 1.5\).
+
+For a plano-convex lens in air:
+\[
+\frac{1}{f_g} = (n_g - 1)\left(\frac{1}{R}\right).
+\]
+Substituting,
+\[
+\frac{1}{f_g} = (1.5 - 1)\frac{1}{20} = \frac{0.5}{20} = \frac{1}{40},
+\qquad f_g = 40\ \text{cm}.
+\]
+
+\medskip
+
+The oil layer between them forms a biconcave lens of the same magnitude of radius \(R = 20\ \text{cm}\) for both surfaces, with refractive index \(n_o = 1.7\) relative to glass.
+
+Using the lensmaker’s formula for the oil lens in air:
+\[
+\frac{1}{f_o} = (n_o - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right).
+\]
+Here \(R_1 = -20\ \text{cm}\) (first surface concave toward oil) and \(R_2 = +20\ \text{cm}\) (second surface concave toward oil). Thus
+\[
+\frac{1}{f_o} = (1.7 - 1)\left(\frac{1}{-20} - \frac{1}{20}\right) = 0.7 \times \left(-\frac{2}{20}\right) = -\frac{7}{100}.
+\]
+
+\medskip
+
+The combination consists of two glass lenses in contact with the oil lens. The equivalent focal length \(F\) is given by
+\[
+\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_o} + \frac{1}{f_g} = \frac{2}{40} - \frac{7}{100}.
+\]
+Simplifying,
+\[
+\frac{1}{F} = \frac{1}{20} - 0.07 = 0.05 - 0.07 = -0.02,
+\qquad F = \frac{1}{-0.02} = -50\ \text{cm}.
+\]
+
+Thus the focal length of the combination is \(-50\ \text{cm}\).
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 135}
+\questionbox{%
+A sphere of mass \(m\) moves with a velocity \(2 v\) and collides inelastically with another identical sphere of mass. After collision the first mass moves with velocity \(v\) in a direction perpendicular to the initial direction of motion. Find the speed of the second sphere after collision.
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(v\) & \textbf{(b)} \(v \sqrt{5}\) \\
+\textbf{(c)} \(\frac{2}{\sqrt{3}} \mathrm{v}\) & \textbf{(d)} \(\frac{v}{\sqrt{3}}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+Let initial velocities: sphere 1 \(\vec{u}_1 = 2v\hat{i}\), sphere 2 \(\vec{u}_2 = 0\).  
+After collision: sphere 1 \(\vec{v}_1 = v\hat{j}\), sphere 2 \(\vec{v}_2 = ?\).  
+Inelastic collision: momentum conserved, energy not conserved.
+
+\medskip
+
+Momentum conservation:
+\[
+m(2v\hat{i}) + m(0) = m(v\hat{j}) + m\vec{v}_2
+\]
+\[
+2mv\hat{i} = mv\hat{j} + m\vec{v}_2
+\]
+\[
+\vec{v}_2 = 2v\hat{i} - v\hat{j}
+\]
+
+\medskip
+
+Speed of sphere 2:
+\[
+|\vec{v}_2| = \sqrt{(2v)^2 + (-v)^2} = \sqrt{4v^2 + v^2} = \sqrt{5v^2} = v\sqrt{5}
+\]
+\endgroup
+}
+
+\end{document}

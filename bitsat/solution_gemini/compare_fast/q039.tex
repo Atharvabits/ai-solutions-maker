@@ -1,0 +1,54 @@
+% Question 39 — gemini-2.5-flash (formatter LLM)
+% Stem images: 0
+
+The given series is an arithmetico-geometric progression (AGP):
+\[
+S = 1 + 4x + 7x^2 + 10x^3 + \dots
+\]
+The arithmetic progression (AP) part has first term \(a = 1\) and common difference \(d = 3\). The geometric progression (GP) part has common ratio \(r = x\).
+
+The sum to infinity of an AGP is:
+\[
+S = \frac{a}{1 - r} + \frac{dr}{(1 - r)^2}
+\]
+Substituting \(a = 1\), \(d = 3\), and \(r = x\):
+\[
+S = \frac{1}{1 - x} + \frac{3x}{(1 - x)^2}
+\]
+Combine the terms:
+\[
+S = \frac{(1 - x) + 3x}{(1 - x)^2} = \frac{1 + 2x}{(1 - x)^2}
+\]
+
+Given \(S = \frac{35}{16}\):
+\[
+\frac{35}{16} = \frac{1 + 2x}{(1 - x)^2}
+\]
+Cross-multiply:
+\[
+35(1 - x)^2 = 16(1 + 2x)
+\]
+Expand and simplify:
+\[
+35(1 - 2x + x^2) = 16 + 32x
+\]
+\[
+35 - 70x + 35x^2 = 16 + 32x
+\]
+Rearrange into a quadratic equation:
+\[
+35x^2 - 102x + 19 = 0
+\]
+
+Solve using the quadratic formula:
+\[
+x = \frac{102 \pm \sqrt{(-102)^2 - 4(35)(19)}}{2(35)} = \frac{102 \pm \sqrt{7744}}{70} = \frac{102 \pm 88}{70}
+\]
+Two possible solutions:
+\[
+x_1 = \frac{102 + 88}{70} = \frac{19}{7}, \quad x_2 = \frac{102 - 88}{70} = \frac{1}{5}
+\]
+Since \(|x| < 1\), the valid solution is:
+\[
+x = \frac{1}{5}
+\]

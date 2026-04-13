@@ -1,0 +1,62 @@
+% Question 91 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 1
+
+To determine the correct set of choices, we analyze each statement based on the provided \(P-V\) diagram for an ideal gas.
+
+\medskip
+\textbf{Statement (1):} \(W_{X \to Y \to Z} = W_{X \to Y}\)
+
+The total work done along the path \(X \to Y \to Z\) is the sum of the work done in each step:
+\[
+W_{X \to Y \to Z} = W_{X \to Y} + W_{Y \to Z}.
+\]
+In the process \(Y \to Z\), the volume remains constant (isochoric process), so \(dV = 0\) and
+\[
+W_{Y \to Z} = \int P \, dV = 0.
+\]
+Therefore,
+\[
+W_{X \to Y \to Z} = W_{X \to Y}.
+\]
+\textbf{TRUE}
+
+\medskip
+\textbf{Statement (2):} \(\Delta S_{X \to Y \to Z} = \Delta S_{X \to Y}\)
+
+Entropy \(S\) is a state function, meaning its change depends only on the initial and final states.
+\[
+\Delta S_{X \to Y \to Z} = S_Z - S_X, \qquad \Delta S_{X \to Y} = S_Y - S_X.
+\]
+Since state \(Y\) and state \(Z\) have different pressures at the same volume, they are different thermodynamic states with different entropies (\(S_Y \neq S_Z\)). Thus,
+\[
+\Delta S_{X \to Y \to Z} \neq \Delta S_{X \to Y}.
+\]
+\textbf{FALSE}
+
+\medskip
+\textbf{Statement (3):} \(\Delta S_{X \to Z} = \Delta S_{X \to Y} + \Delta S_{Y \to Z}\)
+
+As entropy is a state function, the change in entropy for a direct path \(X \to Z\) is identical to the sum of changes along any segmented path connecting the same two points:
+\[
+\Delta S_{X \to Y} + \Delta S_{Y \to Z} = (S_Y - S_X) + (S_Z - S_Y) = S_Z - S_X = \Delta S_{X \to Z}.
+\]
+\textbf{TRUE}
+
+\medskip
+\textbf{Statement (4):} \(W_{X \to Z} = W_{X \to Y} + W_{Y \to Z}\)
+
+Work \(W\) is a path function, meaning it depends on the specific path taken between states. On a \(P-V\) diagram, work is represented by the area under the curve. The area under the direct path \(X \to Z\) (a trapezoid) is clearly different from the area under the path \(X \to Y \to Z\) (a rectangle). Thus,
+\[
+W_{X \to Z} \neq W_{X \to Y \to Z}.
+\]
+\textbf{FALSE}
+
+\medskip
+Comparing the true statements (1 and 3) with the given options:
+\begin{itemize}
+    \item[(a)] 1, 2
+    \item[(b)] 1, 3
+    \item[(c)] 2, 3
+    \item[(d)] 1, 2, 3
+\end{itemize}
+(b)

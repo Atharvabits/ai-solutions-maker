@@ -1,0 +1,42 @@
+% Question 1 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\medskip\noindent\textbf{Insight --- Geometric Constraints}
+A plane is uniquely determined by a point and two non-parallel vectors that lie within or are parallel to it. In this problem, the plane contains the first line, meaning it must pass through the point $(1, 2, 3)$ and its normal must be perpendicular to the line's direction vector $\vec{d_1} = \langle 1, 2, 3 \rangle$. Furthermore, because the plane is parallel to the second line, its normal must also be perpendicular to the second line's direction vector $\vec{d_2} = \langle 1, 1, 4 \rangle$. The cross product of these two direction vectors will yield the normal to the required plane.
+
+\medskip\noindent\textbf{Standard --- Vector Cross Product Method}
+First, we identify the key components from the given symmetric equations of the lines.
+For the line $\frac{x-1}{1}=\frac{y-2}{2}=\frac{z-3}{3}$, a point on the line is $A(1, 2, 3)$ and its direction vector is $\vec{d_1} = \hat{i} + 2\hat{j} + 3\hat{k}$.
+For the line $\frac{x}{1}=\frac{y}{1}=\frac{z}{4}$, the direction vector is $\vec{d_2} = \hat{i} + \hat{j} + 4\hat{k}$.
+
+The normal vector $\vec{n}$ to the plane is perpendicular to both $\vec{d_1}$ and $\vec{d_2}$:
+\begin{align*}
+\vec{n} &= \vec{d_1} \times \vec{d_2} \\
+&= \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} \\
+&= \hat{i}(8-3) - \hat{j}(4-3) + \hat{k}(1-2) \\
+&= 5\hat{i} - \hat{j} - \hat{k}
+\end{align*}
+The equation of the plane passing through $A(1, 2, 3)$ with normal vector $\vec{n} = \langle 5, -1, -1 \rangle$ is:
+\begin{align*}
+5(x-1) - 1(y-2) - 1(z-3) &= 0 \\
+5x - 5 - y + 2 - z + 3 &= 0 \\
+5x - y - z &= 0
+\end{align*}
+Now, we test the given points against this equation:
+(a) For $(1, 0, 5)$: $5(1) - 0 - 5 = 0$. This point lies on the plane.
+(b) For $(0, 3, -5)$: $5(0) - 3 - (-5) = 2 \neq 0$.
+(c) For $(-1, -3, 0)$: $5(-1) - (-3) - 0 = -2 \neq 0$.
+(d) For $(1, -2, 5)$: $5(1) - (-2) - 5 = 2 \neq 0$.
+
+\medskip\noindent\textbf{Quick --- Determinant Approach}
+In competitive exams, you can write the equation of a plane containing a point $(x_1, y_1, z_1)$ and parallel to vectors $\langle a_1, b_1, c_1 \rangle$ and $\langle a_2, b_2, c_2 \rangle$ directly using a determinant:
+\[ \begin{vmatrix} x-1 & y-2 & z-3 \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} = 0 \]
+Expanding along the first row:
+\[ (x-1)(8-3) - (y-2)(4-3) + (z-3)(1-2) = 0 \]
+\[ 5(x-1) - (y-2) - (z-3) = 0 \implies 5x - y - z = 0 \]
+Substituting the coordinates of option (a), $(1, 0, 5)$, we get $5(1) - 0 - 5 = 0$, confirming the result immediately.
+
+\medskip\noindent\textbf{Traps --- Point Confusion}
+A common mistake is using the point $(0, 0, 0)$ from the second line in the plane equation. While the plane is parallel to the second line, it does not necessarily contain it. Only the direction vector of the second line should be used. Another trap is a sign error during the cross product calculation, specifically for the $\hat{j}$ component. Always double-check the constant term of your plane equation by plugging the point $(1, 2, 3)$ back in to ensure $5(1) - 2 - 3 = 0$.
+
+$\boxed{\text{Answer: (a)}}$

@@ -1,0 +1,44 @@
+% Question 39 — gemini-3.1-flash-lite-preview (formatter LLM)
+% Stem images: 0
+
+Let \(S = 1 + 4x + 7x^2 + 10x^3 + \dots\)  
+This is an arithmetico-geometric series with \(a=1\), \(d=3\), \(r=x\).  
+
+The sum to infinity is given by:
+\[
+S = \frac{a}{1-r} + \frac{dr}{(1-r)^2}
+\]
+Given \(S = \frac{35}{16}\), we have:
+\[
+\frac{1}{1-x} + \frac{3x}{(1-x)^2} = \frac{35}{16}
+\]
+\[
+\frac{1-x+3x}{(1-x)^2} = \frac{35}{16} \quad \Rightarrow \quad \frac{1+2x}{(1-x)^2} = \frac{35}{16}
+\]
+\[
+16(1+2x) = 35(1-2x+x^2)
+\]
+\[
+16 + 32x = 35 - 70x + 35x^2
+\]
+\[
+35x^2 - 102x + 19 = 0
+\]
+
+Using the quadratic formula:
+\[
+x = \frac{102 \pm \sqrt{102^2 - 4(35)(19)}}{2(35)} = \frac{102 \pm \sqrt{10404 - 2660}}{70}
+\]
+\[
+x = \frac{102 \pm \sqrt{7744}}{70} = \frac{102 \pm 88}{70}
+\]
+
+Solutions:
+\[
+x_1 = \frac{190}{70} = \frac{19}{7} \quad (\text{rejected as } |x|<1)
+\]
+\[
+x_2 = \frac{14}{70} = \frac{1}{5}
+\]
+
+Thus, \(x = \frac{1}{5}\).

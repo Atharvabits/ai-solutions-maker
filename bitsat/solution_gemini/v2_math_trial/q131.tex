@@ -1,0 +1,43 @@
+% Question 131 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\medskip\noindent\textbf{Insight --- Dominance of Linear Terms}
+The examiner is testing your understanding of limits involving sequences that oscillate but are bounded. In the expression $\frac{-3n + (-1)^n}{4n - (-1)^n}$, we have two types of terms: those that grow linearly with $n$ (the $-3n$ and $4n$) and those that oscillate between $-1$ and $1$ (the $(-1)^n$). As $n$ approaches infinity, the linear terms become infinitely large, while the oscillating terms remain trapped in a tiny interval. In the "tug-of-war" of the limit, the terms with the highest power of $n$ always win.
+
+\medskip\noindent\textbf{Standard --- Algebraic Simplification}
+To evaluate the limit rigorously, we divide both the numerator and the denominator by the highest power of $n$ present in the expression, which is $n^1$.
+\begin{align*}
+L &= \lim_{n \rightarrow \infty} \frac{-3n + (-1)^n}{4n - (-1)^n} \\
+&= \lim_{n \rightarrow \infty} \frac{\frac{-3n}{n} + \frac{(-1)^n}{n}}{\frac{4n}{n} - \frac{(-1)^n}{n}} \\
+&= \lim_{n \rightarrow \infty} \frac{-3 + \frac{(-1)^n}{n}}{4 - \frac{(-1)^n}{n}}
+\end{align*}
+Now, we examine the term $\frac{(-1)^n}{n}$. We know that $-1 \le (-1)^n \le 1$ for all $n \in \mathbb{N}$. Dividing by $n$ (where $n > 0$), we get:
+\[
+-\frac{1}{n} \le \frac{(-1)^n}{n} \le \frac{1}{n}
+\]
+As $n \rightarrow \infty$, both $-\frac{1}{n} \rightarrow 0$ and $\frac{1}{n} \rightarrow 0$. By the \textbf{Squeeze Theorem} (or Sandwich Theorem), we conclude:
+\[
+\lim_{n \rightarrow \infty} \frac{(-1)^n}{n} = 0
+\]
+Substituting this back into our simplified expression:
+\[
+L = \frac{-3 + 0}{4 - 0} = -\frac{3}{4}
+\]
+
+\medskip\noindent\textbf{Quick --- Subsequence Verification}
+In competitive exams, if you suspect a limit might not exist due to oscillation, check the two main subsequences: $n$ is even and $n$ is odd.
+If $n = 2k$ (even):
+\[
+L_{\text{even}} = \lim_{k \rightarrow \infty} \frac{-3(2k) + 1}{4(2k) - 1} = \lim_{k \rightarrow \infty} \frac{-6k + 1}{8k - 1} = -\frac{6}{8} = -\frac{3}{4}
+\]
+If $n = 2k+1$ (odd):
+\[
+L_{\text{odd}} = \lim_{k \rightarrow \infty} \frac{-3(2k+1) - 1}{4(2k+1) + 1} = \lim_{k \rightarrow \infty} \frac{-6k - 4}{8k + 5} = -\frac{6}{8} = -\frac{3}{4}
+\]
+Since both subsequences converge to the same value, the limit exists and is equal to that value.
+
+\medskip\noindent\textbf{Traps --- The "Oscillation" Distraction}
+A common mistake is to see the $(-1)^n$ and immediately assume the limit does not exist (DNE) because $(-1)^n$ itself does not converge. However, a limit fails to exist only if the oscillation is "large" enough to affect the final ratio. Here, the oscillation is "damped" by the $n$ in the denominator. Another trap is represented in option (b), which suggests the limit depends on parity. As shown in the subsequence method, while the values for even and odd $n$ are slightly different for finite $n$, they converge to the exact same point at infinity.
+
+\medskip
+$\boxed{\text{Answer: (a)}}$

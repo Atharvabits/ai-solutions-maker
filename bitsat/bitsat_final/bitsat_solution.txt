@@ -1,0 +1,85 @@
+
+[START]
+Question [1] [singlecorrect]
+
+[solution] answerkey - (a)
+Plane \(P\) contains line \(\mathrm{L}_1: \frac{\mathrm{x}-1}{1}=\frac{\mathrm{y}-2}{2}=\frac{\mathrm{z}-3}{3}\)
+and is parallel to line \(\mathrm{L}_2: \frac{\mathrm{x}}{1}=\frac{\mathrm{y}}{1}=\frac{\mathrm{z}}{4}\)
+⇒ d.r. of normal to \(\mathrm{P} \equiv\left|\begin{array}{lll}\mathrm{i} & \mathrm{j} & \mathrm{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4\end{array}\right|=5 \mathrm{i}-\mathrm{j}-\mathrm{k}\)
+Equation of \(P\) is \(5 x-y-z+d=0\)
+But \(P\) passes through \((1,2,3)\)
+\(\Rightarrow d=0\)
+Eq. of \(P\) is \(5 x-y-z=0\)
+Clearly,Point \((1,0,5)\) satisfies it
+[END]
+
+[START]
+Question [2] [singlecorrect]
+
+[solution] answerkey - (c)
+The feasible region is \(O A B C\).
+<img src="images/1.png"> 
+At \(A(5,0), z=45\)
+At \(\quad B(3,4), z=27+52=79\)
+At \(\quad C(0,6), z=78\)
+∴ Maximum value of \(z\) is 79.
+[END]
+
+[START]
+Question [3] [singlecorrect]
+
+[solution] answerkey - (a)
+The given differential equation is \(\frac{d y}{d x}-y=\cos x-\sin x\)
+Integrating factor
+\(\begin{aligned}
+& I F=e^{-x} \\
+& \therefore y e^{-x}=\int e^{-x}(\cos x-\sin x) d x
+\end{aligned}\)
+Put \(-x=t\)
+\(\Rightarrow y e^{-x}=-\int e^t(\cos t+\sin t) d t\)
+Integrating by parts-
+\(y e^{-x}=e^{-x} \sin x+C\)
+<img src="images/2.png"> 
+Since, \(y\) is bounded when
+\(\begin{gathered}
+x \rightarrow \infty \\
+\Rightarrow C=0
+\end{gathered}\)
+\(\therefore y=\sin x\)
+So, Area \(=\int_0^{\pi / 4}(\cos x-\sin x) d x=\sqrt{2}-1\)
+[END]
+
+[START]
+Question [4] [singlecorrect]
+
+[solution] answerkey - (b)
+\(\begin{aligned}
+& \cot ^{-1} \frac{5}{\sqrt{3}}+\cot ^{-1} \frac{9}{\sqrt{3}}+\cot ^{-1} \frac{15}{\sqrt{3}}+\cot ^{-1} \frac{23}{\sqrt{3}}+\ldots. \infty \\
+& =\tan ^{-1}\left(\frac{\frac{2}{\sqrt{3}}-\frac{1}{\sqrt{3}}}{1+\frac{2}{\sqrt{3}} \times \frac{1}{\sqrt{3}}}\right)+\tan ^{-1}\left(\frac{\frac{3}{\sqrt{3}}-\frac{2}{\sqrt{3}}}{1+\frac{3}{\sqrt{3}} \times \frac{2}{\sqrt{3}}}\right)+\ldots..+\ldots.+\tan ^{-1}\left(\frac{\frac{n+1}{\sqrt{3}}-\frac{n}{\sqrt{3}}}{1+\frac{n+1}{\sqrt{3}} \times \frac{n}{\sqrt{3}}}\right)+\ldots. \\
+& =\left(\tan \frac{2}{\sqrt{3}}-\tan ^{-1} \frac{1}{\sqrt{3}}\right)+\left(\tan ^{-1} \frac{3}{\sqrt{3}}-\tan ^{-1} \frac{2}{\sqrt{3}}\right)+\left(\tan ^{-1} \frac{4}{\sqrt{3}}-\tan ^{-1} \frac{3}{\sqrt{3}}\right)+\ldots..+\left(\tan ^{-1} \frac{n+1}{\sqrt{3}}-\tan ^{-1} \frac{n}{\sqrt{3}}\right) \\
+& \Rightarrow S_n=\tan ^{-1} \frac{n+1}{\sqrt{3}}-\tan ^{-1} \frac{1}{\sqrt{3}} \\
+& S_{\infty}=\frac{\pi}{2}-\frac{\pi}{6}=\frac{\pi}{3}
+\end{aligned}\)
+[END]
+
+[START]
+Question [5] [singlecorrect]
+
+[solution] answerkey - (b)
+\(\overrightarrow{O A}=4 \hat{i}+7 \hat{j}+8 \hat{k}, \overrightarrow{O B}=2 \hat{i}+3 \hat{j}+4 \hat{k}\)
+<img src="images/11.png"> 
+And \(\overrightarrow{O C}=2 \hat{i}+5 \hat{j}+7 \hat{k}\),
+\(\begin{aligned}
+& \therefore \overrightarrow{A B}=-2 \hat{i}-4 \hat{j}-4 \hat{k} \\
+& \Rightarrow|\overrightarrow{A B}|=6
+\end{aligned}\)
+And \(\overrightarrow{A C}=-2 \hat{i}-2 \hat{j}-\hat{k}\)
+\(\Rightarrow|\overrightarrow{A C}|=3\)
+Now, \(\overrightarrow{A D}=\frac{2 \overrightarrow{A C}+\overrightarrow{A B}}{3}\)
+\(\begin{aligned}
+& \Rightarrow \overrightarrow{A D}=\frac{-4 \hat{i}-4 \hat{j}-2 \hat{k}-2 \hat{i}}{3} \\
+& \Rightarrow \overrightarrow{A D}=\frac{1}{3}(-6 \hat{i}-8 \hat{j}-6 \hat{k})
+\end{aligned}\)
+Hence, the length of internal bisector of \(\angle A=\frac{2}{3} \sqrt{34}\)
+[END]
+

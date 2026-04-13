@@ -1,0 +1,93 @@
+% Question 39 — gemini-3.1-flash-lite-preview (formatter LLM)
+% Stem images: 0
+
+Let the sum of the infinite series be \(S\).
+
+\[
+S = 1 + 4x + 7x^2 + 10x^3 + \dots
+\]
+
+This is an arithmetico‑geometric series where the arithmetic part is \(1, 4, 7, 10, \dots\) (common difference \(d=3\)) and the geometric part is \(1, x, x^2, x^3, \dots\) (common ratio \(r=x\)).
+
+Multiply \(S\) by \(x\):
+
+\[
+xS = x + 4x^2 + 7x^3 + \dots
+\]
+
+Subtract \(xS\) from \(S\):
+
+\begin{align*}
+S - xS &= 1 + (4x - x) + (7x^2 - 4x^2) + (10x^3 - 7x^3) + \dots \\[2pt]
+S(1 - x) &= 1 + 3x + 3x^2 + 3x^3 + \dots
+\end{align*}
+
+The terms after the first term form an infinite geometric series with first term \(a = 3x\) and common ratio \(r = x\):
+
+\[
+S(1 - x) = 1 + \frac{3x}{1 - x}.
+\]
+
+Simplify the right side:
+
+\[
+S(1 - x) = \frac{1 - x + 3x}{1 - x} = \frac{1 + 2x}{1 - x}.
+\]
+
+Hence
+
+\[
+S = \frac{1 + 2x}{(1 - x)^2}.
+\]
+
+\medskip
+
+Given \(S = \dfrac{35}{16}\):
+
+\[
+\frac{1 + 2x}{(1 - x)^2} = \frac{35}{16}.
+\]
+
+Cross‑multiply:
+
+\[
+16(1 + 2x) = 35(1 - 2x + x^2).
+\]
+
+Expand and simplify:
+
+\begin{align*}
+16 + 32x &= 35 - 70x + 35x^2, \\[2pt]
+0 &= 35x^2 - 102x + 19.
+\end{align*}
+
+Solve the quadratic equation using the quadratic formula \(x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}\):
+
+\[
+x = \frac{102 \pm \sqrt{(-102)^2 - 4(35)(19)}}{2(35)}.
+\]
+
+Compute the discriminant:
+
+\[
+\sqrt{10404 - 2660} = \sqrt{7744} = 88.
+\]
+
+Thus
+
+\[
+x = \frac{102 \pm 88}{70}.
+\]
+
+Two possible values for \(x\):
+
+\[
+x = \frac{102 + 88}{70} = \frac{190}{70} = \frac{19}{7} \quad (\text{Rejected, since } |x| < 1),
+\]
+\[
+x = \frac{102 - 88}{70} = \frac{14}{70} = \frac{1}{5}.
+\]
+
+\medskip
+
+The value of \(x\) is \(\dfrac{1}{5}\).

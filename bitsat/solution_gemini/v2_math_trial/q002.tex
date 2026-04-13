@@ -1,0 +1,45 @@
+% Question 2 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\medskip\noindent\textbf{Insight --- The Geometry of Optimization}
+This is a classic Linear Programming Problem (LPP). The objective function $z = 9x + 13y$ represents a family of parallel lines. As we increase $z$, the line moves further from the origin. Since the constraints define a convex polygonal region (the feasible region) and the objective function is linear, the Fundamental Theorem of Linear Programming guarantees that the maximum value must occur at one of the corner points (vertices) of this region. The examiner has placed the objective function's slope very close to one of the constraint's slopes, so we must be precise with our vertex calculations.
+
+\medskip\noindent\textbf{Standard --- Corner Point Analysis}
+First, we identify the feasible region by plotting the boundary lines and applying the inequalities:
+\begin{enumerate}
+    \item \textbf{Line 1}: $2x + 3y = 18$. The intercepts are $(9, 0)$ and $(0, 6)$.
+    \item \textbf{Line 2}: $2x + y = 10$. The intercepts are $(5, 0)$ and $(0, 10)$.
+    \item \textbf{Non-negativity}: $x \geq 0$, $y \geq 0$ restricts us to the first quadrant.
+\end{enumerate}
+The feasible region is the intersection of the half-planes $2x + 3y \leq 18$ and $2x + y \leq 10$ in the first quadrant. To find the vertices, we look at the intersection of these boundaries:
+\begin{itemize}
+    \item The origin: $(0, 0)$.
+    \item Intersection of $2x + y = 10$ and the $x$-axis: $(5, 0)$. Note that $(9, 0)$ is outside the region because it violates $2x + y \leq 10$.
+    \item Intersection of $2x + 3y = 18$ and the $y$-axis: $(0, 6)$. Note that $(0, 10)$ is outside the region because it violates $2x + 3y \leq 18$.
+    \item Intersection of the two lines:
+    \begin{align*}
+    2x + 3y &= 18 \\
+    2x + y &= 10
+    \end{align*}
+    Subtracting the second equation from the first gives $2y = 8$, so $y = 4$. Substituting $y = 4$ into $2x + y = 10$ gives $2x + 4 = 10 \implies 2x = 6 \implies x = 3$. The intersection point is $(3, 4)$.
+\end{itemize}
+Now, we evaluate the objective function $z = 9x + 13y$ at each vertex:
+\begin{itemize}
+    \item At $(0, 0)$: $z = 9(0) + 13(0) = 0$
+    \item At $(5, 0)$: $z = 9(5) + 13(0) = 45$
+    \item At $(0, 6)$: $z = 9(0) + 13(6) = 78$
+    \item At $(3, 4)$: $z = 9(3) + 13(4) = 27 + 52 = 79$
+\end{itemize}
+Comparing these values, the maximum value is $79$.
+
+\medskip\noindent\textbf{Quick --- Slope Comparison Method}
+We can predict the optimal vertex by comparing the slope of the objective function with the slopes of the constraints.
+The slope of $z = 9x + 13y$ is $m_z = -\frac{9}{13} \approx -0.692$.
+The slope of $L_1: 2x + 3y = 18$ is $m_1 = -\frac{2}{3} \approx -0.667$.
+The slope of $L_2: 2x + y = 10$ is $m_2 = -2$.
+Since $m_2 < m_z < m_1$ (specifically, $-2 < -0.692 < -0.667$), the objective function line is "trapped" between the slopes of the two constraints. In a maximization problem with $\leq$ constraints, this configuration almost always points to the intersection of the two lines as the optimal solution. Calculating $z$ at $(3, 4)$ gives $79$, which is slightly higher than the value at the $y$-intercept $(0, 6)$, where $z = 78$. This confirms our intuition.
+
+\medskip\noindent\textbf{Traps --- The "Almost" Vertex}
+A common mistake is to assume the maximum occurs at one of the axis intercepts without checking the intersection point. Here, the value at $(0, 6)$ is $78$, which is very close to $79$. If a student makes a small arithmetic error while solving the system of equations or evaluating $z(3, 4)$, they might be tempted to pick $81$ (option b) or stick with $78$ if it were an option. Always verify the feasibility of your points; for instance, $(0, 10)$ and $(9, 0)$ are intercepts of the individual lines but lie outside the shared feasible region.
+
+$\boxed{\text{Answer: (c)}}$

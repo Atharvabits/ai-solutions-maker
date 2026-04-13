@@ -1,0 +1,339 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{mathtools}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\graphicspath{{../../images/}}
+\setlength{\parindent}{0pt}
+\setlist{itemsep=0.35em, parsep=0.25em, topsep=0.35em}
+\allowdisplaybreaks
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\textbf{BITSAT --- Selected Solutions}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\questionbox}[1]{#1}
+\newcommand{\solutionbox}[1]{#1}
+
+\title{\textbf{BITSAT --- Selected Solutions}\\[0.3em]\large gemini-3.1-flash-lite-preview + OpenRouter layout}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\section*{Question 39}
+\questionbox{%
+If the sum to infinity of the series \(1+4 x+7 x^2+10 x^3+\) \(\_\_\_\_\) is \(\frac{35}{16}\), where \(|x|<1\), then \(x\) is equal to
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(\frac{19}{7}\) & \textbf{(b)} \(\frac{1}{5}\) \\
+\textbf{(c)} \(\frac{1}{4}\) & \textbf{(d)} \(\frac{4}{7}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+Let \(S = 1 + 4x + 7x^2 + 10x^3 + \dots\)  
+This is an arithmetico-geometric series with \(a=1\), \(d=3\), \(r=x\).  
+
+The sum to infinity is given by:
+\[
+S = \frac{a}{1-r} + \frac{dr}{(1-r)^2}
+\]
+Given \(S = \frac{35}{16}\), we have:
+\[
+\frac{1}{1-x} + \frac{3x}{(1-x)^2} = \frac{35}{16}
+\]
+\[
+\frac{1-x+3x}{(1-x)^2} = \frac{35}{16} \quad \Rightarrow \quad \frac{1+2x}{(1-x)^2} = \frac{35}{16}
+\]
+\[
+16(1+2x) = 35(1-2x+x^2)
+\]
+\[
+16 + 32x = 35 - 70x + 35x^2
+\]
+\[
+35x^2 - 102x + 19 = 0
+\]
+
+Using the quadratic formula:
+\[
+x = \frac{102 \pm \sqrt{102^2 - 4(35)(19)}}{2(35)} = \frac{102 \pm \sqrt{10404 - 2660}}{70}
+\]
+\[
+x = \frac{102 \pm \sqrt{7744}}{70} = \frac{102 \pm 88}{70}
+\]
+
+Solutions:
+\[
+x_1 = \frac{190}{70} = \frac{19}{7} \quad (\text{rejected as } |x|<1)
+\]
+\[
+x_2 = \frac{14}{70} = \frac{1}{5}
+\]
+
+Thus, \(x = \frac{1}{5}\).
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 47}
+\questionbox{%
+A piece of blue glass heated to a high temperature and a piece of red glass at room temperature are taken inside a dimly-lit room. Then,
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} The blue piece will look blue and the red piece will look red as usual & \textbf{(b)} The red piece will look brighter red and the blue piece will look ordinary blue \\
+\textbf{(c)} The blue will look brighter as compared to the red piece & \textbf{(d)} Both the pieces will look equal red \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (c)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\textbf{Kirchhoff's Law of radiation:} Good absorbers are good emitters at the same temperature.
+
+\medskip
+The blue glass piece is heated to a high temperature, so it emits thermal radiation (incandescence) across a broad spectrum, including red wavelengths.
+
+The red glass piece is at room temperature and does not emit significant thermal radiation; it is only visible by reflected light.
+
+\medskip
+In a dimly-lit room:
+\begin{itemize}
+    \item The blue glass piece emits its own light due to its high temperature, making it appear brighter.
+    \item The red glass piece remains relatively dark or shows only its natural color from ambient light.
+\end{itemize}
+
+Thus, the heated blue piece appears brighter than the red piece.
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 86}
+\questionbox{%
+Terpinen-4-ol is an active ingredient in tea tree oil has the following structure
+
+\begin{center}
+\includegraphics[width=0.18\linewidth]{42.png}
+\end{center}
+>
+The correct observations for terpinen-4-ol is/are
+I. It rotates the plane of plane polarized light.
+II. It reacts with Baeyer's reagent to form form a triol
+III. On reaction with NaBr and \(\mathrm{H}_2 \mathrm{SO}_4\), it gives a di bromo compound
+IV. On ozonolysis it gives a compound with molecular formula \(\mathrm{C}_{10} \mathrm{H}_{18} \mathrm{O}_3\)
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} I, II, III and IV & \textbf{(b)} I, III and IV \\
+\textbf{(c)} II and III & \textbf{(d)} III and IV \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (a)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\begin{itemize}
+\item Structure: 1-isopropyl-4-methylcyclohex-3-en-1-ol, $\text{C}_{10}\text{H}_{18}\text{O}$.
+
+\item I. Chiral center at C4 (bearing -OH and isopropyl group): optically active. (\textbf{True})
+
+\item II. Baeyer's reagent ($\text{KMnO}_4/\text{OH}^-$) reacts with the double bond to form a diol; the molecule already has an -OH, so it forms a triol. (\textbf{True})
+
+\item III. $\text{NaBr} + \text{H}_2\text{SO}_4$ generates $\text{HBr}$, which adds to the double bond to form a monobromo compound. (\textbf{False})
+
+\item IV. Ozonolysis ($\text{O}_3, \text{Zn/H}_2\text{O}$) cleaves the $\text{C=C}$ bond:
+\[
+\text{C}_{10}\text{H}_{18}\text{O} + \text{O}_3 \rightarrow \text{C}_{10}\text{H}_{18}\text{O}_3 \quad \text{(a keto-aldehyde)} \quad (\textbf{True})
+\]
+
+\item Correct statements: I, II, IV.
+
+\item Options:
+\begin{itemize}
+\item[(a)] I, II, III, IV
+\item[(b)] I, III, IV
+\item[(c)] II, III
+\item[(d)] III, IV
+\end{itemize}
+\end{itemize}
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 91}
+\questionbox{%
+For an ideal gas, consider only \(\mathrm{P}-\mathrm{V}\) work in going from an initial state X to the final state Z. The final state Z can be reached by either of the two paths shown in the figure. Which of the following set choice is correct? (take \(\Delta \mathrm{S}\) as change in entropy and W as work done)
+
+\begin{center}
+\includegraphics[width=0.22\linewidth]{41.png}
+\end{center}
+>
+\(\begin{aligned}
+& (1) \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}} M A R \\
+& (2) \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}} \\
+& \text { (3) } \Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{z}}=\Delta \mathrm{S}_{\mathrm{x} \rightarrow \mathrm{y}}+\Delta \mathrm{S}_{\mathrm{y} \rightarrow \mathrm{z}} \\
+& \text { (4) } \mathrm{W}_{\mathrm{x} \rightarrow \mathrm{z}}=\mathrm{W}_{\mathrm{x} \rightarrow \mathrm{y}}+\mathrm{W}_{\mathrm{y} \rightarrow \mathrm{z}}
+\end{aligned}\)
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} 1,2 & \textbf{(b)} 1,3 \\
+\textbf{(c)} 2,3 & \textbf{(d)} \(1,2,3\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+Entropy (\(S\)) is a state function:
+\[
+\Delta S_{X \to Z} = \Delta S_{X \to Y} + \Delta S_{Y \to Z}
+\]
+always holds for any path. Thus, statement (3) is correct.
+
+Work (\(W\)) is a path function:
+\[
+W_{X \to Y \to Z} = W_{X \to Y} + W_{Y \to Z}
+\]
+by definition for multi-step processes. Thus, statement (4) is correct.
+
+\medskip
+Statement (1) is incorrect since:
+\[
+W_{X \to Y \to Z} = W_{X \to Y} + W_{Y \to Z} \neq W_{X \to Y}
+\]
+
+Statement (2) is incorrect because:
+\[
+\Delta S_{X \to Y \to Z} = \Delta S_{X \to Z} \neq \Delta S_{X \to Y}
+\]
+unless \(\Delta S_{Y \to Z} = 0\).
+
+\medskip
+Correct statements: (3) and (4).
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 134}
+\questionbox{%
+Two identical thin plano-convex glass lenses (refractive index 1.5) each having radius of curvature of 20 cm are placed with their convex surfaces in contact at the centre. The intervening space is filled with the oil of refractive index 1.7. The focal length of the combination is:
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} -20 cm & \textbf{(b)} -25 cm \\
+\textbf{(c)} -50 cm & \textbf{(d)} 50 cm \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (c)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\begin{align*}
+\text{Given:} \quad & n_g = 1.5, \quad n_o = 1.7, \quad R = 20\,\text{cm}. \\
+\text{Two plano-convex lenses:} \\
+P_1 = P_2 &= \frac{1}{f_g} = (n_g - 1)\left(\frac{1}{R} - 0\right) \\
+&= (0.5)\left(\frac{1}{20}\right) = \frac{1}{40}\,\text{cm}^{-1}.
+\end{align*}
+
+The oil forms a biconcave lens with radii $R_1 = -20\,\text{cm}$ and $R_2 = +20\,\text{cm}$:
+\begin{align*}
+P_o &= \frac{1}{f_o} = (n_o - 1)\left(\frac{1}{R_2} - \frac{1}{R_1}\right) \\
+&= (1.7 - 1)\left(\frac{1}{20} - \frac{-1}{20}\right) \\
+&= (0.7)\left(\frac{2}{20}\right) = \frac{1.4}{20} = \frac{7}{100}\,\text{cm}^{-1}.
+\end{align*}
+
+Total power $P = P_1 + P_2 - P_o$ (since oil lens is biconcave, its power is negative):
+\begin{align*}
+P &= \frac{1}{40} + \frac{1}{40} - \frac{7}{100} \\
+&= \frac{1}{20} - \frac{7}{100} = \frac{5 - 7}{100} = -\frac{2}{100} = -\frac{1}{50}\,\text{cm}^{-1}. \\
+F &= \frac{1}{P} = -50\,\text{cm}.
+\end{align*}
+\endgroup
+}
+
+\bigskip\bigskip
+\section*{Question 135}
+\questionbox{%
+A sphere of mass \(m\) moves with a velocity \(2 v\) and collides inelastically with another identical sphere of mass. After collision the first mass moves with velocity \(v\) in a direction perpendicular to the initial direction of motion. Find the speed of the second sphere after collision.
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.45\linewidth}p{0.45\linewidth}@{}}
+\textbf{(a)} \(v\) & \textbf{(b)} \(v \sqrt{5}\) \\
+\textbf{(c)} \(\frac{2}{\sqrt{3}} \mathrm{v}\) & \textbf{(d)} \(\frac{v}{\sqrt{3}}\) \\
+\end{tabular}
+}
+
+\vspace{2.25em}
+\solutionbox{%
+{\Large\textbf{Solution}} \hfill \textbf{Correct Answer: (b)}
+\vspace{0.5em}
+
+\begingroup
+\sloppy
+\RaggedRight
+\setlength{\parskip}{0.45em}
+\setlength{\emergencystretch}{2.5em}
+\begin{align*}
+\text{Initial momentum: } \vec{p}_i &= m(2v) \hat{i} = 2mv \hat{i} \\
+\text{Final momentum: } \vec{p}_f &= m\vec{v}_1 + m\vec{v}_2 \\
+\text{Given } \vec{v}_1 &= v \hat{j}, \text{ so } \vec{p}_f = mv \hat{j} + m\vec{v}_2 \\
+\text{Conservation of momentum: } 2mv \hat{i} &= mv \hat{j} + m\vec{v}_2 \\
+\vec{v}_2 &= 2v \hat{i} - v \hat{j} \\
+\text{Speed of second sphere: } v_2 &= \sqrt{(2v)^2 + (-v)^2} \\
+&= \sqrt{4v^2 + v^2} = \sqrt{5v^2} = v \sqrt{5}
+\end{align*}
+
+Correct option is (b).
+\endgroup
+}
+
+\end{document}

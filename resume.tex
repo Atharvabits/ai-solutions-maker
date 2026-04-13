@@ -1,0 +1,103 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Packages ----------
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+% ---------- Formatting ----------
+\setlist[itemize]{noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+% Ruled section headings (same visual as titlesec + titlerule; no extra package)
+\newcommand{\ressection}[1]{%
+  \par\vspace{6pt}%
+  {\large\bfseries #1}\par
+  \vspace{2pt}\hrule height 0.4pt\relax
+  \par\vspace{6pt}%
+}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+% ---------- Document ----------
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+    {\LARGE \textbf{Atharva Kiran Sunder}} \\
+    \vspace{2pt}
+    Full Stack Developer \\
+    \vspace{2pt}
+    Pune, Maharashtra, India \,|\, \href{mailto:atharvasunder@gmail.com}{atharvasunder@gmail.com} \,|\, +91 97643 70387 \\
+    \url{https://www.linkedin.com/in/atharva-s-6939a720b/}
+\end{center}
+
+% ---------- Education ----------
+\ressection{Education}
+\textbf{B.E.\,(Hons) Computer Science} \hfill \textit{2021 -- 2025} \\
+\textbf{BITS Pilani} K.\,K.\ Birla Goa Campus, Goa, India
+
+
+% ---------- Skills ----------
+\ressection{Technical Skills}
+\textbf{Frontend:} \textbf{React.js}, \textbf{Next.js}, \textbf{TypeScript}, Tailwind CSS, Responsive Design \;|\;
+\textbf{Backend:} \textbf{Node.js}, Python, REST APIs \;|\;
+\textbf{Databases:} \textbf{PostgreSQL}, MySQL, MongoDB, Prisma ORM \;|\;
+\textbf{Performance:} Caching, CDN, Optimization techniques \;|\;
+\textbf{DevOps \& Cloud:} \textbf{SST (IaC)}, \textbf{AWS} --- serverless \textbf{Next.js} on Lambda, \textbf{VPC} (NAT, bastion), managed \textbf{RDS PostgreSQL}, \textbf{S3}, \textbf{SES}, scheduled \textbf{Lambda} functions, multi-stage deploys \;|\;
+\textbf{Tools:} Docker, GitHub \;|\;
+\textbf{AI:} \textbf{OpenAI}/Gemini APIs
+
+% ---------- Experience ----------
+\ressection{Professional Experience}
+\textbf{Full Stack Engineer \;|\; Fiorano} \hfill \textit{July 2025 -- Present} \\
+Bangalore, India
+\begin{itemize}
+    \item Improved \textbf{dashboard UX} by redesigning \textbf{UI components} and \textbf{interaction flows}.
+    \item Built \textbf{reusable frontend components} used across multiple modules.
+    \item Contributed to \textbf{frontend architecture} for \textbf{scalable, maintainable} systems.
+    \item Integrated \textbf{APIs} and optimized \textbf{UI performance} for faster, responsive experiences.
+\end{itemize}
+
+\vspace{3pt}
+\textbf{Full Stack Developer Intern \;|\; Lemnisk} \hfill \textit{June 2024 -- December 2024} \\
+Bangalore, India
+\begin{itemize}
+    \item Developed \textbf{responsive frontend} components using modern \textbf{JavaScript} frameworks.
+    \item Built user-facing features with focus on \textbf{usability} and \textbf{performance}.
+    \item Wrote UI test cases using \textbf{Jest} and \textbf{Selenium} for reliability.
+    \item Optimized \textbf{backend queries} to support efficient \textbf{frontend data flow}.
+\end{itemize}
+
+% ---------- Projects ----------
+\ressection{Projects}
+
+\textbf{\href{https://learn.phodu.club}{Phodu Club}} | Next.js 15, React 19, TypeScript, PostgreSQL, SST, AWS (Lambda, RDS, S3, VPC, SES) \hfill \textit{Dates active} \;|\; \href{https://learn.phodu.club}{\textit{learn.phodu.club}}
+\begin{itemize}
+\item Engineered a \textbf{full-stack serverless} ed-tech platform leveraging \textbf{Next.js 15} and \textbf{SST}, scaling to \textbf{37{,}741+ learners} across \textbf{9} national exam verticals and \textbf{18} published test series, with \textbf{DRM}-protected video delivery and \textbf{Juspay} payment orchestration (coupons, bundles, and upgrades).
+\item Owned \textbf{cloud infrastructure as code} with \textbf{SST} on \textbf{AWS}: \textbf{VPC} networking (NAT, bastion access), \textbf{RDS PostgreSQL} (managed DB, backups, monitoring), \textbf{S3} for media with CORS, \textbf{SES} for email, and \textbf{Lambda}-backed APIs plus \textbf{cron} jobs; tuned serverless \textbf{Next.js} capacity (warm pools, concurrency) for exam-traffic spikes and safe multi-stage releases (preview vs production).
+\item Developed a \textbf{data-driven AI} test analysis engine using \textbf{OpenAI} for personalized performance feedback, integrated with a \textbf{Drizzle ORM} backend and \textbf{PostgreSQL} to manage complex student progress tracking and \textbf{RBAC}-secured administrative workflows.
+\item Implemented high-conversion growth tools including an \textbf{affiliate tracking} system with real-time conversion analytics, \textbf{SES}-driven email marketing, and \textbf{Better Auth} (\textbf{Google OAuth}) for secure, low-friction user onboarding.
+\end{itemize}
+
+\vspace{3pt}
+
+\textbf{BITSAT AI Solution Generator} | Python, Gemini API, DeepSeek, LaTeX \hfill \textit{Mar 2025 -- Apr 2025}
+\begin{itemize}
+    \item Built a two-stage \textbf{LLM pipeline} that takes a \textbf{multimodal} BITSAT question bank (text + images)
+          and generates compile-verified \textbf{LaTeX} solutions and print-ready PDFs using \textbf{Google Gemini} for
+          solving and \textbf{DeepSeek} for layout formatting.
+    \item Implemented subject-aware \textbf{prompt engineering} with keyword-based classification across physics,
+          chemistry, and math, along with automated \textbf{pdflatex} validation with per-question retry and
+          parallel batch processing (default \textbf{16 workers}) over a \textbf{142}-question multimodal bank.
+    \item Developed an \textbf{evaluation framework} with deterministic answer-key matching and \textbf{LLM}-based semantic
+          verification, plus a model comparison benchmark across multiple \textbf{Gemini Flash} variants to
+          optimize cost and accuracy trade-offs.
+\end{itemize}
+
+\end{document}

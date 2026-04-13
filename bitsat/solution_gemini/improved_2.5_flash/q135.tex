@@ -1,0 +1,56 @@
+% Question 135 — gemini-2.5-flash (formatter LLM)
+% Stem images: 0
+
+Let the mass of the first sphere be \(m_1 = m\) and its initial velocity be \(\vec{u_1} = 2v \hat{i}\). We choose the initial direction of motion as the \(x\)-axis.  
+The second sphere is identical, so its mass is \(m_2 = m\). Since its initial velocity is not specified, we assume it is initially at rest, so \(\vec{u_2} = 0\).
+
+After the collision, the first mass moves with velocity \(v\) in a direction perpendicular to the initial direction of motion. So, its final velocity is \(\vec{v_1} = v \hat{j}\).  
+Let the final velocity of the second sphere be \(\vec{v_2} = v_{2x} \hat{i} + v_{2y} \hat{j}\).
+
+According to the principle of conservation of momentum,
+\[
+\vec{P}_{\text{initial}} = \vec{P}_{\text{final}}
+\]
+\[
+m_1 \vec{u_1} + m_2 \vec{u_2} = m_1 \vec{v_1} + m_2 \vec{v_2}.
+\]
+
+Substitute the given values:
+\[
+m (2v \hat{i}) + m (0) = m (v \hat{j}) + m (v_{2x} \hat{i} + v_{2y} \hat{j}).
+\]
+
+Divide the entire equation by \(m\):
+\[
+2v \hat{i} = v \hat{j} + v_{2x} \hat{i} + v_{2y} \hat{j}.
+\]
+
+Now, equate the components of the vectors on both sides.
+
+\medskip
+
+\textbf{For the \(x\)-component:}
+\[
+2v = v_{2x}.
+\]
+
+\textbf{For the \(y\)-component:}
+\[
+0 = v + v_{2y} \quad \Rightarrow \quad v_{2y} = -v.
+\]
+
+Thus, the final velocity of the second sphere is
+\[
+\vec{v_2} = 2v \hat{i} - v \hat{j}.
+\]
+
+The speed of the second sphere after collision is the magnitude of its velocity vector:
+\[
+|\vec{v_2}| = \sqrt{(v_{2x})^2 + (v_{2y})^2}
+           = \sqrt{(2v)^2 + (-v)^2}
+           = \sqrt{4v^2 + v^2}
+           = \sqrt{5v^2}
+           = v\sqrt{5}.
+\]
+
+The speed of the second sphere after collision is \(v\sqrt{5}\).

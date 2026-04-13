@@ -1,0 +1,58 @@
+% Question 39 — deepseek/deepseek-v3.2 (formatter LLM)
+% Stem images: 0
+
+Given \( S = 1 + 4x + 7x^2 + 10x^3 + \dots \) for \( |x|<1 \) and \( S = \frac{35}{16} \).
+
+\[
+S = \sum_{n=0}^{\infty} (3n+1)x^n = 3\sum_{n=0}^{\infty} n x^n + \sum_{n=0}^{\infty} x^n.
+\]
+
+Using known sums:
+\[
+\sum_{n=0}^{\infty} x^n = \frac{1}{1-x}, \qquad \sum_{n=0}^{\infty} n x^n = \frac{x}{(1-x)^2}.
+\]
+
+Thus
+\[
+S = \frac{3x}{(1-x)^2} + \frac{1}{1-x}.
+\]
+
+Set \( S = \frac{35}{16} \):
+\[
+\frac{3x}{(1-x)^2} + \frac{1}{1-x} = \frac{35}{16}.
+\]
+
+Multiply by \( 16(1-x)^2 \):
+\[
+48x + 16(1-x) = 35(1-x)^2.
+\]
+
+Simplify LHS:
+\[
+48x + 16 - 16x = 32x + 16.
+\]
+
+So
+\[
+32x + 16 = 35(1 - 2x + x^2) = 35 - 70x + 35x^2.
+\]
+
+Rearrange:
+\[
+35x^2 - 102x + 19 = 0.
+\]
+
+Discriminant:
+\[
+\Delta = 102^2 - 4\cdot35\cdot19 = 10404 - 2660 = 7744 = 88^2.
+\]
+
+\[
+x = \frac{102 \pm 88}{70}.
+\]
+
+\[
+x = \frac{190}{70} = \frac{19}{7} \quad (\text{reject, since } |x|<1), \qquad x = \frac{14}{70} = \frac{1}{5}.
+\]
+
+Hence \( x = \frac{1}{5} \), which corresponds to option (b).

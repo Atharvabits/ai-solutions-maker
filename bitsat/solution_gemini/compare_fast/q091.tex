@@ -1,0 +1,32 @@
+% Question 91 — gemini-2.5-flash (formatter LLM)
+% Stem images: 1
+
+Work (\( W \)) is a path function, while entropy change (\(\Delta S\)) is a state function.
+
+\begin{enumerate}
+    \item \( W_{x \to y \to z} = W_{x \to y} + W_{y \to z} \).  
+    From the figure, path \( y \to z \) is an isochoric process (constant volume), so \( W_{y \to z} = 0 \).  
+    Therefore, \( W_{x \to y \to z} = W_{x \to y} \). This statement is \textbf{correct}.
+
+    \medskip
+
+    \item \(\Delta S_{x \to y \to z} = \Delta S_{x \to z}\).  
+    The statement claims \(\Delta S_{x \to z} = \Delta S_{x \to y}\). This is incorrect because the final state \( Z \) is different from state \( Y \).  
+    Entropy is a state function, so \(\Delta S\) depends only on the initial and final states.  
+    \(\Delta S_{X \to Y}\) is the change from \( X \) to \( Y \), while \(\Delta S_{X \to Z}\) is the change from \( X \) to \( Z \). These are generally not equal.  
+    This statement is \textbf{incorrect}.
+
+    \medskip
+
+    \item Entropy is a state function. For any path from \( X \) to \( Z \), the total change in entropy is the sum of changes along intermediate steps.  
+    Thus, \(\Delta S_{x \to z} = \Delta S_{x \to y} + \Delta S_{y \to z}\).  
+    This statement is \textbf{correct}.
+
+    \medskip
+
+    \item Work is a path function. The work done along the direct path \( x \to z \) (area under the dashed line) is generally not equal to the work done along the path \( x \to y \to z \) (area under the solid line \( x \to y \), since \( W_{y \to z} = 0 \)).  
+    Visually, the area under the dashed line \( x \to z \) is different from the area under the line \( x \to y \).  
+    Therefore, \( W_{x \to z} \neq W_{x \to y} + W_{y \to z} \). This statement is \textbf{incorrect}.
+\end{enumerate}
+
+Statements (1) and (3) are correct.

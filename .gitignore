@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Gemini eval runs (local, can contain API errors / paths)
+pft-full-tests/gemini_test01_eval.jsonl
+bitsat/gemini_exam.jsonl
+bitsat/gemini_digest.jsonl

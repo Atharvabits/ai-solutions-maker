@@ -1,0 +1,55 @@
+% Question 135 — gemini-3.1-flash-lite-preview (formatter LLM)
+% Stem images: 0
+
+Let the initial velocity of the first sphere be \(\vec{u}_1 = 2v \hat{i}\) and the second sphere be \(\vec{u}_2 = 0\).  
+After the collision, the velocity of the first sphere is \(\vec{v}_1 = v \hat{j}\) (assuming it moves perpendicular to the \(x\)-axis).  
+Let the velocity of the second sphere be \(\vec{v}_2 = v_x \hat{i} + v_y \hat{j}\).
+
+\medskip
+By the \textbf{Law of Conservation of Linear Momentum}:
+
+\[
+\vec{P}_i = \vec{P}_f
+\]
+
+Initial momentum:
+\[
+\vec{P}_i = m(2v) \hat{i} + m(0) = 2mv \hat{i}
+\]
+
+Final momentum:
+\[
+\vec{P}_f = m(v \hat{j}) + m(v_x \hat{i} + v_y \hat{j}) = m\bigl(v_x \hat{i} + (v + v_y) \hat{j}\bigr)
+\]
+
+Equating components:
+
+\begin{align*}
+x\text{-direction:}&\quad 2mv = mv_x \;\Longrightarrow\; v_x = 2v \\[2pt]
+y\text{-direction:}&\quad 0 = m(v + v_y) \;\Longrightarrow\; v_y = -v
+\end{align*}
+
+Thus the velocity vector of the second sphere is
+\[
+\vec{v}_2 = 2v \hat{i} - v \hat{j}.
+\]
+
+The speed of the second sphere is the magnitude of its velocity vector:
+\[
+|\vec{v}_2| = \sqrt{(2v)^2 + (-v)^2}
+\]
+\[
+|\vec{v}_2| = \sqrt{4v^2 + v^2} = \sqrt{5v^2} = v\sqrt{5}.
+\]
+
+\medskip
+Comparing this result with the given options:
+
+\begin{itemize}
+\item[(a)] \(v\)
+\item[(b)] \(v\sqrt{5}\)
+\item[(c)] \(\dfrac{2}{\sqrt{3}} v\)
+\item[(d)] \(\dfrac{v}{\sqrt{3}}\)
+\end{itemize}
+
+The calculated speed matches option (b).

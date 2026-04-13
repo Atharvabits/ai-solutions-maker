@@ -1,0 +1,45 @@
+% Question 135 — gemini-2.5-flash (formatter LLM)
+% Stem images: 0
+
+Let \(m_1\) and \(m_2\) be the masses of the two spheres, and \(\vec{u_1}\), \(\vec{u_2}\) their initial velocities, and \(\vec{v_1}\), \(\vec{v_2}\) their final velocities after collision.
+
+\textbf{Given:}
+\begin{enumerate}
+    \item The spheres are identical, so \(m_1 = m_2 = m\).
+    \item Initial velocity of the first sphere: \(\vec{u_1} = 2v\). Let's assume this is along the \(x\)-axis, so \(\vec{u_1} = 2v \hat{i}\).
+    \item The second sphere is implicitly at rest before the collision, as no initial velocity is given for it. So, \(\vec{u_2} = 0\).
+    \item After collision, the first mass moves with velocity \(v\) in a direction perpendicular to the initial direction of motion. So, \(\vec{v_1} = v \hat{j}\) (along the \(y\)-axis).
+    \item We need to find the speed of the second sphere after collision, \(|\vec{v_2}|\).
+\end{enumerate}
+
+\medskip
+
+According to the principle of conservation of momentum, the total momentum before the collision equals the total momentum after the collision:
+\[
+m_1 \vec{u_1} + m_2 \vec{u_2} = m_1 \vec{v_1} + m_2 \vec{v_2}.
+\]
+
+Substitute the given values:
+\[
+m (2v \hat{i}) + m (0) = m (v \hat{j}) + m \vec{v_2}.
+\]
+
+Divide by \(m\) (since \(m \neq 0\)):
+\[
+2v \hat{i} = v \hat{j} + \vec{v_2}.
+\]
+
+Solve for \(\vec{v_2}\):
+\[
+\vec{v_2} = 2v \hat{i} - v \hat{j}.
+\]
+
+The speed of the second sphere is the magnitude of its velocity vector \(\vec{v_2}\):
+\[
+|\vec{v_2}| = \sqrt{(2v)^2 + (-v)^2}
+           = \sqrt{4v^2 + v^2}
+           = \sqrt{5v^2}
+           = v\sqrt{5}.
+\]
+
+The speed of the second sphere after collision is \(v\sqrt{5}\).

@@ -1,0 +1,41 @@
+% Question 134 — deepseek/deepseek-v3.2 (formatter LLM)
+% Stem images: 0
+
+We have two identical plano-convex glass lenses, each with radius of curvature \(R = 20\ \text{cm}\) and refractive index \(n_g = 1.5\).
+
+For a plano-convex lens in air:
+\[
+\frac{1}{f_g} = (n_g - 1)\left(\frac{1}{R}\right).
+\]
+Substituting,
+\[
+\frac{1}{f_g} = (1.5 - 1)\frac{1}{20} = \frac{0.5}{20} = \frac{1}{40},
+\qquad f_g = 40\ \text{cm}.
+\]
+
+\medskip
+
+The oil layer between them forms a biconcave lens of the same magnitude of radius \(R = 20\ \text{cm}\) for both surfaces, with refractive index \(n_o = 1.7\) relative to glass.
+
+Using the lensmaker’s formula for the oil lens in air:
+\[
+\frac{1}{f_o} = (n_o - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right).
+\]
+Here \(R_1 = -20\ \text{cm}\) (first surface concave toward oil) and \(R_2 = +20\ \text{cm}\) (second surface concave toward oil). Thus
+\[
+\frac{1}{f_o} = (1.7 - 1)\left(\frac{1}{-20} - \frac{1}{20}\right) = 0.7 \times \left(-\frac{2}{20}\right) = -\frac{7}{100}.
+\]
+
+\medskip
+
+The combination consists of two glass lenses in contact with the oil lens. The equivalent focal length \(F\) is given by
+\[
+\frac{1}{F} = \frac{1}{f_g} + \frac{1}{f_o} + \frac{1}{f_g} = \frac{2}{40} - \frac{7}{100}.
+\]
+Simplifying,
+\[
+\frac{1}{F} = \frac{1}{20} - 0.07 = 0.05 - 0.07 = -0.02,
+\qquad F = \frac{1}{-0.02} = -50\ \text{cm}.
+\]
+
+Thus the focal length of the combination is \(-50\ \text{cm}\).

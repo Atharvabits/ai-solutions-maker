@@ -1,0 +1,58 @@
+% Question 39 — gemini-3-flash-preview (formatter LLM)
+% Stem images: 0
+
+\textbf{Insight --- Identifying the Arithmetico-Geometric Progression}
+The given series $S = 1 + 4x + 7x^2 + 10x^3 + \dots$ is a classic Arithmetico-Geometric Progression (AGP). We can see this by looking at the terms as products of two sequences:
+1. An Arithmetic Progression (AP): $1, 4, 7, 10, \dots$ with first term $a = 1$ and common difference $d = 3$.
+2. A Geometric Progression (GP): $1, x, x^2, x^3, \dots$ with common ratio $x$.
+The examiner has provided the sum to infinity and the constraint $|x| < 1$, which ensures the series converges. Our goal is to find the value of $x$ that satisfies the sum $S = \frac{35}{16}$.
+
+\medskip\noindent\textbf{Standard --- Summation via Method of Differences}
+Let the sum be $S$:
+\[
+S = 1 + 4x + 7x^2 + 10x^3 + \dots \quad \text{--- (i)}
+\]
+Multiply both sides by the common ratio $x$:
+\[
+xS = x + 4x^2 + 7x^3 + 10x^4 + \dots \quad \text{--- (ii)}
+\]
+Subtracting (ii) from (i) allows us to isolate the GP part:
+\begin{align*}
+S - xS &= 1 + (4x - x) + (7x^2 - 4x^2) + (10x^3 - 7x^3) + \dots \\
+S(1-x) &= 1 + 3x + 3x^2 + 3x^3 + \dots \\
+S(1-x) &= 1 + 3x(1 + x + x^2 + \dots)
+\end{align*}
+Since $|x| < 1$, the infinite GP sum $1 + x + x^2 + \dots$ is $\frac{1}{1-x}$. Substituting this:
+\begin{align*}
+S(1-x) &= 1 + \frac{3x}{1-x} \\
+S(1-x) &= \frac{1 - x + 3x}{1 - x} = \frac{1 + 2x}{1 - x} \\
+S &= \frac{1 + 2x}{(1 - x)^2}
+\end{align*}
+We are given $S = \frac{35}{16}$. Thus:
+\begin{align*}
+\frac{1 + 2x}{(1 - x)^2} &= \frac{35}{16} \\
+16(1 + 2x) &= 35(1 - 2x + x^2) \\
+16 + 32x &= 35 - 70x + 35x^2 \\
+35x^2 - 102x + 19 &= 0
+\end{align*}
+To solve $35x^2 - 102x + 19 = 0$, we look for factors of $35 \times 19 = 665$ that sum to $102$. These are $95$ and $7$ ($95 \times 7 = 665$ and $95 + 7 = 102$):
+\begin{align*}
+35x^2 - 95x - 7x + 19 &= 0 \\
+5x(7x - 19) - 1(7x - 19) &= 0 \\
+(5x - 1)(7x - 19) &= 0
+\end{align*}
+This gives $x = \frac{1}{5}$ or $x = \frac{19}{7}$. Since the problem states $|x| < 1$, we must reject $x = \frac{19}{7} \approx 2.71$. Therefore, $x = \frac{1}{5}$.
+
+\medskip\noindent\textbf{Quick --- Verification by Substitution}
+In a multiple-choice format, once we have the simplified expression for the sum $S = \frac{1+2x}{(1-x)^2}$, we can test the options.
+Testing option (b) $x = \frac{1}{5}$:
+\[
+S = \frac{1 + 2(1/5)}{(1 - 1/5)^2} = \frac{1 + 2/5}{(4/5)^2} = \frac{7/5}{16/25} = \frac{7}{5} \times \frac{25}{16} = \frac{7 \times 5}{16} = \frac{35}{16}
+\]
+This matches the given sum perfectly.
+
+\medskip\noindent\textbf{Traps --- Convergence and Calculation}
+A common mistake is to solve the quadratic equation and pick the first root found. Here, $x = \frac{19}{7}$ is an algebraic solution to the equation but is physically impossible for the series to converge. If $x = \frac{19}{7}$, the terms of the series would grow infinitely large, and the sum would not exist. Always check the domain constraint $|x| < 1$ in AGP problems. Additionally, ensure the subtraction of the shifted series is done carefully; forgetting the first term '1' or miscalculating the numerator $1+2x$ are frequent errors.
+
+\medskip
+$\boxed{\text{Answer: (b)}}$

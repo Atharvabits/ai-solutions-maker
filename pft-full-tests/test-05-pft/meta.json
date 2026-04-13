@@ -1,0 +1,16 @@
+{
+  "quizId": "0e7f99a2-fc56-4619-9004-c37d909f01d2",
+  "title": "Test 5 (PFT)",
+  "listPosition": {
+    "sectionOrder": 1,
+    "itemOrder": 5
+  },
+  "quiz": {
+    "quizId": "0e7f99a2-fc56-4619-9004-c37d909f01d2",
+    "examPattern": "BITSAT",
+    "durationMinutes": 180,
+    "name": "Test 5 (PFT)",
+    "publishedStatus": true
+  },
+  "questionCount": 142
+}
