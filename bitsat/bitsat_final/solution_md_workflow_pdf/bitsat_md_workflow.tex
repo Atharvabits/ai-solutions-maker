@@ -47,39 +47,76 @@
 \setlength{\parskip}{0.2em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-\noindent\begin{minipage}{\linewidth}
+\setlength{\mathindent}{0pt}
 \RaggedRight
-\textbf{🧠 Visualizing the Plane's Skeleton}
+\textbf{🧠 The Cross‑Product Insight}
 
-The plane contains the line  
-\[
-L_1: \frac{x-1}{1} = \frac{y-2}{2} = \frac{z-3}{3}
-\]  
-so it passes through $A(1, 2, 3)$ and is parallel to $\vec{d_1} = \hat{i} + 2\hat{j} + 3\hat{k}$.  
-It is also parallel to the line  
-\[
-L_2: \frac{x}{1} = \frac{y}{1} = \frac{z}{4}
-\]  
-so it is parallel to $\vec{d_2} = \hat{i} + \hat{j} + 4\hat{k}$.
+See what the examiner did there? A plane containing $L_1$ must have its normal perpendicular to $L_1$’s direction. If it’s also parallel to $L_2$, the same normal must be perpendicular to $L_2$’s direction. That’s a classic cross‑product job.
 
-The normal vector $\vec{n}$ is the cross product:
-\[
-\vec{n} = \vec{d_1} \times \vec{d_2} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} = 5\hat{i} - \hat{j} - \hat{k}.
-\]
+\textbf{🗺️ The Vector‑Algebra Route}
 
-Using point–normal form:
-\[
-5(x-1) - (y-2) - (z-3) = 0 \quad\Rightarrow\quad 5x - y - z = 0.
-\]
+From $L_1$: point $A(1,2,3)$, direction $\vec{d_1}= \hat i+2\hat j+3\hat k$.  
+From $L_2$: direction $\vec{d_2}= \hat i+\hat j+4\hat k$.
 
-Check the points:  
-(a) $(1, 0, 5) \Rightarrow 5(1) - 0 - 5 = 0$ (satisfied).  
-(b) $(0, 3, -5) \Rightarrow 5(0) - 3 + 5 = 2 \neq 0$.  
-(c) $(-1, -3, 0) \Rightarrow 5(-1) + 3 - 0 = -2 \neq 0$.  
-(d) $(1, -2, 5) \Rightarrow 5(1) + 2 - 5 = 2 \neq 0$.
+The required normal is $\vec n = \vec{d_1}\times\vec{d_2}$:
+\begin{align*}
+\vec n &= \begin{vmatrix} \hat i & \hat j & \hat k \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} \\
+&= \hat i(8-3) - \hat j(4-3) + \hat k(1-2) \\
+&= 5\hat i - \hat j - \hat k .
+\end{align*}
+Now, with normal $(5,-1,-1)$ and point $A$, the plane is
+\begin{align*}
+5(x-1) - (y-2) - (z-3) &= 0 \\
+5x - y - z &= 0 .
+\end{align*}
+Check the options:
+\begin{itemize}
+    \item (a) $(1,0,5)$: $5(1)-0-5=0$ ✓
+    \item (b) $(0,3,-5)$: $0-3+5=2$ ✗
+    \item (c) $(-1,-3,0)$: $-5+3-0=-2$ ✗
+    \item (d) $(1,-2,5)$: $5+2-5=2$ ✗
+\end{itemize}
+
+\textbf{⚡ The 30‑Second Determinant Trick}
+
+A point $P(x,y,z)$ lies on the plane iff the vectors $\overrightarrow{AP},\ \vec{d_1},\ \vec{d_2}$ are coplanar:
+\begin{align*}
+\begin{vmatrix}
+x-1 & y-2 & z-3 \\
+1 & 2 & 3 \\
+1 & 1 & 4
+\end{vmatrix}=0 .
+\end{align*}
+Plug each option. For (a) $(1,0,5)$:
+\begin{align*}
+\begin{vmatrix}
+0 & -2 & 2 \\
+1 & 2 & 3 \\
+1 & 1 & 4
+\end{vmatrix}
+&= 0 - (-2)(4-3) + 2(1-2) \\
+&= 2 - 2 = 0 .
+\end{align*}
+Done in half a minute.
+
+\textbf{💡 The Parametric Picture}
+
+Think of the plane as all points you can reach from $A$ by moving along $\vec{d_1}$ and $\vec{d_2}$:
+\begin{align*}
+\vec r = (1,2,3) + \lambda(1,2,3) + \mu(1,1,4).
+\end{align*}
+This parametric form isn’t the fastest for checking points, but it shows the geometry clearly: the plane is the “sheet” spanned by the two direction vectors.
+
+\textbf{⚠️ The Parallel‑vs‑Perpendicular Trap}
+
+Two classic slips:
+\begin{enumerate}
+    \item \textbf{Misreading “parallel”}: If a plane is parallel to a line, the normal is \emph{perpendicular} to that line’s direction, not the same as it.
+    \item \textbf{Sign error in the cross product}: That minus on the $\hat j$ term is a silent killer. Write the determinant carefully.
+    \item \textbf{Using the wrong point}: The plane contains $L_1$, so you must use a point from $L_1$, not from $L_2$.
+\end{enumerate}
 
 $\boxed{\text{Answer: (a)}}$
-\end{minipage}
 \endgroup
 
 \medskip
@@ -102,45 +139,67 @@ $\boxed{\text{Answer: (a)}}$
 \setlength{\parskip}{0.2em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-\noindent\begin{minipage}{\linewidth}
+\setlength{\mathindent}{0pt}
 \RaggedRight
-\textbf{🧠 Spotting the Feasible Region}
+\textbf{🧠 Spotting the Slope Sandwich}
 
-The constraints $x \ge 0$, $y \ge 0$, $2x+3y \le 18$, $2x+y \le 10$ define a bounded feasible region. Since $z=9x+13y$ is linear, its maximum occurs at a vertex.
+This is a linear programming problem, but the examiner gave us a friendly hint. Look at the slopes: the objective function's slope lies between the slopes of the two constraint lines. That "sandwich" means the maximum will occur at their intersection, not at an axis intercept. Recognizing this pattern saves time.
 
-\textbf{🗺️ The Systematic Corner Point Method}
+\textbf{🗺️ The Corner Point Check}
 
-Boundary lines: $L_1: 2x+3y=18$ and $L_2: 2x+y=10$.
+First, find the feasible region's vertices. The constraints are:
+\begin{align*}
+2x + 3y &\leq 18 \\
+2x + y &\leq 10 \\
+x, y &\geq 0
+\end{align*}
+The boundary lines are $2x+3y=18$ and $2x+y=10$. Their intercepts are $(9,0), (0,6)$ and $(5,0), (0,10)$, but we only keep the innermost ones due to the inequalities. The vertices are $(0,0)$, $(5,0)$, $(0,6)$, and the intersection of the two lines.
 
-Find intercepts:
-$L_1$: $(0,6)$ and $(9,0)$.
-$L_2$: $(0,10)$ and $(5,0)$.
-
-Intersection of $L_1$ and $L_2$:
-\[
-\begin{aligned}
-(2x+3y)-(2x+y) &= 18-10 \\
-2y &= 8 \;\Rightarrow\; y=4 \\
-2x+4 &= 10 \;\Rightarrow\; x=3
-\end{aligned}
-\]
-Point: $(3,4)$.
-
-Feasible vertices: $O(0,0)$, $A(5,0)$, $B(3,4)$, $C(0,6)$.
-
-Evaluate $z=9x+13y$:
-\[
-\begin{aligned}
+Now, find that intersection. Subtract the equations:
+\begin{align*}
+(2x+3y) - (2x+y) &= 18-10 \\
+2y &= 8 \\
+y &= 4
+\end{align*}
+Plug into $2x+y=10$:
+\begin{align*}
+2x + 4 &= 10 \\
+2x &= 6 \\
+x &= 3
+\end{align*}
+So the point is $(3,4)$. Evaluate $z=9x+13y$ at each vertex:
+\begin{align*}
 z(0,0) &= 0 \\
 z(5,0) &= 45 \\
-z(3,4) &= 27+52 = 79 \\
-z(0,6) &= 78
-\end{aligned}
-\]
-Maximum value is $79$.
+z(0,6) &= 78 \\
+z(3,4) &= 27 + 52 = 79
+\end{align*}
+The maximum is $79$.
+
+\textbf{⚡ Slope Comparison for Speed}
+
+Rewrite everything in slope-intercept form:
+\begin{align*}
+\text{Constraint 1: } y &= -\frac{2}{3}x + 6 \quad (m_1 \approx -0.67) \\
+\text{Constraint 2: } y &= -2x + 10 \quad (m_2 = -2) \\
+\text{Objective: } y &= -\frac{9}{13}x + \frac{z}{13} \quad (m_z \approx -0.69)
+\end{align*}
+Notice $m_2 < m_z < m_1$ (since $-2 < -0.69 < -0.67$). This geometric ordering guarantees the last point the sliding objective line touches is the intersection of the two constraints. Just compute $z(3,4)=79$ directly.
+
+\textbf{💡 Visualizing the Slide}
+
+Picture the feasible quadrilateral. The family of parallel lines $y = -\frac{9}{13}x + \frac{z}{13}$ shifts upward as $z$ increases. Because its slope is very close to the slope of the top boundary ($-2/3$), the line glides almost parallel to that edge, making the corner $(3,4)$ the highest reachable point.
+
+\textbf{⚠️ The Intercept and Arithmetic Traps}
+
+Watch out for these:
+\begin{itemize}
+    \item \textbf{Using the wrong intercept:} The point $(9,0)$ from the first constraint isn't feasible because it violates $2x+y \leq 10$. Always check both constraints.
+    \item \textbf{Multiplication errors:} $13 \times 6 = 78$, not $72$; $13 \times 4 = 52$, not $42$. A slip here makes you pick a wrong option.
+    \item \textbf{Blind trust:} Even with the slope trick, quickly verify the adjacent vertex $(0,6)$ to be safe—it's close at $78$.
+\end{itemize}
 
 $\boxed{\text{Answer: (c)}}$
-\end{minipage}
 \endgroup
 
 \medskip
@@ -163,48 +222,51 @@ $\boxed{\text{Answer: (c)}}$
 \setlength{\parskip}{0.2em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-\noindent\begin{minipage}{\linewidth}
+\setlength{\mathindent}{0pt}
 \RaggedRight
-\textbf{🧠 Decoding the Boundedness Constraint}
-The condition that $y$ is bounded as $x \rightarrow \infty$ forces the constant multiplying $e^x$ in the general solution to be zero.
+\textbf{🧠 Spotting the Boundedness Constraint}
 
-\textbf{🗺️ The Integrating Factor Journey}
-The equation $\frac{dy}{dx} - y = \cos x - \sin x$ is linear with $P(x) = -1$, $Q(x) = \cos x - \sin x$.
-Integrating factor: $e^{\int -1 dx} = e^{-x}$.
-Multiplying:
-\[
-e^{-x} \frac{dy}{dx} - e^{-x} y = e^{-x}(\cos x - \sin x)
-\]
-The left side is $\frac{d}{dx}(y e^{-x})$, so
-\[
-\frac{d}{dx}(y e^{-x}) = e^{-x} \cos x - e^{-x} \sin x.
-\]
-Integrating:
-\[
-y e^{-x} = \int e^{-x} (\cos x - \sin x) dx + C.
-\]
-Since $\frac{d}{dx}(e^{-x} \sin x) = e^{-x} \cos x - e^{-x} \sin x$, we get
-\[
-y e^{-x} = e^{-x} \sin x + C \quad \Rightarrow \quad y = \sin x + C e^x.
-\]
-Boundedness as $x \to \infty$ requires $C = 0$, so $f(x) = \sin x$.
+This looks like a standard linear differential equation, but there's a catch: we aren't given a specific initial value. Instead, the examiner gives us a hint about the function's behavior at infinity. The boundedness constraint is actually a hidden way to determine the constant of integration. They swapped a coordinate point for a limit property.
 
-\textbf{⚡ The "Guess and Check" Speedrun}
-Guess $y = \sin x$: then $\frac{dy}{dx} = \cos x$, and $\cos x - \sin x = \cos x - \sin x$ holds. The bounded condition picks this solution.
+\textbf{🗺️ Solving the Linear Differential Equation}
 
-The area between $y = \sin x$ and $y = \cos x$ from $x=0$ to their intersection at $x = \frac{\pi}{4}$ is
-\[
-\text{Area} = \int_{0}^{\frac{\pi}{4}} (\cos x - \sin x) dx = [\sin x + \cos x]_{0}^{\frac{\pi}{4}} = \sqrt{2} - 1.
-\]
+We have $\frac{dy}{dx} - y = \cos x - \sin x$. The integrating factor is $e^{\int -1 dx} = e^{-x}$. Multiplying through:
+\begin{align*}
+\frac{d}{dx}(y e^{-x}) &= e^{-x}(\cos x - \sin x).
+\end{align*}
+Now, notice what happens if we look at the derivative of $e^{-x} \sin x$:
+\begin{align*}
+\frac{d}{dx}(e^{-x} \sin x) &= e^{-x}(\cos x - \sin x).
+\end{align*}
+That's a perfect match! Integrating both sides gives:
+\begin{align*}
+y e^{-x} &= e^{-x} \sin x + C \\
+y &= \sin x + C e^x.
+\end{align*}
+Since $y$ must be bounded as $x \to \infty$, the $C e^x$ term will blow up unless $C = 0$. So $f(x) = \sin x$.
 
-\textbf{💡 The Symmetry Shortcut}
-Let $x = \frac{\pi}{4} - t$. Then $\cos x - \sin x = \sqrt{2} \sin t$, and
-\[
-\text{Area} = \int_{0}^{\frac{\pi}{4}} \sqrt{2} \sin t \, dt = \sqrt{2} [-\cos t]_{0}^{\frac{\pi}{4}} = \sqrt{2} - 1.
-\]
+\textbf{⚡ The Inspection and Guessing Shortcut}
+
+Hold on, before we jump ahead—look at the differential equation again: $\frac{dy}{dx} - y = \cos x - \sin x$. If we guess $y = \sin x$, then $\frac{dy}{dx} = \cos x$. Plugging in gives $\cos x - \sin x$, which matches perfectly. Since $\sin x$ is bounded, and the solution is unique, we've found $f(x)$ in seconds.
+
+\textbf{💡 Symmetry and the Area Integral}
+
+The area is enclosed by $y = \sin x$, $y = \cos x$, and the $y$-axis ($x=0$). These curves intersect where $\sin x = \cos x$, at $x = \frac{\pi}{4}$. In $[0, \frac{\pi}{4}]$, $\cos x \ge \sin x$. The area $A$ is:
+\begin{align*}
+A &= \int_0^{\pi/4} (\cos x - \sin x) \, dx \\
+&= \left[ \sin x + \cos x \right]_0^{\pi/4} \\
+&= \left( \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} \right) - (0 + 1) \\
+&= \sqrt{2} - 1.
+\end{align*}
+
+\textbf{⚠️ The Boundedness and Intersection Pitfalls}
+
+Where students lose marks:
+First, the "bounded" condition. Many panic without an initial value. Remember, "bounded as $x \to \infty$" just forces the coefficient of the growing exponential to be zero.
+Second, the limits. You might integrate to $\frac{\pi}{2}$ because it's mentioned, but the enclosed area stops at the intersection $x = \frac{\pi}{4}$.
+Finally, watch your signs! Integrating $(\cos x - \sin x)$ gives $(\sin x + \cos x)$. A sign flip leads straight to a distractor.
 
 $\boxed{\text{Answer: (a)}}$
-\end{minipage}
 \endgroup
 
 \medskip
@@ -227,42 +289,55 @@ $\boxed{\text{Answer: (a)}}$
 \setlength{\parskip}{0.2em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-\noindent\begin{minipage}{\linewidth}
+\setlength{\mathindent}{0pt}
 \RaggedRight
-\textbf{🧠 Decoding the Quadratic Argument}
+\textbf{🧠 Spotting the Quadratic Pattern}
 
-The numerators are $5, 9, 15, 23, \dots$ with differences $4, 6, 8, \dots$, so $T_n$ is quadratic. Let $x_n = an^2 + bn + c$:
+Look at the numerators: $5, 9, 15, 23, \dots$. The differences are $4, 6, 8, \dots$—an arithmetic progression. That’s the classic signature of a quadratic term. The $\sqrt{3}$ in the denominator is a hint: we’re aiming for values like $\tan^{-1}\left(\frac{1}{\sqrt{3}}\right)$ to get a telescoping sum.
+
+\textbf{🗺️ The Telescoping Sum via $\tan^{-1}$ Identity}
+
+Since the second difference is constant ($2$), the numerator is quadratic: $n^2 + n + 3$. So the general term is
 \begin{align*}
-n=1: a + b + c &= 5 \\
-n=2: 4a + 2b + c &= 9 \\
-n=3: 9a + 3b + c &= 15
+a_n &= \cot^{-1} \left( \frac{n^2 + n + 3}{\sqrt{3}} \right) = \tan^{-1} \left( \frac{\sqrt{3}}{n^2 + n + 3} \right).
 \end{align*}
-Subtracting gives $3a + b = 4$ and $5a + b = 6$, so $a = 1$, $b = 1$, $c = 3$. Thus
-\[
-T_n = \cot^{-1} \left( \frac{n^2 + n + 3}{\sqrt{3}} \right).
-\]
+Now, watch this trick. Write it as
+\begin{align*}
+a_n &= \tan^{-1} \left( \frac{\frac{1}{\sqrt{3}}}{1 + \frac{n(n+1)}{3}} \right) = \tan^{-1} \left( \frac{\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}}}{1 + \frac{n+1}{\sqrt{3}} \cdot \frac{n}{\sqrt{3}}} \right).
+\end{align*}
+That’s exactly $\tan^{-1} x - \tan^{-1} y$! So
+\begin{align*}
+a_n &= \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right).
+\end{align*}
+Sum from $n=1$ to $N$:
+\begin{align*}
+S_N &= \sum_{n=1}^N \left[ \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right) \right] \\
+    &= \tan^{-1} \left( \frac{N+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right).
+\end{align*}
+As $N \to \infty$, $\tan^{-1} \left( \frac{N+1}{\sqrt{3}} \right) \to \frac{\pi}{2}$. Therefore,
+\begin{align*}
+S_\infty &= \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3} = 60^\circ.
+\end{align*}
 
-\textbf{🗺️ Telescoping Sum}
+\textbf{⚡ Quick Estimation via First Two Terms}
 
-Convert to $\tan^{-1}$:
-\[
-T_n = \tan^{-1} \left( \frac{\sqrt{3}}{n^2 + n + 3} \right).
-\]
-Write as
-\[
-T_n = \tan^{-1} \left( \frac{\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}}}{1 + \left(\frac{n+1}{\sqrt{3}}\right)\left(\frac{n}{\sqrt{3}}\right)} \right) = \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right).
-\]
-Summing from $n=1$ to $\infty$:
-\[
-S_\infty = \lim_{n \to \infty} \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right) = \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}.
-\]
+In the exam, you can estimate. Compute the first two terms:
+\begin{align*}
+T_1 &\approx 19.1^\circ, \quad T_2 \approx 10.9^\circ.
+\end{align*}
+Their sum is exactly $30^\circ$. Since all terms are positive, the infinite sum exceeds $30^\circ$, eliminating options (c) and (d). The third term ($\approx 6.6^\circ$) pushes the total toward $60^\circ$, not $45^\circ$, so (b) is the likely answer.
 
-\textbf{⚡ Quick Check}
+\textbf{💡 Why Telescoping is Inevitable}
 
-$S_2 = \tan^{-1} \frac{\sqrt{3}}{5} + \tan^{-1} \frac{\sqrt{3}}{9} = \tan^{-1} \frac{1}{\sqrt{3}} = \frac{\pi}{6}$, so the sum exceeds $\frac{\pi}{6}$, eliminating (c) and (d). Adding $T_3 \approx 6.6^\circ$ gives $S_3 \approx 36.6^\circ$, trending toward $\frac{\pi}{3}$.
+For inverse trig series with quadratic arguments, telescoping via the $\tan^{-1}(A) - \tan^{-1}(B)$ identity is almost always the intended path. Other approaches, like using $\cot^{-1}$ addition formulas, are far more cumbersome.
+
+\textbf{⚠️ The Three Classic Traps}
+
+1. \textbf{The Limit Blunder:} Remember $\tan^{-1}(\infty) = \frac{\pi}{2}$, not $0$ or $\pi$.
+2. \textbf{Starting Index Mistake:} The series begins at $n=1$. Starting at $n=0$ gives a wrong first term.
+3. \textbf{Sign Swap in the Identity:} Ensure $x > y$ in $\tan^{-1} \frac{x-y}{1+xy}$ to keep terms positive. Swapping yields a negative sum, which is impossible here.
 
 $\boxed{\text{Answer: (b)}}$
-\end{minipage}
 \endgroup
 
 \medskip
@@ -285,28 +360,68 @@ $\boxed{\text{Answer: (b)}}$
 \setlength{\parskip}{0.2em}
 \setlength{\emergencystretch}{2.5em}
 \footnotesize
-\noindent\begin{minipage}{\linewidth}
+\setlength{\mathindent}{0pt}
 \RaggedRight
-\textbf{🧠 The Geometry-Coordinate Bridge}
+\textbf{🧠 The Ratio Hidden in the Vertices}
 
-The internal bisector of $\angle A$ in $\triangle ABC$ divides $BC$ in the ratio $AB:AC$. Compute side lengths:
+The examiner gave us nice coordinates for a reason. The key is the angle bisector theorem: in $\triangle ABC$, the bisector of $\angle A$ meets $BC$ at $D$ such that $BD:DC = AB:AC$. This turns the problem into a simple section formula application.
+
+\textbf{🗺️ The Section Formula and Distance Route}
+
+First, find $AB$ and $AC$ using the distance formula.
 
 \begin{align*}
-AB &= \sqrt{(4-2)^{2} + (7-3)^{2} + (8-4)^{2}} = \sqrt{4+16+16}=6, \\
-AC &= \sqrt{(4-2)^{2} + (7-5)^{2} + (8-7)^{2}} = \sqrt{4+4+1}=3.
+AB &= \sqrt{(4-2)^2 + (7-3)^2 + (8-4)^2} = \sqrt{4+16+16} = 6, \\
+AC &= \sqrt{(4-2)^2 + (7-5)^2 + (8-7)^2} = \sqrt{4+4+1} = 3.
 \end{align*}
-Thus $AB:AC = 2:1$, so $D$ divides $BC$ internally in ratio $2:1$. Using section formula on $B(2,3,4)$ and $C(2,5,7)$:
-\[
-D = \left( \frac{2\cdot2+1\cdot2}{3},\; \frac{2\cdot5+1\cdot3}{3},\; \frac{2\cdot7+1\cdot4}{3} \right) = \left(2,\; \frac{13}{3},\; 6\right).
-\]
-Now find $AD$:
+
+So $AB:AC = 2:1$. That means $D$ divides $BC$ internally in the ratio $2:1$. Using the section formula for $B(2,3,4)$ and $C(2,5,7)$:
+
 \begin{align*}
-AD &= \sqrt{(4-2)^{2} + \left(7-\frac{13}{3}\right)^{2} + (8-6)^{2}} \\
-&= \sqrt{4 + \left(\frac{8}{3}\right)^{2} + 4} = \sqrt{8+\frac{64}{9}} = \sqrt{\frac{136}{9}} = \frac{2}{3}\sqrt{34}.
+x_D &= \frac{2(2)+1(2)}{3}=2, \quad y_D = \frac{2(5)+1(3)}{3}= \frac{13}{3}, \quad z_D = \frac{2(7)+1(4)}{3}=6.
 \end{align*}
+
+Now, the length $AD$ with $A(4,7,8)$ and $D\left(2, \frac{13}{3}, 6\right)$:
+
+\begin{align*}
+AD &= \sqrt{(4-2)^2 + \left(7-\frac{13}{3}\right)^2 + (8-6)^2} \\
+&= \sqrt{4 + \left(\frac{8}{3}\right)^2 + 4} = \sqrt{8 + \frac{64}{9}} = \sqrt{\frac{136}{9}} = \frac{2\sqrt{34}}{3}.
+\end{align*}
+
+\textbf{⚡ The Harmonic Mean Shortcut}
+
+If you recall the formula for the length of an internal bisector: $L = \frac{2bc \cos(A/2)}{b+c}$, where $b=AC=3$, $c=AB=6$. First, find $\cos A$ using vectors:
+
+\begin{align*}
+\cos A &= \frac{(-2)(-2)+(-4)(-2)+(-4)(-1)}{6 \cdot 3} = \frac{4+8+4}{18} = \frac{8}{9}.
+\end{align*}
+
+Then $\cos(A/2) = \sqrt{\frac{1+8/9}{2}} = \sqrt{\frac{17}{18}} = \frac{\sqrt{34}}{6}$. Plug it in:
+
+\begin{align*}
+L &= \frac{2 \cdot 3 \cdot 6}{9} \cdot \frac{\sqrt{34}}{6} = 4 \cdot \frac{\sqrt{34}}{6} = \frac{2\sqrt{34}}{3}.
+\end{align*}
+
+\textbf{💡 Vector Linear Combination Perspective}
+
+You can also get $\vec{AD}$ directly as a weighted average: $\vec{AD} = \frac{b\vec{AB} + c\vec{AC}}{b+c}$. With $b=3$, $c=6$:
+
+\begin{align*}
+\vec{AD} &= \frac{3(-2,-4,-4) + 6(-2,-2,-1)}{9} = \frac{(-6,-8,-6)}{3} = \left(-2, -\frac{8}{3}, -2\right).
+\end{align*}
+
+The magnitude gives the same result: $|\vec{AD}| = \sqrt{4 + \frac{64}{9} + 4} = \frac{2\sqrt{34}}{3}$.
+
+\textbf{⚠️ The Ratio Reversal Trap}
+
+Watch out for these:
+\begin{itemize}
+    \item \textbf{Ratio flip:} The longer side $AB$ corresponds to the longer segment $BD$, so the ratio is $BD:DC = AB:AC = 2:1$, not $1:2$.
+    \item \textbf{Arithmetic slip:} Adding $8 + \frac{64}{9}$ carefully gives $\frac{136}{9}$.
+    \item \textbf{Vector direction:} In the vector method, both $\vec{AB}$ and $\vec{AC}$ must start from $A$; otherwise you'll get the external bisector.
+\end{itemize}
 
 $\boxed{\text{Answer: (b)}}$
-\end{minipage}
 \endgroup
 
 \end{document}

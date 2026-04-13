@@ -83,21 +83,115 @@ def parse_question(block: str) -> dict[str, Any] | None:
 # ── Stage 1: Gemini solve ────────────────────────────────────────────────────
 OUTPUT_RULES = r"""
 
-## Additional output rules (for PDF pipeline — follow strictly)
-- Output a pure LaTeX fragment only. No \documentclass, no preamble, no \begin{document}.
-- NO markdown syntax (no ** or *). Use \textbf{} for bold, \textit{} for italic.
+## CRITICAL — LaTeX output rules (for PDF pipeline — STRICTLY enforced)
+
+### Format
+- Output a **pure LaTeX fragment** only. No \documentclass, no preamble, no \begin{document}.
+- NO markdown syntax (no ** or *, no ### headings). Use \textbf{} for bold, \textit{} for italic.
 - Refer to options as (a), (b), (c), (d) — never [option 1].
-- Use $...$ for inline math. Use \begin{align*}...\end{align*} for multi-line displays (left-aligned).
-- NEVER use $$ ... $$ — it centers output. All text must be left-aligned.
+- Use $...$ for inline math.
+- For display math use ONLY \begin{align*}...\end{align*}.
+- ABSOLUTELY NEVER use $$ ... $$ — it centers output and breaks left-alignment.
+- ABSOLUTELY NEVER use \[ ... \] — it can also center output.
+- ALL displayed equations MUST use \begin{align*}...\end{align*}. No exceptions.
 - Use \frac{}{} for fractions always.
 - Do NOT use \includegraphics.
-- For section headings use: \medskip\noindent\textbf{<emoji> <Bespoke Title>}
-  The five emoji icons to use in order: the brain, the map, the lightning bolt, the lightbulb, the warning sign.
-  LaTeX-safe emoji handling: wrap each emoji with the text command if needed, or simply include the UTF-8 character — the PDF engine (XeLaTeX) will handle it.
-- End with exactly: $\boxed{\text{Answer: (a)}}$ through $\boxed{\text{Answer: (d)}}$
+- **Page flow (PDF layout):** NEVER insert \newpage, \clearpage, \pagebreak, \vfill, or empty \bigskip chains between sections. The master document prints **Solution** then your fragment immediately; forced vertical glue or manual breaks can strand the word "Solution" alone at the bottom of a page with a huge blank gap before the math. Keep sections contiguous with only \medskip between emoji blocks as specified.
+
+### MANDATORY 5-SECTION STRUCTURE — EVERY SOLUTION MUST HAVE ALL 5 SECTIONS
+Your solution MUST contain exactly these 5 sections in this order, each with a bespoke heading:
+
+1. 🧠 — The "Aha!" Moment (pattern recognition, decode the question in 10 seconds, no computing yet)
+   Heading format: \medskip\noindent\textbf{🧠 <Bespoke Title>}
+
+2. 🗺️ — Method 1: The Standard Approach (rigorous step-by-step algebraic/calculus solution)
+   Heading format: \medskip\noindent\textbf{🗺️ <Bespoke Title>}
+
+3. ⚡ — Method 2: The 30-Second Trick (speed technique: option elimination, symmetry, substitution)
+   Heading format: \medskip\noindent\textbf{⚡ <Bespoke Title>}
+
+4. 💡 — Method 3: The Alternate Angle (third method if viable; if truly none exists, write a brief 1-2 sentence note explaining why and move on — but STILL include the heading)
+   Heading format: \medskip\noindent\textbf{💡 <Bespoke Title>}
+
+5. ⚠️ — Common Traps (THIS IS MANDATORY — NEVER SKIP THIS)
+   Heading format: \medskip\noindent\textbf{⚠️ <Bespoke Title>}
+   Content: Start with something like "Where students lose marks here:" — point out exact sign errors, constraint misreads, examiner traps, calculation pitfalls. At least 2-3 specific traps. Speak directly to the student in a warning tone.
+
+DO NOT collapse multiple sections into one. DO NOT skip any section. Every solution = 5 distinct headed sections.
+
+### Section heading names — BESPOKE AND DYNAMIC (CRITICAL — most commonly violated)
+Each heading MUST name the specific mathematical technique or insight for THIS problem.
+
+FORBIDDEN headings (NEVER use ANY of these literally — they are template placeholders, NOT valid headings):
+- "🧠 The Aha! Moment" — FORBIDDEN
+- "🧠 Pattern Recognition" — FORBIDDEN
+- "🧠 Visualizing the Problem" — FORBIDDEN (too generic)
+- "🗺️ The Standard Approach" — FORBIDDEN
+- "🗺️ Method 1" — FORBIDDEN
+- "🗺️ Standard Method" — FORBIDDEN
+- "⚡ The 30-Second Trick" — FORBIDDEN
+- "⚡ Quick Method" — FORBIDDEN
+- "⚡ Quick Check" — FORBIDDEN (too generic)
+- "💡 The Alternate Angle" — FORBIDDEN
+- "💡 Alternative Method" — FORBIDDEN
+- "⚠️ Common Traps" — FORBIDDEN
+- "⚠️ Traps to Avoid" — FORBIDDEN
+
+GOOD headings (problem-specific, tells the student WHAT technique is used):
+- 🧠 Spotting the Conjugate Symmetry
+- 🧠 Why This Is Really a Telescoping Identity
+- 🧠 The Cross-Product Skeleton Hiding in the Lines
+- 🗺️ The Rigorous Cross-Product Route
+- 🗺️ Building the Plane Equation from Direction Vectors
+- 🗺️ Integrating Factor with the Boundedness Constraint
+- ⚡ Option Elimination via Parity
+- ⚡ Plugging In the Vertices Directly
+- ⚡ Guessing the Particular Solution
+- 💡 A Geometric Shortcut Through Dot Products
+- 💡 Solving via Parametric Coordinates Instead
+- ⚠️ The Sign Trap That Costs 90\% of Students
+- ⚠️ Don't Confuse Internal with External Division
+
+### Whiteboard tone — CRITICAL (most commonly violated rule after headings)
+You are a teacher standing at a whiteboard talking to a student face-to-face. NOT a textbook. NOT an answer key. NOT a solution manual.
+
+MANDATORY conversational elements — use at LEAST 3-4 of these per solution, spread across different sections:
+- "Now, notice what happens if we..."
+- "This looks messy at first glance, but take a step back..."
+- "Hold on — before we jump to calculation, think about what's really being asked."
+- "Here's where it gets interesting..."
+- "You might be tempted to..., but resist that urge."
+- "See what the examiner did there? They're testing whether you..."
+- "Remember, the examiner is our friend — this structure is a gift."
+- "Pause here. Make sure you see why this step works."
+- "Before you panic at this expression..."
+- "A common knee-jerk reaction is to..., but watch what happens instead."
+
+FORBIDDEN phrases (NEVER write these):
+- "Let's dive in" / "Let's break this down" / "Let's explore"
+- "In conclusion" / "Therefore, we can easily see"
+- "It is crucial to note" / "It is important to understand"
+- "We need to find" (too textbook-ish — rephrase conversationally)
+- Starting sentences with bare "Thus," or "Hence," without conversational lead-in
+
+Vary sentence lengths. Mix short punchy observations with longer explanatory ones. Show personality and empathy.
+
+### Answer format — NON-NEGOTIABLE
+- End EVERY solution with EXACTLY: $\boxed{\text{Answer: (a)}}$ (or b, c, d as appropriate)
+- The \boxed{} format is MANDATORY. Plain text "Answer: (a)" is NOT acceptable.
 - After the boxed answer, add one final line (LaTeX comment, invisible in PDF):
   % BITSAT_MCQ: a
   (use b, c, d as appropriate — lowercase, must match the boxed answer)
+
+### SELF-CHECK before outputting — DO THIS EVERY TIME
+Before you output, verify ALL of these (fix any failure before outputting):
+1. Count your sections: you MUST have all 5 emoji headings: 🧠, 🗺️, ⚡, 💡, ⚠️.
+2. Read every heading aloud: is it BESPOKE and problem-specific? Or is it a generic template name? Fix any generic ones.
+3. Count conversational bridges: you need at least 3-4 across the solution.
+4. Search for $$ — if found, convert to \begin{align*}. Search for \[ — if found, convert to \begin{align*}.
+5. The last visible line MUST be $\boxed{\text{Answer: (x)}}$.
+6. The very last line is % BITSAT_MCQ: x.
+If ANY check fails, fix it before outputting.
 """
 
 def build_gemini_prompt(workflow_md: str) -> str:
@@ -129,18 +223,63 @@ You receive draft LaTeX from another model. Your job:
 1. **Shorten**: Remove filler, repeated sentences, duplicate explanations, "AI voice".
    Merge verbose steps. Target noticeably shorter while keeping every necessary step.
 2. **Fix LaTeX**: zero errors; balanced braces; valid math mode.
-   NEVER use $$ — use $...$ or \begin{align*}...\end{align*} only. All output left-aligned.
-3. **Preserve emoji headings**: The draft uses emoji icons in \textbf{} section headings.
-   Keep them exactly as-is (the PDF engine supports UTF-8 emoji).
-4. **Fractions**: always use \frac{}{}.
-5. **Boxed answer**: Keep the $\boxed{\text{Answer: (x)}}$ line at the end.
-   After it, keep the % BITSAT_MCQ: x comment line (last line, invisible in PDF).
-   Never change which option is correct.
+   - Convert ALL $$ ... $$ to \begin{align*}...\end{align*}.
+   - Convert ALL \[ ... \] to \begin{align*}...\end{align*}.
+   - Only $...$ (inline) and \begin{align*}...\end{align*} (display) are allowed.
+   - All output must be left-aligned. No centered math.
+3. **Fractions**: always use \frac{}{}.
+
+## MANDATORY STRUCTURE — The 5 emoji sections
+The draft MUST contain 5 sections with these emoji headings (in \textbf{}):
+  🧠  (Aha! moment)
+  🗺️  (Standard approach)
+  ⚡  (30-second trick)
+  💡  (Alternate angle)
+  ⚠️  (Common traps)
+
+### Rules for sections:
+- NEVER remove, merge, or collapse any of these 5 sections.
+- NEVER strip the emoji characters from headings. Keep them exactly as-is.
+- If the draft is MISSING any section, you MUST ADD it with appropriate content:
+  - Missing ⚠️? Add 2-3 specific traps (sign errors, constraint misreads, calculation pitfalls).
+  - Missing ⚡? Add a speed technique (option elimination, substitution, symmetry).
+  - Missing 💡? Add a brief alternate perspective or a 1-2 sentence note why none exists.
+- Shorten WITHIN sections, but never delete an entire section.
+
+### Fix generic headings — CRITICAL
+If any heading uses a generic template name, you MUST REPLACE it with a problem-specific name:
+- "🧠 The Aha! Moment" → REPLACE with e.g. "🧠 Spotting the Telescoping Pattern"
+- "🧠 Visualizing the Problem" → REPLACE (too generic)
+- "🗺️ The Standard Approach" or "🗺️ Method 1" → REPLACE with e.g. "🗺️ The Rigorous Algebraic Route"
+- "⚡ The 30-Second Trick" or "⚡ Quick Method" or "⚡ Quick Check" → REPLACE with e.g. "⚡ Option Elimination via Parity"
+- "💡 The Alternate Angle" or "💡 Alternative Method" → REPLACE with e.g. "💡 A Vector Geometry Shortcut"
+- "⚠️ Common Traps" or "⚠️ Traps to Avoid" → REPLACE with e.g. "⚠️ The Sign Error That Catches Everyone"
+Every heading MUST name the specific mathematical technique or insight, not a generic label.
+
+### Whiteboard conversational tone — enforce this
+The text should read like a teacher at a whiteboard, NOT a textbook or solution manual.
+- If the draft is too terse or academic, ADD conversational bridges: "Now, notice what happens...", "This looks messy, but...", "Hold on, before we jump ahead...", "See what the examiner did there?".
+- Ensure at least 3-4 such bridges across the full solution.
+- REMOVE any cliché phrases: "Let's dive in", "In conclusion", "It is crucial to note", "We need to find".
+- Vary sentence lengths. Short punchy lines mixed with longer explanatory ones.
+
+## Boxed answer — NON-NEGOTIABLE
+- The solution MUST end with: $\boxed{\text{Answer: (x)}}$
+- If the draft has plain "Answer: (x)" without \boxed{}, WRAP it: $\boxed{\text{Answer: (x)}}$
+- If the draft has "\textbf{Answer: (x)}" without \boxed{}, CONVERT to $\boxed{\text{Answer: (x)}}$
+- After the boxed answer, keep the % BITSAT_MCQ: x comment line (last line, invisible in PDF).
+- Never change which option is correct.
+
+## Display math — left-aligned ONLY
+- Convert ALL $$ ... $$ to \begin{align*} ... \end{align*}
+- Convert ALL \[ ... \] to \begin{align*} ... \end{align*}
+- Only $...$ (inline) and \begin{align*}...\end{align*} (display) are allowed.
 
 ## Preserve
 - All mathematics, values, logical order
 - The final MCQ letter
-- Emoji headings
+- All 5 emoji-headed sections
+- Conversational whiteboard tone
 
 ## Strip
 - Redundant intros/outros, motivational filler, duplicate definitions
@@ -152,10 +291,19 @@ You receive draft LaTeX from another model. Your job:
 - Add \documentclass, markdown, code fences
 - Remove the % BITSAT_MCQ comment
 - Change the correct answer
+- Remove ANY of the 5 emoji sections
+
+## SELF-CHECK before outputting
+Verify ALL of these (fix any failure before outputting):
+1. Contains all 5 emoji headings: 🧠, 🗺️, ⚡, 💡, ⚠️.
+2. Every heading is bespoke and problem-specific (no generic template names).
+3. The answer uses $\boxed{\text{Answer: (x)}}$ format.
+4. The last non-empty line is % BITSAT_MCQ: [a-d].
+5. No $$ or \[ display math anywhere — only $...$ and \begin{align*}.
+6. At least 3 conversational bridges present.
 
 ## Output
-Return ONLY the cleaned LaTeX fragment. No preamble, no commentary.
-The last non-empty line must be % BITSAT_MCQ: [a-d]."""
+Return ONLY the cleaned LaTeX fragment. No preamble, no commentary."""
 
 
 def deepseek_format(body: str, question_num: int, cfg: dict[str, Any]) -> str:
@@ -174,7 +322,7 @@ def deepseek_format(body: str, question_num: int, cfg: dict[str, Any]) -> str:
             {"role": "user", "content": f"Question {question_num} — reformat:\n\n{body}"},
         ],
         temperature=0.1,
-        max_tokens=4096,
+        max_tokens=8192,
     )
     result = (resp.choices[0].message.content or "").strip()
     result = result.replace("```latex", "").replace("```", "").strip()
@@ -206,14 +354,73 @@ def _strip_emojifont_wrappers(tex: str) -> str:
     return tex
 
 
+def _fix_display_math_balance(tex: str) -> str:
+    r"""Fix orphaned \] without matching \[ — convert to inline $ wrapping.
+    Also fix orphaned \[ without matching \]."""
+    lines = tex.split("\n")
+    depth = 0
+    for i, line in enumerate(lines):
+        stripped = line.strip()
+        if stripped == r"\[":
+            depth += 1
+        elif stripped == r"\]":
+            if depth > 0:
+                depth -= 1
+            else:
+                lines[i] = ""
+    return "\n".join(lines)
+
+
+def _convert_double_dollar(tex: str) -> str:
+    r"""Convert $$...$$ to \begin{align*}...\end{align*} for fleqn compatibility.
+    $$ does not respect fleqn and always centers."""
+    return re.sub(
+        r"\$\$(.*?)\$\$",
+        r"\\begin{align*}\1\\end{align*}",
+        tex,
+        flags=re.DOTALL,
+    )
+
+
+def _convert_bracket_display(tex: str) -> str:
+    r"""Convert \[...\] to \begin{align*}...\end{align*} for consistent left-alignment."""
+    tex = re.sub(
+        r"\\\[(.*?)\\\]",
+        r"\\begin{align*}\1\\end{align*}",
+        tex,
+        flags=re.DOTALL,
+    )
+    return tex
+
+
+def _ensure_boxed_answer(tex: str) -> str:
+    r"""If answer is plain text like 'Answer: (a)', wrap in \boxed{}."""
+    if r"\boxed{\text{Answer:" in tex:
+        return tex
+    m = re.search(
+        r"(?:\\textbf\{)?\s*Answer:\s*\(([a-d])\)\s*\}?",
+        tex,
+        re.I,
+    )
+    if m:
+        replacement = r"$\boxed{\text{Answer: (" + m.group(1) + r")}}$"
+        tex = tex[: m.start()] + replacement + tex[m.end() :]
+    return tex
+
+
 def clean_body_for_pdf(tex: str) -> str:
-    """Remove the BITSAT_MCQ comment (already extracted), code fences; normalize Unicode."""
+    """Remove the BITSAT_MCQ comment (already extracted), code fences; normalize Unicode.
+    Also enforces left-aligned display math and boxed answers."""
     tex = tex.replace("\ufeff", "")
     tex = re.sub(r"[\u200b\u200c\u200d\ufeff]", "", tex)
     tex = re.sub(r"(?m)^\s*%\s*BITSAT_MCQ:\s*[a-d]\s*$", "", tex, flags=re.I)
     tex = tex.replace("```latex", "").replace("```", "")
     tex = re.sub(r"\n{3,}", "\n\n", tex)
     tex = _strip_emojifont_wrappers(tex)
+    tex = _convert_double_dollar(tex)
+    tex = _convert_bracket_display(tex)
+    tex = _fix_display_math_balance(tex)
+    tex = _ensure_boxed_answer(tex)
     return tex.rstrip() + "\n"
 
 
@@ -227,6 +434,18 @@ def escape_brackets(s: str) -> str:
     return s
 
 
+_REQUIRED_EMOJIS = ["🧠", "🗺", "⚡", "💡", "⚠"]
+
+
+def _check_structure(tex: str) -> list[str]:
+    """Return list of missing required emoji section markers."""
+    return [e for e in _REQUIRED_EMOJIS if e not in tex]
+
+
+def _has_boxed_answer(tex: str) -> bool:
+    return bool(re.search(r"\\boxed\{\\text\{Answer:", tex))
+
+
 # ── pipeline per question ────────────────────────────────────────────────────
 def solve_one(
     q: dict[str, Any],
@@ -236,18 +455,38 @@ def solve_one(
     gemini_prompt: str,
     fmt_cfg: dict[str, Any],
     out_dir: Path,
+    max_retries: int = 3,
 ) -> dict[str, Any]:
     n = q["n"]
-    try:
-        raw = gemini_solve(gemini_key, gemini_model, gemini_prompt, q["block"])
-    except Exception as e:
-        return {"n": n, "status": "error", "error": f"Gemini: {e!r}"}
 
-    try:
-        body = deepseek_format(raw, n, fmt_cfg)
-    except Exception as e:
-        print(f"  Format ERR Q{n}: {e}; using raw Gemini output", file=sys.stderr)
-        body = raw
+    for attempt in range(max_retries):
+        try:
+            raw = gemini_solve(gemini_key, gemini_model, gemini_prompt, q["block"])
+        except Exception as e:
+            return {"n": n, "status": "error", "error": f"Gemini: {e!r}"}
+
+        try:
+            body = deepseek_format(raw, n, fmt_cfg)
+        except Exception as e:
+            print(f"  Format ERR Q{n}: {e}; using raw Gemini output", file=sys.stderr)
+            body = raw
+
+        missing = _check_structure(body)
+        has_boxed = _has_boxed_answer(body)
+
+        if not missing and has_boxed:
+            break
+
+        issues = []
+        if missing:
+            issues.append(f"missing sections: {missing}")
+        if not has_boxed:
+            issues.append("no \\boxed{{Answer}}")
+        print(f"  Q{n} attempt {attempt+1}: {', '.join(issues)} — retrying", file=sys.stderr)
+
+    missing_final = _check_structure(body)
+    if missing_final:
+        print(f"  Q{n} WARNING: still missing {missing_final} after {max_retries} attempts", file=sys.stderr)
 
     letter = extract_mcq_letter(body)
     body_clean = clean_body_for_pdf(body)
@@ -315,6 +554,8 @@ def build_tex(
         lines.append(f"\\textbf{{(c)}} {oc} & \\textbf{{(d)}} {od} \\\\\n")
         lines.append("\\end{tabular}\n\n")
         lines.append("\\vspace{0.55em}\n")
+        # "Solution" must stay with the body: wrapping the body in minipage breaks across pages
+        # incorrectly (minipage is unbreakable), leaving \textbf{Solution} alone with a huge gap.
         lines.append("\\noindent\\textbf{Solution}\\par\n")
         lines.append("\\vspace{0.25em}\n")
         lines.append("\\begingroup\n")
@@ -322,10 +563,9 @@ def build_tex(
         lines.append("\\setlength{\\parskip}{0.2em}\n")
         lines.append("\\setlength{\\emergencystretch}{2.5em}\n")
         lines.append("\\footnotesize\n")
-        lines.append("\\noindent\\begin{minipage}{\\linewidth}\n")
+        lines.append("\\setlength{\\mathindent}{0pt}\n")
         lines.append("\\RaggedRight\n")
         lines.append(solutions.get(n, "Solution could not be generated.\n"))
-        lines.append("\\end{minipage}\n")
         lines.append("\\endgroup\n\n")
         if qi + 1 < len(questions):
             lines.append("\\medskip\n")

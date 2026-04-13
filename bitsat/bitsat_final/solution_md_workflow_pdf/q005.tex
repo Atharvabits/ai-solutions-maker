@@ -1,22 +1,63 @@
 % Question 5
 
-\textbf{🧠 The Geometry-Coordinate Bridge}
+\textbf{🧠 The Ratio Hidden in the Vertices}
 
-The internal bisector of $\angle A$ in $\triangle ABC$ divides $BC$ in the ratio $AB:AC$. Compute side lengths:
+The examiner gave us nice coordinates for a reason. The key is the angle bisector theorem: in $\triangle ABC$, the bisector of $\angle A$ meets $BC$ at $D$ such that $BD:DC = AB:AC$. This turns the problem into a simple section formula application.
+
+\textbf{🗺️ The Section Formula and Distance Route}
+
+First, find $AB$ and $AC$ using the distance formula.
 
 \begin{align*}
-AB &= \sqrt{(4-2)^{2} + (7-3)^{2} + (8-4)^{2}} = \sqrt{4+16+16}=6, \\
-AC &= \sqrt{(4-2)^{2} + (7-5)^{2} + (8-7)^{2}} = \sqrt{4+4+1}=3.
+AB &= \sqrt{(4-2)^2 + (7-3)^2 + (8-4)^2} = \sqrt{4+16+16} = 6, \\
+AC &= \sqrt{(4-2)^2 + (7-5)^2 + (8-7)^2} = \sqrt{4+4+1} = 3.
 \end{align*}
-Thus $AB:AC = 2:1$, so $D$ divides $BC$ internally in ratio $2:1$. Using section formula on $B(2,3,4)$ and $C(2,5,7)$:
-\[
-D = \left( \frac{2\cdot2+1\cdot2}{3},\; \frac{2\cdot5+1\cdot3}{3},\; \frac{2\cdot7+1\cdot4}{3} \right) = \left(2,\; \frac{13}{3},\; 6\right).
-\]
-Now find $AD$:
+
+So $AB:AC = 2:1$. That means $D$ divides $BC$ internally in the ratio $2:1$. Using the section formula for $B(2,3,4)$ and $C(2,5,7)$:
+
 \begin{align*}
-AD &= \sqrt{(4-2)^{2} + \left(7-\frac{13}{3}\right)^{2} + (8-6)^{2}} \\
-&= \sqrt{4 + \left(\frac{8}{3}\right)^{2} + 4} = \sqrt{8+\frac{64}{9}} = \sqrt{\frac{136}{9}} = \frac{2}{3}\sqrt{34}.
+x_D &= \frac{2(2)+1(2)}{3}=2, \quad y_D = \frac{2(5)+1(3)}{3}= \frac{13}{3}, \quad z_D = \frac{2(7)+1(4)}{3}=6.
 \end{align*}
+
+Now, the length $AD$ with $A(4,7,8)$ and $D\left(2, \frac{13}{3}, 6\right)$:
+
+\begin{align*}
+AD &= \sqrt{(4-2)^2 + \left(7-\frac{13}{3}\right)^2 + (8-6)^2} \\
+&= \sqrt{4 + \left(\frac{8}{3}\right)^2 + 4} = \sqrt{8 + \frac{64}{9}} = \sqrt{\frac{136}{9}} = \frac{2\sqrt{34}}{3}.
+\end{align*}
+
+\textbf{⚡ The Harmonic Mean Shortcut}
+
+If you recall the formula for the length of an internal bisector: $L = \frac{2bc \cos(A/2)}{b+c}$, where $b=AC=3$, $c=AB=6$. First, find $\cos A$ using vectors:
+
+\begin{align*}
+\cos A &= \frac{(-2)(-2)+(-4)(-2)+(-4)(-1)}{6 \cdot 3} = \frac{4+8+4}{18} = \frac{8}{9}.
+\end{align*}
+
+Then $\cos(A/2) = \sqrt{\frac{1+8/9}{2}} = \sqrt{\frac{17}{18}} = \frac{\sqrt{34}}{6}$. Plug it in:
+
+\begin{align*}
+L &= \frac{2 \cdot 3 \cdot 6}{9} \cdot \frac{\sqrt{34}}{6} = 4 \cdot \frac{\sqrt{34}}{6} = \frac{2\sqrt{34}}{3}.
+\end{align*}
+
+\textbf{💡 Vector Linear Combination Perspective}
+
+You can also get $\vec{AD}$ directly as a weighted average: $\vec{AD} = \frac{b\vec{AB} + c\vec{AC}}{b+c}$. With $b=3$, $c=6$:
+
+\begin{align*}
+\vec{AD} &= \frac{3(-2,-4,-4) + 6(-2,-2,-1)}{9} = \frac{(-6,-8,-6)}{3} = \left(-2, -\frac{8}{3}, -2\right).
+\end{align*}
+
+The magnitude gives the same result: $|\vec{AD}| = \sqrt{4 + \frac{64}{9} + 4} = \frac{2\sqrt{34}}{3}$.
+
+\textbf{⚠️ The Ratio Reversal Trap}
+
+Watch out for these:
+\begin{itemize}
+    \item \textbf{Ratio flip:} The longer side $AB$ corresponds to the longer segment $BD$, so the ratio is $BD:DC = AB:AC = 2:1$, not $1:2$.
+    \item \textbf{Arithmetic slip:} Adding $8 + \frac{64}{9}$ carefully gives $\frac{136}{9}$.
+    \item \textbf{Vector direction:} In the vector method, both $\vec{AB}$ and $\vec{AC}$ must start from $A$; otherwise you'll get the external bisector.
+\end{itemize}
 
 $\boxed{\text{Answer: (b)}}$
 

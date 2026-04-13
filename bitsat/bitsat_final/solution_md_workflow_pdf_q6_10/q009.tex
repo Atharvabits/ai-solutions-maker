@@ -1,0 +1,52 @@
+% Question 9
+
+\textbf{🧠 Spotting the Hidden Riemann Sum}
+
+That denominator $n^2$ is a flashing neon sign: this is a Riemann sum. Look at the last term $\frac{2e^2}{n}$. If the general term is $\frac{r e^{r/n}}{n^2}$, then for the last term to match we need $r e^{r/n} = 2n e^2$, which works perfectly if $r = 2n$. So the sum actually runs to $2n$, not $n$. The examiner is telling us the integration will go from $0$ to $2$.
+
+\textbf{🗺️ The Definite Integral Route}
+
+First, write the limit as a summation:
+\begin{align*}
+L = \lim_{n \to \infty} \sum_{r=1}^{2n} \frac{r e^{r/n}}{n^2}
+\end{align*}
+Factor it to reveal the Riemann structure:
+\begin{align*}
+L = \lim_{n \to \infty} \sum_{r=1}^{2n} \left( \frac{r}{n} \right) e^{r/n} \cdot \frac{1}{n}
+\end{align*}
+Now let $\frac{r}{n} \to x$ and $\frac{1}{n} \to dx$. The lower limit becomes $0$, the upper limit becomes $2$:
+\begin{align*}
+L = \int_{0}^{2} x e^x \, dx
+\end{align*}
+Integrate by parts ($u=x$, $dv=e^x dx$):
+\begin{align*}
+L &= \left[ x e^x \right]_{0}^{2} - \int_{0}^{2} e^x \, dx \\
+  &= 2e^2 - \left[ e^x \right]_{0}^{2} \\
+  &= 2e^2 - (e^2 - 1) \\
+  &= e^2 + 1
+\end{align*}
+
+\textbf{⚡ The Memorized Antiderivative Shortcut}
+
+You should know $\int x e^x dx = (x-1)e^x + C$. Then it's just plug-and-play:
+\begin{align*}
+L &= \left[ (x-1)e^x \right]_{0}^{2} \\
+  &= (1)e^2 - (-1)(1) \\
+  &= e^2 + 1
+\end{align*}
+Takes seconds once the integral is set.
+
+\textbf{💡 Why Taylor Expansion is a Dead End}
+
+Expanding $e^{r/n}$ as $1 + \frac{r}{n} + \frac{r^2}{2n^2} + \cdots$ turns the sum into a mess of power sums. It’s algebraically heavy and error-prone. The Riemann-to-integral bridge is the clean, syllabus-approved shortcut.
+
+\textbf{⚠️ The Upper Limit and Sign Pitfalls}
+
+Two traps catch most students:
+\begin{itemize}
+    \item \textbf{Missing the $2n$}: If you integrate from $0$ to $1$, you get $1$, a tempting wrong answer. Always check the last term to find the true upper limit.
+    \item \textbf{The $e^0$ sign error}: At the lower limit, $(0-1)e^0 = -1$, not $0$. Forgetting that minus sign turns $e^2+1$ into $e^2-1$.
+\end{itemize}
+
+$\boxed{\text{Answer: (b)}}$
+

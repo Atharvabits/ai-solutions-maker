@@ -1,0 +1,67 @@
+% Question 6
+
+\textbf{🧠 Peeling the Onion: Square Root of a Log}
+
+We have a square root wrapped around a logarithm. The inside is already a perfect square: $(x+2)^2$. That’s a gift. To find the domain, we must satisfy three conditions at once: the log’s argument positive, its base positive and not 1, and the whole log non‑negative.
+
+\textbf{🗺️ The Rigorous Algebraic Route}
+
+Let’s list the constraints for $f(x)=\sqrt{\log_{(|x|-1)}(x+2)^2}$.
+
+1. \textbf{Log argument:} $(x+2)^2>0 \implies x\neq-2$.
+
+2. \textbf{Log base:} $|x|-1>0$ and $|x|-1\neq1$.
+   \begin{align*}
+   |x|>1 &\implies x\in(-\infty,-1)\cup(1,\infty),\\
+   |x|\neq2 &\implies x\neq2,\,-2.
+   \end{align*}
+
+3. \textbf{Square‑root condition:} $\log_{(|x|-1)}(x+2)^2\ge0$.  
+   Now split by the base.
+
+\textbf{Case I: Base $>1$} ($|x|-1>1$, i.e. $x\in(-\infty,-2)\cup(2,\infty)$).  
+For $\log_b a\ge0$ with $b>1$, we need $a\ge1$:
+\begin{align*}
+(x+2)^2\ge1 &\implies (x+3)(x+1)\ge0 \implies x\in(-\infty,-3]\cup[-1,\infty).
+\end{align*}
+Intersect with $(-\infty,-2)\cup(2,\infty)$:
+\begin{align*}
+x\in(-\infty,-3]\cup(2,\infty).
+\end{align*}
+
+\textbf{Case II: Base between 0 and 1} ($1<|x|<2$, i.e. $x\in(-2,-1)\cup(1,2)$).  
+For $0<b<1$, the inequality flips: $0<a\le1$:
+\begin{align*}
+(x+2)^2\le1 &\implies -3\le x\le-1.
+\end{align*}
+Intersect with $(-2,-1)\cup(1,2)$ and remember $x\neq-2$:
+\begin{align*}
+x\in(-2,-1).
+\end{align*}
+
+Combining both cases, the domain is $(-\infty,-3]\cup(-2,-1)\cup(2,\infty)$.
+
+\textbf{⚡ Option Elimination via Quick Tests}
+
+In the exam, you can test critical values.  
+Check $x=-3$: base $=2$, argument $=1$, $\log_21=0$ – works. So $-3$ is included, eliminating (b) and (d).  
+Check $x=1.5$: base $=0.5$, argument $=12.25$; with base $<1$ and argument $>1$, the log is negative – fails. This kills (a).  
+Only (c) remains.
+
+\textbf{💡 The “Same Side of 1” Insight}
+
+Instead of casework, recall: $\log_b a\ge0$ exactly when $a$ and $b$ are on the same side of $1$: either both $\ge1$ or both between $0$ and $1$. Sketch $|x|-1$ and $(x+2)^2$ to see the intervals where this holds.
+
+\textbf{⚠️ The Base‑One and Inequality‑Flip Traps}
+
+Two classic slips:
+\begin{itemize}
+    \item \textbf{Base $=1$:} Forgetting $|x|-1\neq1$ would wrongly include $x=2$ or $x=-2$.
+    \item \textbf{Inequality flip:} When the base is between $0$ and $1$, the condition for $\log\ge0$ becomes $(x+2)^2\le1$, not $\ge1$.
+    \item \textbf{Zero argument:} $(x+2)^2>0$ excludes $x=-2$; the log of zero is undefined.
+\end{itemize}
+
+\begin{align*}
+\boxed{\text{Answer: (c)}}
+\end{align*}
+

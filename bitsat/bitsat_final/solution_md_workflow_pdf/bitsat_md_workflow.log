@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2026.2.13)  13 APR 2026 10:38
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2026.2.13)  13 APR 2026 12:29
  restricted system commands enabled.
 **bitsat_md_workflow.tex
 
@@ -502,11 +502,25 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 [1{/usr/local/texlive/2025basic/texmf-var/fonts/map/pdftex/updmap/pdftex.map}
 
-<./luatex.Vziu8k/1.png><./luatex.Vziu8k/2.png>]
 
-[2<./luatex.Vziu8k/3.png><./luatex.Vziu8k/4.png>]
+Missing character: There is no ✓ (U+2713) in font "name:Latin Modern Roman:mod
+e=node;script=latn;language=dflt;+tlig;fallback=emojifallback;"!
+Missing character: There is no ✗ (U+2717) in font "name:Latin Modern Roman:mod
+e=node;script=latn;language=dflt;+tlig;fallback=emojifallback;"!
+Missing character: There is no ✗ (U+2717) in font "name:Latin Modern Roman:mod
+e=node;script=latn;language=dflt;+tlig;fallback=emojifallback;"!
+Missing character: There is no ✗ (U+2717) in font "name:Latin Modern Roman:mod
+e=node;script=latn;language=dflt;+tlig;fallback=emojifallback;"!
+<./luatex.qQbYPV/1.png><./luatex.qQbYPV/2.png><./luatex.qQbYPV/3.png><./luatex.q
+QbYPV/4.png><./luatex.qQbYPV/5.png>]
+
+[2]
 
 [3]
+
+[4]
+
+[5]
 ("/Users/shadab/Desktop/projects timepass/python_project/bitsat/bitsat_final/so
 lution_md_workflow_pdf/bitsat_md_workflow.aux")
  ***********
@@ -516,42 +530,42 @@ L3 programming layer <2025-01-18>
 )
 
 Here is how much of LuaTeX's memory you used:
- 7010 strings out of 475506
+ 7013 strings out of 475506
  100000,794899 words of node,token memory allocated
- 684 words of node memory still in use:
-   7 hlist, 2 vlist, 2 rule, 2 glue, 4 kern, 1 glyph, 25 attribute, 75 glue_spec
-, 25 attribute_list, 1 write nodes
-   avail lists: 2:1253,3:343,4:17,5:541,6:116,7:6499,8:68,9:1509,10:8,11:220
- 29932 multiletter control sequences out of 65536+600000
- 79 fonts using 11514599 bytes
- 79i,13n,92p,355b,402s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman10-regu
-lar.otf></usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroma
-n8-regular.otf></usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm
-/lmroman8-bold.otf></System/Library/Fonts/Apple Color Emoji.ttc></usr/local/texl
-ive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman9-regular.otf></usr/loc
-al/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman12-bold.otf></us
-r/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman9-bold.otf>
-</usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cmextra/cme
-x7.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfonts/cmex
-tra/cmex8.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfon
-ts/cmextra/cmex9.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public
-/amsfonts/cm/cmmi5.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/publ
-ic/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/pu
-blic/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/
-public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type
-1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/typ
-e1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/ty
-pe1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/
-type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2025basic/texmf-dist/font
-s/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2025basic/texmf-dist/fo
-nts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2025basic/texmf-dist/
-fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on bitsat_md_workflow.pdf (3 pages, 296710 bytes).
+ 644 words of node memory still in use:
+   7 hlist, 2 vlist, 2 rule, 2 glue, 4 kern, 4 sub_mlist, 1 glyph, 12 attribute,
+ 75 glue_spec, 12 attribute_list, 1 write nodes
+   avail lists: 2:1102,3:269,4:13,5:703,6:97,7:7471,8:61,9:1714,10:12,11:390
+ 29935 multiletter control sequences out of 65536+600000
+ 80 fonts using 11646287 bytes
+ 79i,15n,92p,393b,466s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman6-regul
+ar.otf></usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman
+10-regular.otf></usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm
+/lmroman8-italic.otf></usr/local/texlive/2025basic/texmf-dist/fonts/opentype/pub
+lic/lm/lmroman8-regular.otf></usr/local/texlive/2025basic/texmf-dist/fonts/opent
+ype/public/lm/lmroman8-bold.otf></System/Library/Fonts/Apple Color Emoji.ttc></u
+sr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman9-regular.
+otf></usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmroman12-
+bold.otf></usr/local/texlive/2025basic/texmf-dist/fonts/opentype/public/lm/lmrom
+an9-bold.otf></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/amsfont
+s/cmextra/cmex7.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/public/
+amsfonts/cmextra/cmex8.pfb></usr/local/texlive/2025basic/texmf-dist/fonts/type1/
+public/amsfonts/cmextra/cmex9.pfb></usr/local/texlive/2025basic/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2025basic/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2025basic/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2025basic/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2025basic/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2025basic/texmf-di
+st/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2025basic/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2025basic/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2025basic/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2025basic/t
+exmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
+Output written on bitsat_md_workflow.pdf (5 pages, 312982 bytes).
 
-PDF statistics: 131 PDF objects out of 1000 (max. 8388607)
- 81 compressed objects within 1 object stream
+PDF statistics: 145 PDF objects out of 1000 (max. 8388607)
+ 87 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 131072)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 

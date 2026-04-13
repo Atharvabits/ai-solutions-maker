@@ -1,39 +1,62 @@
 % Question 2
 
-\textbf{🧠 Spotting the Feasible Region}
+\textbf{🧠 Spotting the Slope Sandwich}
 
-The constraints $x \ge 0$, $y \ge 0$, $2x+3y \le 18$, $2x+y \le 10$ define a bounded feasible region. Since $z=9x+13y$ is linear, its maximum occurs at a vertex.
+This is a linear programming problem, but the examiner gave us a friendly hint. Look at the slopes: the objective function's slope lies between the slopes of the two constraint lines. That "sandwich" means the maximum will occur at their intersection, not at an axis intercept. Recognizing this pattern saves time.
 
-\textbf{🗺️ The Systematic Corner Point Method}
+\textbf{🗺️ The Corner Point Check}
 
-Boundary lines: $L_1: 2x+3y=18$ and $L_2: 2x+y=10$.
+First, find the feasible region's vertices. The constraints are:
+\begin{align*}
+2x + 3y &\leq 18 \\
+2x + y &\leq 10 \\
+x, y &\geq 0
+\end{align*}
+The boundary lines are $2x+3y=18$ and $2x+y=10$. Their intercepts are $(9,0), (0,6)$ and $(5,0), (0,10)$, but we only keep the innermost ones due to the inequalities. The vertices are $(0,0)$, $(5,0)$, $(0,6)$, and the intersection of the two lines.
 
-Find intercepts:
-$L_1$: $(0,6)$ and $(9,0)$.
-$L_2$: $(0,10)$ and $(5,0)$.
-
-Intersection of $L_1$ and $L_2$:
-\[
-\begin{aligned}
-(2x+3y)-(2x+y) &= 18-10 \\
-2y &= 8 \;\Rightarrow\; y=4 \\
-2x+4 &= 10 \;\Rightarrow\; x=3
-\end{aligned}
-\]
-Point: $(3,4)$.
-
-Feasible vertices: $O(0,0)$, $A(5,0)$, $B(3,4)$, $C(0,6)$.
-
-Evaluate $z=9x+13y$:
-\[
-\begin{aligned}
+Now, find that intersection. Subtract the equations:
+\begin{align*}
+(2x+3y) - (2x+y) &= 18-10 \\
+2y &= 8 \\
+y &= 4
+\end{align*}
+Plug into $2x+y=10$:
+\begin{align*}
+2x + 4 &= 10 \\
+2x &= 6 \\
+x &= 3
+\end{align*}
+So the point is $(3,4)$. Evaluate $z=9x+13y$ at each vertex:
+\begin{align*}
 z(0,0) &= 0 \\
 z(5,0) &= 45 \\
-z(3,4) &= 27+52 = 79 \\
-z(0,6) &= 78
-\end{aligned}
-\]
-Maximum value is $79$.
+z(0,6) &= 78 \\
+z(3,4) &= 27 + 52 = 79
+\end{align*}
+The maximum is $79$.
+
+\textbf{⚡ Slope Comparison for Speed}
+
+Rewrite everything in slope-intercept form:
+\begin{align*}
+\text{Constraint 1: } y &= -\frac{2}{3}x + 6 \quad (m_1 \approx -0.67) \\
+\text{Constraint 2: } y &= -2x + 10 \quad (m_2 = -2) \\
+\text{Objective: } y &= -\frac{9}{13}x + \frac{z}{13} \quad (m_z \approx -0.69)
+\end{align*}
+Notice $m_2 < m_z < m_1$ (since $-2 < -0.69 < -0.67$). This geometric ordering guarantees the last point the sliding objective line touches is the intersection of the two constraints. Just compute $z(3,4)=79$ directly.
+
+\textbf{💡 Visualizing the Slide}
+
+Picture the feasible quadrilateral. The family of parallel lines $y = -\frac{9}{13}x + \frac{z}{13}$ shifts upward as $z$ increases. Because its slope is very close to the slope of the top boundary ($-2/3$), the line glides almost parallel to that edge, making the corner $(3,4)$ the highest reachable point.
+
+\textbf{⚠️ The Intercept and Arithmetic Traps}
+
+Watch out for these:
+\begin{itemize}
+    \item \textbf{Using the wrong intercept:} The point $(9,0)$ from the first constraint isn't feasible because it violates $2x+y \leq 10$. Always check both constraints.
+    \item \textbf{Multiplication errors:} $13 \times 6 = 78$, not $72$; $13 \times 4 = 52$, not $42$. A slip here makes you pick a wrong option.
+    \item \textbf{Blind trust:} Even with the slope trick, quickly verify the adjacent vertex $(0,6)$ to be safe—it's close at $78$.
+\end{itemize}
 
 $\boxed{\text{Answer: (c)}}$
 

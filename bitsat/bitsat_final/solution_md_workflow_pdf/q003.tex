@@ -1,42 +1,46 @@
 % Question 3
 
-\textbf{🧠 Decoding the Boundedness Constraint}
-The condition that $y$ is bounded as $x \rightarrow \infty$ forces the constant multiplying $e^x$ in the general solution to be zero.
+\textbf{🧠 Spotting the Boundedness Constraint}
 
-\textbf{🗺️ The Integrating Factor Journey}
-The equation $\frac{dy}{dx} - y = \cos x - \sin x$ is linear with $P(x) = -1$, $Q(x) = \cos x - \sin x$.
-Integrating factor: $e^{\int -1 dx} = e^{-x}$.
-Multiplying:
-\[
-e^{-x} \frac{dy}{dx} - e^{-x} y = e^{-x}(\cos x - \sin x)
-\]
-The left side is $\frac{d}{dx}(y e^{-x})$, so
-\[
-\frac{d}{dx}(y e^{-x}) = e^{-x} \cos x - e^{-x} \sin x.
-\]
-Integrating:
-\[
-y e^{-x} = \int e^{-x} (\cos x - \sin x) dx + C.
-\]
-Since $\frac{d}{dx}(e^{-x} \sin x) = e^{-x} \cos x - e^{-x} \sin x$, we get
-\[
-y e^{-x} = e^{-x} \sin x + C \quad \Rightarrow \quad y = \sin x + C e^x.
-\]
-Boundedness as $x \to \infty$ requires $C = 0$, so $f(x) = \sin x$.
+This looks like a standard linear differential equation, but there's a catch: we aren't given a specific initial value. Instead, the examiner gives us a hint about the function's behavior at infinity. The boundedness constraint is actually a hidden way to determine the constant of integration. They swapped a coordinate point for a limit property.
 
-\textbf{⚡ The "Guess and Check" Speedrun}
-Guess $y = \sin x$: then $\frac{dy}{dx} = \cos x$, and $\cos x - \sin x = \cos x - \sin x$ holds. The bounded condition picks this solution.
+\textbf{🗺️ Solving the Linear Differential Equation}
 
-The area between $y = \sin x$ and $y = \cos x$ from $x=0$ to their intersection at $x = \frac{\pi}{4}$ is
-\[
-\text{Area} = \int_{0}^{\frac{\pi}{4}} (\cos x - \sin x) dx = [\sin x + \cos x]_{0}^{\frac{\pi}{4}} = \sqrt{2} - 1.
-\]
+We have $\frac{dy}{dx} - y = \cos x - \sin x$. The integrating factor is $e^{\int -1 dx} = e^{-x}$. Multiplying through:
+\begin{align*}
+\frac{d}{dx}(y e^{-x}) &= e^{-x}(\cos x - \sin x).
+\end{align*}
+Now, notice what happens if we look at the derivative of $e^{-x} \sin x$:
+\begin{align*}
+\frac{d}{dx}(e^{-x} \sin x) &= e^{-x}(\cos x - \sin x).
+\end{align*}
+That's a perfect match! Integrating both sides gives:
+\begin{align*}
+y e^{-x} &= e^{-x} \sin x + C \\
+y &= \sin x + C e^x.
+\end{align*}
+Since $y$ must be bounded as $x \to \infty$, the $C e^x$ term will blow up unless $C = 0$. So $f(x) = \sin x$.
 
-\textbf{💡 The Symmetry Shortcut}
-Let $x = \frac{\pi}{4} - t$. Then $\cos x - \sin x = \sqrt{2} \sin t$, and
-\[
-\text{Area} = \int_{0}^{\frac{\pi}{4}} \sqrt{2} \sin t \, dt = \sqrt{2} [-\cos t]_{0}^{\frac{\pi}{4}} = \sqrt{2} - 1.
-\]
+\textbf{⚡ The Inspection and Guessing Shortcut}
+
+Hold on, before we jump ahead—look at the differential equation again: $\frac{dy}{dx} - y = \cos x - \sin x$. If we guess $y = \sin x$, then $\frac{dy}{dx} = \cos x$. Plugging in gives $\cos x - \sin x$, which matches perfectly. Since $\sin x$ is bounded, and the solution is unique, we've found $f(x)$ in seconds.
+
+\textbf{💡 Symmetry and the Area Integral}
+
+The area is enclosed by $y = \sin x$, $y = \cos x$, and the $y$-axis ($x=0$). These curves intersect where $\sin x = \cos x$, at $x = \frac{\pi}{4}$. In $[0, \frac{\pi}{4}]$, $\cos x \ge \sin x$. The area $A$ is:
+\begin{align*}
+A &= \int_0^{\pi/4} (\cos x - \sin x) \, dx \\
+&= \left[ \sin x + \cos x \right]_0^{\pi/4} \\
+&= \left( \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{2}} \right) - (0 + 1) \\
+&= \sqrt{2} - 1.
+\end{align*}
+
+\textbf{⚠️ The Boundedness and Intersection Pitfalls}
+
+Where students lose marks:
+First, the "bounded" condition. Many panic without an initial value. Remember, "bounded as $x \to \infty$" just forces the coefficient of the growing exponential to be zero.
+Second, the limits. You might integrate to $\frac{\pi}{2}$ because it's mentioned, but the enclosed area stops at the intersection $x = \frac{\pi}{4}$.
+Finally, watch your signs! Integrating $(\cos x - \sin x)$ gives $(\sin x + \cos x)$. A sign flip leads straight to a distractor.
 
 $\boxed{\text{Answer: (a)}}$
 

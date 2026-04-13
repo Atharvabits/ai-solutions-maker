@@ -1,0 +1,37 @@
+% Question 10
+
+\textbf{🧠 The Dimensional Swap Insight}
+
+The core idea is that in linear programming, the primal and dual swap the number of constraints and variables. The computational cost of the simplex method is heavily influenced by the number of constraints, because that determines the size of the basis matrix you need to invert and update. So if the primal has many constraints but few variables, solving its dual instead will have a much smaller basis—making it far more efficient.
+
+\textbf{🗺️ Checking Each Statement Systematically}
+
+Let's evaluate each claim.
+
+\textbf{Statement (a):} In the \textit{standard form} of a primal (maximization) problem, constraints are equalities $Ax = b$ with $x \ge 0$. The corresponding dual variables are then \textit{unrestricted} in sign. For dual variables to be non‑negative, the primal must be in \textit{canonical form} ($Ax \le b$). So (a) is false.
+
+\textbf{Statement (b):} The dual simplex method begins with a dual‑feasible (optimal) but primal‑infeasible solution. It iterates toward primal feasibility. It does not always produce a basic feasible solution for the primal at every intermediate step—only at termination. Thus (b) is false.
+
+\textbf{Statement (c):} This reverses the truth. We use the regular (primal) simplex method when we have a basic feasible solution that is not yet optimal. We switch to the dual simplex method when we have a solution that satisfies optimality conditions but is primal‑infeasible (often after adding a new constraint). So (c) is false.
+
+\textbf{Statement (d):} Here’s the key. If the primal has $m$ constraints and $n$ variables, its dual has $n$ constraints and $m$ variables. The computational complexity of simplex scales roughly with the cube of the number of constraints. Therefore, if $m$ is very large and $n$ is small, solving the dual (with only $n$ constraints) becomes dramatically faster. This statement is correct.
+
+\textbf{⚡ The "Constraints Are the Enemy" Rule}
+
+In an exam, you can shortcut this: simplex runtime is dominated by the number of constraints. If a problem description says “many constraints, few variables,” immediately think: “solve the dual instead.” That directly points to option (d).
+
+\textbf{💡 Why Dual Simplex Exists}
+
+While (d) is about using the dual problem for efficiency, the dual simplex algorithm itself is a different tool. It’s used when, after solving an LP, you add a new constraint that makes the current optimal solution infeasible. Instead of restarting, dual simplex restores feasibility while preserving optimality—a neat trick for sensitivity analysis.
+
+\textbf{⚠️ Terminology and Conceptual Pitfalls}
+
+Watch out for these traps:
+\begin{enumerate}
+    \item \textbf{Standard vs. Canonical:} They are not the same. Standard form uses equalities; canonical form uses inequalities. Mixing them up will make you misjudge statement (a).
+    \item \textbf{Dual Simplex Misconception:} It is not merely “running simplex on the dual.” It operates on the primal tableau but uses dual feasibility as its guide.
+    \item \textbf{The Constraint‑Count Blind Spot:} A small number of variables doesn’t guarantee an easy problem if there are thousands of constraints. Always check which formulation minimizes the constraint count.
+\end{enumerate}
+
+$\boxed{\text{Answer: (d)}}$
+

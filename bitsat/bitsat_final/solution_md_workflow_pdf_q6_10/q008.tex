@@ -1,0 +1,44 @@
+% Question 8
+
+\textbf{🧠 Recognizing the Double Cone}
+
+That equation $x^2 + y^2 = z^2$ is a classic double cone. In spherical coordinates, a cone is defined by a constant polar angle $\Theta$—the distance $r$ and azimuth $\Phi$ don't matter. So the final equation should only involve $\Theta$.
+
+\textbf{🗺️ The Algebraic Substitution}
+
+Use the standard spherical transformation:
+\begin{align*}
+x &= r \sin \Theta \cos \Phi, \quad
+y = r \sin \Theta \sin \Phi, \quad
+z = r \cos \Theta.
+\end{align*}
+Now plug into $x^2 + y^2$:
+\begin{align*}
+x^2 + y^2 &= r^2 \sin^2 \Theta \cos^2 \Phi + r^2 \sin^2 \Theta \sin^2 \Phi \\
+&= r^2 \sin^2 \Theta (\cos^2 \Phi + \sin^2 \Phi) \\
+&= r^2 \sin^2 \Theta.
+\end{align*}
+Set this equal to $z^2 = r^2 \cos^2 \Theta$:
+\begin{align*}
+r^2 \sin^2 \Theta &= r^2 \cos^2 \Theta.
+\end{align*}
+Assuming $r \neq 0$, divide by $r^2 \cos^2 \Theta$:
+\begin{align*}
+\frac{\sin^2 \Theta}{\cos^2 \Theta} = 1 \quad \Rightarrow \quad \tan^2 \Theta = 1.
+\end{align*}
+
+\textbf{⚡ The Cone Formula Shortcut}
+
+For any cone $x^2 + y^2 = k^2 z^2$, the spherical equation is $\tan^2 \Theta = k^2$. Here $k=1$, so $\tan^2 \Theta = 1$ instantly. Option (b) gives $\Theta = \pi/3$, which would mean $x^2 + y^2 = 3z^2$. Option (d) is just a restatement of the definition of $\tan \Theta$, not the cone condition. Only (c) matches.
+
+\textbf{💡 A Cylindrical Check}
+
+In cylindrical coordinates, $x^2 + y^2 = \rho^2$, so the cone becomes $\rho^2 = z^2$, or $\rho = |z|$. Since $\tan \Theta = \rho/z$, we get $\tan^2 \Theta = \rho^2/z^2 = z^2/z^2 = 1$, confirming the result.
+
+\textbf{⚠️ Angle Confusion and the Double Cone}
+
+Watch out: confusing $\Theta$ with $\Phi$ gives a vertical plane, not a cone. Also, $x^2 + y^2 = z^2$ describes both the upper and lower nappes. Writing $\tan \Theta = 1$ only gives $\Theta = \pi/4$ (the upper half); you need $\tan^2 \Theta = 1$ to include $\Theta = 3\pi/4$ for the lower half. And don't worry when $r$ cancels—a cone is scale‑invariant, so $r$ must disappear.
+
+\vspace{0.5em}
+$\boxed{\text{Answer: (c)}}$
+

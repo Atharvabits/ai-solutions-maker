@@ -1,36 +1,50 @@
 % Question 4
 
-\textbf{🧠 Decoding the Quadratic Argument}
+\textbf{🧠 Spotting the Quadratic Pattern}
 
-The numerators are $5, 9, 15, 23, \dots$ with differences $4, 6, 8, \dots$, so $T_n$ is quadratic. Let $x_n = an^2 + bn + c$:
+Look at the numerators: $5, 9, 15, 23, \dots$. The differences are $4, 6, 8, \dots$—an arithmetic progression. That’s the classic signature of a quadratic term. The $\sqrt{3}$ in the denominator is a hint: we’re aiming for values like $\tan^{-1}\left(\frac{1}{\sqrt{3}}\right)$ to get a telescoping sum.
+
+\textbf{🗺️ The Telescoping Sum via $\tan^{-1}$ Identity}
+
+Since the second difference is constant ($2$), the numerator is quadratic: $n^2 + n + 3$. So the general term is
 \begin{align*}
-n=1: a + b + c &= 5 \\
-n=2: 4a + 2b + c &= 9 \\
-n=3: 9a + 3b + c &= 15
+a_n &= \cot^{-1} \left( \frac{n^2 + n + 3}{\sqrt{3}} \right) = \tan^{-1} \left( \frac{\sqrt{3}}{n^2 + n + 3} \right).
 \end{align*}
-Subtracting gives $3a + b = 4$ and $5a + b = 6$, so $a = 1$, $b = 1$, $c = 3$. Thus
-\[
-T_n = \cot^{-1} \left( \frac{n^2 + n + 3}{\sqrt{3}} \right).
-\]
+Now, watch this trick. Write it as
+\begin{align*}
+a_n &= \tan^{-1} \left( \frac{\frac{1}{\sqrt{3}}}{1 + \frac{n(n+1)}{3}} \right) = \tan^{-1} \left( \frac{\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}}}{1 + \frac{n+1}{\sqrt{3}} \cdot \frac{n}{\sqrt{3}}} \right).
+\end{align*}
+That’s exactly $\tan^{-1} x - \tan^{-1} y$! So
+\begin{align*}
+a_n &= \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right).
+\end{align*}
+Sum from $n=1$ to $N$:
+\begin{align*}
+S_N &= \sum_{n=1}^N \left[ \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right) \right] \\
+    &= \tan^{-1} \left( \frac{N+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right).
+\end{align*}
+As $N \to \infty$, $\tan^{-1} \left( \frac{N+1}{\sqrt{3}} \right) \to \frac{\pi}{2}$. Therefore,
+\begin{align*}
+S_\infty &= \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3} = 60^\circ.
+\end{align*}
 
-\textbf{🗺️ Telescoping Sum}
+\textbf{⚡ Quick Estimation via First Two Terms}
 
-Convert to $\tan^{-1}$:
-\[
-T_n = \tan^{-1} \left( \frac{\sqrt{3}}{n^2 + n + 3} \right).
-\]
-Write as
-\[
-T_n = \tan^{-1} \left( \frac{\frac{n+1}{\sqrt{3}} - \frac{n}{\sqrt{3}}}{1 + \left(\frac{n+1}{\sqrt{3}}\right)\left(\frac{n}{\sqrt{3}}\right)} \right) = \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{n}{\sqrt{3}} \right).
-\]
-Summing from $n=1$ to $\infty$:
-\[
-S_\infty = \lim_{n \to \infty} \tan^{-1} \left( \frac{n+1}{\sqrt{3}} \right) - \tan^{-1} \left( \frac{1}{\sqrt{3}} \right) = \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}.
-\]
+In the exam, you can estimate. Compute the first two terms:
+\begin{align*}
+T_1 &\approx 19.1^\circ, \quad T_2 \approx 10.9^\circ.
+\end{align*}
+Their sum is exactly $30^\circ$. Since all terms are positive, the infinite sum exceeds $30^\circ$, eliminating options (c) and (d). The third term ($\approx 6.6^\circ$) pushes the total toward $60^\circ$, not $45^\circ$, so (b) is the likely answer.
 
-\textbf{⚡ Quick Check}
+\textbf{💡 Why Telescoping is Inevitable}
 
-$S_2 = \tan^{-1} \frac{\sqrt{3}}{5} + \tan^{-1} \frac{\sqrt{3}}{9} = \tan^{-1} \frac{1}{\sqrt{3}} = \frac{\pi}{6}$, so the sum exceeds $\frac{\pi}{6}$, eliminating (c) and (d). Adding $T_3 \approx 6.6^\circ$ gives $S_3 \approx 36.6^\circ$, trending toward $\frac{\pi}{3}$.
+For inverse trig series with quadratic arguments, telescoping via the $\tan^{-1}(A) - \tan^{-1}(B)$ identity is almost always the intended path. Other approaches, like using $\cot^{-1}$ addition formulas, are far more cumbersome.
+
+\textbf{⚠️ The Three Classic Traps}
+
+1. \textbf{The Limit Blunder:} Remember $\tan^{-1}(\infty) = \frac{\pi}{2}$, not $0$ or $\pi$.
+2. \textbf{Starting Index Mistake:} The series begins at $n=1$. Starting at $n=0$ gives a wrong first term.
+3. \textbf{Sign Swap in the Identity:} Ensure $x > y$ in $\tan^{-1} \frac{x-y}{1+xy}$ to keep terms positive. Swapping yields a negative sum, which is impossible here.
 
 $\boxed{\text{Answer: (b)}}$
 

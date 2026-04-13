@@ -1,33 +1,71 @@
 % Question 1
 
-\textbf{🧠 Visualizing the Plane's Skeleton}
+\textbf{🧠 The Cross‑Product Insight}
 
-The plane contains the line  
-\[
-L_1: \frac{x-1}{1} = \frac{y-2}{2} = \frac{z-3}{3}
-\]  
-so it passes through $A(1, 2, 3)$ and is parallel to $\vec{d_1} = \hat{i} + 2\hat{j} + 3\hat{k}$.  
-It is also parallel to the line  
-\[
-L_2: \frac{x}{1} = \frac{y}{1} = \frac{z}{4}
-\]  
-so it is parallel to $\vec{d_2} = \hat{i} + \hat{j} + 4\hat{k}$.
+See what the examiner did there? A plane containing $L_1$ must have its normal perpendicular to $L_1$’s direction. If it’s also parallel to $L_2$, the same normal must be perpendicular to $L_2$’s direction. That’s a classic cross‑product job.
 
-The normal vector $\vec{n}$ is the cross product:
-\[
-\vec{n} = \vec{d_1} \times \vec{d_2} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} = 5\hat{i} - \hat{j} - \hat{k}.
-\]
+\textbf{🗺️ The Vector‑Algebra Route}
 
-Using point–normal form:
-\[
-5(x-1) - (y-2) - (z-3) = 0 \quad\Rightarrow\quad 5x - y - z = 0.
-\]
+From $L_1$: point $A(1,2,3)$, direction $\vec{d_1}= \hat i+2\hat j+3\hat k$.  
+From $L_2$: direction $\vec{d_2}= \hat i+\hat j+4\hat k$.
 
-Check the points:  
-(a) $(1, 0, 5) \Rightarrow 5(1) - 0 - 5 = 0$ (satisfied).  
-(b) $(0, 3, -5) \Rightarrow 5(0) - 3 + 5 = 2 \neq 0$.  
-(c) $(-1, -3, 0) \Rightarrow 5(-1) + 3 - 0 = -2 \neq 0$.  
-(d) $(1, -2, 5) \Rightarrow 5(1) + 2 - 5 = 2 \neq 0$.
+The required normal is $\vec n = \vec{d_1}\times\vec{d_2}$:
+\begin{align*}
+\vec n &= \begin{vmatrix} \hat i & \hat j & \hat k \\ 1 & 2 & 3 \\ 1 & 1 & 4 \end{vmatrix} \\
+&= \hat i(8-3) - \hat j(4-3) + \hat k(1-2) \\
+&= 5\hat i - \hat j - \hat k .
+\end{align*}
+Now, with normal $(5,-1,-1)$ and point $A$, the plane is
+\begin{align*}
+5(x-1) - (y-2) - (z-3) &= 0 \\
+5x - y - z &= 0 .
+\end{align*}
+Check the options:
+\begin{itemize}
+    \item (a) $(1,0,5)$: $5(1)-0-5=0$ ✓
+    \item (b) $(0,3,-5)$: $0-3+5=2$ ✗
+    \item (c) $(-1,-3,0)$: $-5+3-0=-2$ ✗
+    \item (d) $(1,-2,5)$: $5+2-5=2$ ✗
+\end{itemize}
+
+\textbf{⚡ The 30‑Second Determinant Trick}
+
+A point $P(x,y,z)$ lies on the plane iff the vectors $\overrightarrow{AP},\ \vec{d_1},\ \vec{d_2}$ are coplanar:
+\begin{align*}
+\begin{vmatrix}
+x-1 & y-2 & z-3 \\
+1 & 2 & 3 \\
+1 & 1 & 4
+\end{vmatrix}=0 .
+\end{align*}
+Plug each option. For (a) $(1,0,5)$:
+\begin{align*}
+\begin{vmatrix}
+0 & -2 & 2 \\
+1 & 2 & 3 \\
+1 & 1 & 4
+\end{vmatrix}
+&= 0 - (-2)(4-3) + 2(1-2) \\
+&= 2 - 2 = 0 .
+\end{align*}
+Done in half a minute.
+
+\textbf{💡 The Parametric Picture}
+
+Think of the plane as all points you can reach from $A$ by moving along $\vec{d_1}$ and $\vec{d_2}$:
+\begin{align*}
+\vec r = (1,2,3) + \lambda(1,2,3) + \mu(1,1,4).
+\end{align*}
+This parametric form isn’t the fastest for checking points, but it shows the geometry clearly: the plane is the “sheet” spanned by the two direction vectors.
+
+\textbf{⚠️ The Parallel‑vs‑Perpendicular Trap}
+
+Two classic slips:
+\begin{enumerate}
+    \item \textbf{Misreading “parallel”}: If a plane is parallel to a line, the normal is \emph{perpendicular} to that line’s direction, not the same as it.
+    \item \textbf{Sign error in the cross product}: That minus on the $\hat j$ term is a silent killer. Write the determinant carefully.
+    \item \textbf{Using the wrong point}: The plane contains $L_1$, so you must use a point from $L_1$, not from $L_2$.
+\end{enumerate}
 
 $\boxed{\text{Answer: (a)}}$
 
